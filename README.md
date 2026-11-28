@@ -34,7 +34,7 @@ python3 validate_release.py
 
 [DeepSeek V4 Pro 普通模式 · 官方 Supervisor 与原六套 Harness](results/upstream59-v4pro-supervisor-baseline-restored-20261128/README.md)。主表采用补跑前评分，含[59 题矩阵](results/upstream59-v4pro-supervisor-baseline-restored-20261128/seven-configuration-matrix.json)和对照图。
 
-[LATTE 修复交接 v2 · 独立实验记录](results/upstream59-v4pro-latte-repair-handoff-v2-20261128/README.md)保留该版本的配对数据、运行分析和三题 XML 修复前后的补跑指标。
+[新版 LATTE · DeepSeek、GLM、Qwen 同一批 59 题最终结果](results/upstream59-v4pro-latte-repair-handoff-v2-20261128/README.md) · [逐题数据](results/upstream59-v4pro-latte-repair-handoff-v2-20261128/three-model-cells.csv) · [GLM/Qwen 补跑前后](results/upstream59-v4pro-latte-repair-handoff-v2-20261128/glm-qwen-retest-pairs.csv)。DeepSeek 计入 XML 补跑，含 API、严格通过、reward、完整 E2E、估算成本与旧版记录。
 
 [LATTE规划5轮与20轮对比：DeepSeek／Qwen各59题](results/latte-plan5-vs20-comparison-20261127/README.md)。含236条记录、118组配对、PNG/SVG及交互图表；明确历史运行条件差异、新版reward和同费率成本估算，旧结果保留。
 
