@@ -1,0 +1,82 @@
+[
+  {
+    "attempt": "luna-latte-mp13-r1",
+    "harness": "latte",
+    "task": "MP13",
+    "ledger": {
+      "model": "openai/gpt-6-luna",
+      "requested_reasoning": {
+        "effort": "low"
+      },
+      "sent": 20,
+      "settled": 19,
+      "unknown": 1,
+      "inflight": 0,
+      "input_tokens": 117393,
+      "output_tokens": 20208,
+      "cache_tokens": 32166,
+      "estimated_usd": 0.018948360000000004,
+      "rates_usd_per_million": {
+        "input": 0.1,
+        "cache": 0.01,
+        "output": 0.5
+      },
+      "stop_reason": "provider-TimeoutError",
+      "cost_is_invoice": false,
+      "actual_billed_cost": null,
+      "fixture": false
+    },
+    "unknown_events": [
+      {
+        "type": "unknown",
+        "ts": 1795900751.9142728,
+        "request_id": "e53211d5c63b42bc82b9a740fead7337",
+        "http_status": null,
+        "error_type": "TimeoutError",
+        "detail": ""
+      }
+    ],
+    "usage_is_unknown": true,
+    "original_archive": "traces/latte/MP13/luna-latte-mp13-r1.tar.zst"
+  },
+  {
+    "attempt": "luna-nanobot-mp22-r1",
+    "harness": "nanobot",
+    "task": "MP22",
+    "ledger": {
+      "model": "openai/gpt-6-luna",
+      "requested_reasoning": {
+        "effort": "low"
+      },
+      "sent": 17,
+      "settled": 16,
+      "unknown": 1,
+      "inflight": 0,
+      "input_tokens": 186749,
+      "output_tokens": 6413,
+      "cache_tokens": 175644,
+      "estimated_usd": 0.006073439999999999,
+      "rates_usd_per_million": {
+        "input": 0.1,
+        "cache": 0.01,
+        "output": 0.5
+      },
+      "stop_reason": "provider-402",
+      "cost_is_invoice": false,
+      "actual_billed_cost": null,
+      "fixture": false
+    },
+    "unknown_events": [
+      {
+        "type": "unknown",
+        "ts": 1795902027.3730433,
+        "request_id": "0ba8db0a57b44ff78f4e8eb742baf849",
+        "http_status": 402,
+        "error_type": "HTTPError",
+        "detail": "{\"error\":{\"message\":\"Insufficient credits. Current balance: $-0.001002. Please top up to continue.\",\"type\":\"insufficient_credits\",\"code\":402,\"request_id\":\"acd44419-af8c-4444-92ba-e6fb91e7f16d\"}}"
+      }
+    ],
+    "usage_is_unknown": true,
+    "original_archive": "traces/nanobot/MP22/luna-nanobot-mp22-r1.tar.zst"
+  }
+]

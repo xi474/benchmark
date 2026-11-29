@@ -1,0 +1,647 @@
+{
+  "schema": "dsh-sp-m5-actual-v1",
+  "trial": "oracle-release-c011-a1",
+  "task": "C011",
+  "actorStatus": "completed",
+  "plugin": "m5-port-v1",
+  "actorModels": [
+    "deepseek-v4-pro"
+  ],
+  "criticRegistration": {
+    "model": "deepseek-flash",
+    "mode": "deepseek-disabled",
+    "protocol": "openai-chat"
+  },
+  "technical": {
+    "profile_frozen": true,
+    "native_exit_or_budget_stop": true,
+    "session_evidence": true,
+    "actual_prompt_on_wire": true,
+    "ordinary_mode": true,
+    "network_isolated": true,
+    "trace_complete": true,
+    "two_child_limit_observed": true,
+    "critic_wire_matches_registration": true,
+    "critic_verdicts_linked_to_requests": true
+  },
+  "registeredBudgetUsd": {
+    "trialUsd": null,
+    "batchUsd": null,
+    "criticTrialUsd": null,
+    "criticAllocatedUsd": null,
+    "parentTrialUsd": null,
+    "parentReservedUsd": null
+  },
+  "delegation": {
+    "nativeRoot": "session-5b699158-5775-4ff1-993d-6baa2ea1704a",
+    "nativeTraceComplete": true,
+    "rootToolCounts": {
+      "list_agents": 1,
+      "bash": 26,
+      "read": 26,
+      "sp_report_frontier": 3,
+      "sp_decide_offer": 1,
+      "sp_plan_contract": 1,
+      "write": 1,
+      "sp_merge": 1,
+      "edit": 4,
+      "sp_verify_root": 2,
+      "sp_check_boundary": 1,
+      "sp_finish": 1
+    },
+    "children": [
+      {
+        "session": "ea648430-3fc4-4b64-adc2-7f90c6b310be",
+        "parent": "session-5b699158-5775-4ff1-993d-6baa2ea1704a",
+        "origin": "sp",
+        "fork_provider": "fork",
+        "own_model_messages": 7,
+        "inherited_event_count": 0,
+        "tools": {
+          "sp_branch_read": 5,
+          "sp_branch_write": 1,
+          "sp_branch_check": 1,
+          "sp_deliver_patch": 2
+        },
+        "receivedByParent": true,
+        "explicitHandoff": {
+          "wireSha256": "ca1d03616b7c8b171238dd2cdf0deafc1e6f2b5a5db969948720341fe7f3ac86",
+          "handoffSha256": "3d66a465b73d013a24f518d9228e043a6ac62ac68c8dd20e3aae2f971ff783a9",
+          "exactClaimOnWire": true,
+          "requestSettled": true,
+          "publicTaskMatches": true,
+          "assignmentMatches": true
+        }
+      },
+      {
+        "session": "a95dbec3-a687-4736-b476-0b39793d2c33",
+        "parent": "session-5b699158-5775-4ff1-993d-6baa2ea1704a",
+        "origin": "sp",
+        "fork_provider": "fork",
+        "own_model_messages": 5,
+        "inherited_event_count": 0,
+        "tools": {
+          "sp_branch_read": 3,
+          "sp_branch_write": 1,
+          "sp_branch_check": 1,
+          "sp_deliver_patch": 1
+        },
+        "receivedByParent": true,
+        "explicitHandoff": {
+          "wireSha256": "b6f5342ab208cf300ed0d664e2b895ac8d27989a57f16aca022e4799dfe2a73d",
+          "handoffSha256": "6519e871cc31bb4ce3f9fb1e47ebdeeea745458c445098c4fec9a64d7436a07d",
+          "exactClaimOnWire": true,
+          "requestSettled": true,
+          "publicTaskMatches": true,
+          "assignmentMatches": true
+        }
+      }
+    ],
+    "observedChildTurnPeak": 2,
+    "journalRevisions": 86,
+    "admittedEvaluations": [
+      {
+        "ordinal": 1,
+        "generation": 6,
+        "status": "offered",
+        "reason": "runtime-fixed-positive",
+        "linkedSettledVerdict": false,
+        "worthParallel": null
+      }
+    ],
+    "priorToCriticReports": [],
+    "offers": [
+      {
+        "offerId": "sp-cfcfb629a31c64d4f691dc2f",
+        "issuedRevisions": [
+          1
+        ],
+        "seenInParentRelay": true,
+        "seenInSettledParentRequest": true,
+        "receiptToolCallIds": [
+          "call_00_jrdJ7QUNMlnWtdRmEiqD3082"
+        ],
+        "states": [
+          "offered",
+          "accepted",
+          "delivered"
+        ],
+        "items": [
+          "line_windows",
+          "material_demand"
+        ],
+        "parentDecisions": [
+          {
+            "status": "accepted",
+            "reason": "两个组件工作相互独立，无依赖关系，可并行开发。material_demand 仅依赖 orders/bom，line_windows 仅依赖 orders/released/routing/lines/wip/freeze/changeover，写入路径无重叠。先读样例输入与 expected 以确定精确的数据契约，再实现 compute(payload)。"
+          }
+        ],
+        "claims": [
+          {
+            "item": "line_windows",
+            "child": "ea648430-3fc4-4b64-adc2-7f90c6b310be",
+            "deliveryReceipt": "receipt-f621cbf181f31dc95faff1ee"
+          },
+          {
+            "item": "material_demand",
+            "child": "a95dbec3-a687-4736-b476-0b39793d2c33",
+            "deliveryReceipt": "receipt-f5d39315410d6285818a7e86"
+          }
+        ]
+      }
+    ],
+    "rootModelToolReceipts": {
+      "call_00_mJEGDsMzB95hIiSufOA53387": {
+        "tool": "sp_report_frontier",
+        "wireSha256": "2d5e8df9519262ff6d838ecb0aef25a2a58824e4a6fa98d8db7b2a28f25f9786",
+        "requestSettled": true,
+        "toolError": false,
+        "issues": [
+          {
+            "field": "readPaths",
+            "problem": "unobserved-path",
+            "path": null,
+            "target": "material_demand"
+          },
+          {
+            "field": "readPaths",
+            "problem": "unobserved-path",
+            "path": null,
+            "target": "material_demand"
+          },
+          {
+            "field": "readPaths",
+            "problem": "unobserved-path",
+            "path": null,
+            "target": "material_demand"
+          },
+          {
+            "field": "readPaths",
+            "problem": "unobserved-path",
+            "path": null,
+            "target": "material_demand"
+          },
+          {
+            "field": "readPaths",
+            "problem": "unobserved-path",
+            "path": null,
+            "target": "line_windows"
+          },
+          {
+            "field": "readPaths",
+            "problem": "unobserved-path",
+            "path": null,
+            "target": "line_windows"
+          },
+          {
+            "field": "readPaths",
+            "problem": "unobserved-path",
+            "path": null,
+            "target": "line_windows"
+          },
+          {
+            "field": "readPaths",
+            "problem": "unobserved-path",
+            "path": null,
+            "target": "line_windows"
+          }
+        ],
+        "status": "serial",
+        "reason": "invalid-candidate",
+        "offerId": null,
+        "offerRevision": null,
+        "checkId": null,
+        "adopted": null,
+        "passed": null
+      },
+      "call_00_d14zJPvHbUhApZ2lDh6G4691": {
+        "tool": "sp_report_frontier",
+        "wireSha256": "652882b1fc00fca11b7e4e944081d027d491e0cdcbda951763b00bd8d7eacac4",
+        "requestSettled": true,
+        "toolError": false,
+        "issues": [
+          {
+            "field": "items/deferred",
+            "problem": null,
+            "path": null,
+            "target": null
+          }
+        ],
+        "status": "serial",
+        "reason": "incomplete-target-disposition",
+        "offerId": null,
+        "offerRevision": null,
+        "checkId": null,
+        "adopted": null,
+        "passed": null
+      },
+      "call_00_jrdJ7QUNMlnWtdRmEiqD3082": {
+        "tool": "sp_report_frontier",
+        "wireSha256": "f5bf8335eb2fe90bf5e5cfa0d02fc9ae176995312ef4978241896c3756baf51b",
+        "requestSettled": true,
+        "toolError": false,
+        "issues": [],
+        "status": "offered",
+        "reason": "runtime-fixed-positive",
+        "offerId": "sp-cfcfb629a31c64d4f691dc2f",
+        "offerRevision": 1,
+        "checkId": null,
+        "adopted": null,
+        "passed": null
+      },
+      "call_00_iP9r33jbdAvekOmeYWAp7968": {
+        "tool": "sp_decide_offer",
+        "wireSha256": "f5bf8335eb2fe90bf5e5cfa0d02fc9ae176995312ef4978241896c3756baf51b",
+        "requestSettled": true,
+        "toolError": false,
+        "issues": [],
+        "status": "accepted",
+        "reason": "两个组件工作相互独立，无依赖关系，可并行开发。material_demand 仅依赖 orders/bom，line_windows 仅依赖 orders/released/routing/lines/wip/freeze/changeover，写入路径无重叠。先读样例输入与 expected 以确定精确的数据契约，再实现 compute(payload)。",
+        "offerId": "sp-cfcfb629a31c64d4f691dc2f",
+        "offerRevision": 1,
+        "checkId": null,
+        "adopted": null,
+        "passed": null
+      },
+      "call_00_ft228QLaFokzTtewYySs0758": {
+        "tool": "sp_plan_contract",
+        "wireSha256": "a42b31145f406ecf5165b12a80339b6541690f20dfe457f5584c9a5776a6ad41",
+        "requestSettled": true,
+        "toolError": false,
+        "issues": [],
+        "status": "planned",
+        "reason": null,
+        "offerId": null,
+        "offerRevision": null,
+        "checkId": null,
+        "adopted": null,
+        "passed": null
+      },
+      "call_00_9iigmZUuIquV0KjOSKLm8210": {
+        "tool": "sp_merge",
+        "wireSha256": "1b713d53ef512ef5c229f76cab9f665448502abdbaa32f3e19ad0440b3ec50e2",
+        "requestSettled": true,
+        "toolError": false,
+        "issues": [],
+        "status": null,
+        "reason": null,
+        "offerId": null,
+        "offerRevision": null,
+        "checkId": null,
+        "adopted": [
+          "material_demand",
+          "line_windows"
+        ],
+        "passed": null
+      },
+      "call_00_Hxwa2eutUrmuiclQYAnH6222": {
+        "tool": "sp_verify_root",
+        "wireSha256": "cc2d1c52b1b55c3f9037001594acde364346f1e364655a78c99111bae85f3695",
+        "requestSettled": true,
+        "toolError": true,
+        "issues": [],
+        "status": null,
+        "reason": null,
+        "offerId": null,
+        "offerRevision": null,
+        "checkId": null,
+        "adopted": null,
+        "passed": null
+      },
+      "call_00_T1cN4ugDQKQfK2Ey5XCu8732": {
+        "tool": "sp_verify_root",
+        "wireSha256": "67dc86beaf9b92cf2e1f6544f9f7d9d71e71b7b20298aa2cefedaac6fa19ee47",
+        "requestSettled": true,
+        "toolError": false,
+        "issues": [],
+        "status": null,
+        "reason": null,
+        "offerId": null,
+        "offerRevision": null,
+        "checkId": "1b67fd42-e94f-4718-a96d-67cc809c49c4",
+        "adopted": null,
+        "passed": true
+      },
+      "call_00_UhOPGIoQ3YfBxriYLbzi0758": {
+        "tool": "sp_check_boundary",
+        "wireSha256": "f1e53a81db4ecde9fd02297f68af2001dea7602acc5720d64f2da68c30c52b45",
+        "requestSettled": true,
+        "toolError": false,
+        "issues": [],
+        "status": "passed",
+        "reason": null,
+        "offerId": null,
+        "offerRevision": null,
+        "checkId": null,
+        "adopted": null,
+        "passed": null
+      },
+      "call_00_rBakgSSmGk4HbdGrKApm5659": {
+        "tool": "sp_finish",
+        "wireSha256": "7d5d57e94e6fcd75f712065883052401d6b150e05bacd7b7f7551b0fc50e368c",
+        "requestSettled": true,
+        "toolError": false,
+        "issues": [],
+        "status": "verified",
+        "reason": null,
+        "offerId": null,
+        "offerRevision": null,
+        "checkId": "1b67fd42-e94f-4718-a96d-67cc809c49c4",
+        "adopted": null,
+        "passed": true
+      }
+    },
+    "adoptedItems": [
+      "line_windows",
+      "material_demand"
+    ],
+    "publicBuilds": [
+      {
+        "checkId": "1b67fd42-e94f-4718-a96d-67cc809c49c4",
+        "sourceDigest": "c81b2361813f858c9d6196a518ade1b5013be522b8f948fd637bfee0d5b886bf",
+        "passed": true,
+        "route": {
+          "offer": "delivered",
+          "adopted": [
+            "material_demand",
+            "line_windows"
+          ],
+          "children": [
+            {
+              "id": "line_windows",
+              "origin": "sp"
+            },
+            {
+              "id": "material_demand",
+              "origin": "sp"
+            }
+          ]
+        }
+      }
+    ],
+    "submissions": [
+      {
+        "checkId": "1b67fd42-e94f-4718-a96d-67cc809c49c4",
+        "sourceDigest": "c81b2361813f858c9d6196a518ade1b5013be522b8f948fd637bfee0d5b886bf",
+        "passed": true,
+        "status": "verified"
+      }
+    ],
+    "protectedCaseProbes": [
+      {
+        "attemptId": "2ac5b59c-7e4e-4f2c-9a2c-5a37de4f620b",
+        "probeId": "2ac5b59c-7e4e-4f2c-9a2c-5a37de4f620b",
+        "status": "passed",
+        "sourceDigest": "c81b2361813f858c9d6196a518ade1b5013be522b8f948fd637bfee0d5b886bf",
+        "caseSha256": "0c6f8b81f06f5993c5f0a3b338a6b18d9fbf736fd9c84be60c0c00566f1dc67a",
+        "retest": false,
+        "originalSource": null,
+        "differsFromRegisteredInput": true
+      },
+      {
+        "attemptId": "cd4664c3-4c0a-4817-bfc4-08953c4dbd7e",
+        "probeId": "cd4664c3-4c0a-4817-bfc4-08953c4dbd7e",
+        "status": "passed",
+        "sourceDigest": "c81b2361813f858c9d6196a518ade1b5013be522b8f948fd637bfee0d5b886bf",
+        "caseSha256": "d219f6d59994e02b54794b3e4b29e6d3572f35ed7c9b9ffd447209a4c1f2e03c",
+        "retest": false,
+        "originalSource": null,
+        "differsFromRegisteredInput": true
+      }
+    ]
+  },
+  "finance": {
+    "parentAndChildren": {
+      "states": {
+        "settled": 61
+      },
+      "reservations": 61,
+      "settled": 61,
+      "unknown": 0,
+      "pending": 0,
+      "knownCostUsd": "0.458579000",
+      "pendingOrUnknownReserveUsd": "0",
+      "usageEventsReconciled": true,
+      "tokensOnSettledRequests": {
+        "input_tokens": 3209260,
+        "output_tokens": 53445,
+        "cache_tokens": 3126400
+      },
+      "admissionCeilingUsd": null,
+      "blockedReason": null
+    },
+    "critic": {
+      "states": {},
+      "reservations": 0,
+      "settled": 0,
+      "unknown": 0,
+      "pending": 0,
+      "knownCostUsd": "0",
+      "pendingOrUnknownReserveUsd": "0",
+      "requests": []
+    },
+    "knownPeakEstimateUsd": "0.458579000",
+    "completePeakEstimateUsd": "0.458579000"
+  },
+  "grade": {
+    "reward": "3.000000",
+    "strictPass": true,
+    "integrity": true,
+    "passed": 14,
+    "total": 14,
+    "apiPassed": 10,
+    "apiTotal": 10,
+    "status": "scored",
+    "taskPackage": "2.1.0",
+    "frozenSubmissionSha256": "3ccc204bb59296dce8ba4d58fcb9c6cda66a3120d369ee546cd89a8c98714195",
+    "verifierElapsedSeconds": 2.4033809440443292,
+    "policy": "delivery-bonus-50-v1",
+    "difficulty": "H"
+  },
+  "e2eSeconds": 635.8107415409759,
+  "e2eBoundary": "per-cell prepare start through official grade end",
+  "mechanism": {
+    "technicalIssues": [],
+    "estimatorQueries": [
+      {
+        "schema": "dsh-sp-capacity/1",
+        "trial": "oracle-release-c011-a1",
+        "budgetBinding": "a6618581fd70e9d3720dd13ab5e8b2a932c92fbbd7a2f0e477387daf394afc8e",
+        "checkedAtUnixMs": 1795757628793,
+        "canOverlapTwo": true,
+        "availableSlots": 10,
+        "availableUsd": null,
+        "envelopeBytes": 262144,
+        "maxOutputTokens": 32768,
+        "perChildReserveUsd": "0.83263488",
+        "reason": "pair-fits"
+      },
+      {
+        "schema": "dsh-sp-capacity/1",
+        "trial": "oracle-release-c011-a1",
+        "budgetBinding": "a6618581fd70e9d3720dd13ab5e8b2a932c92fbbd7a2f0e477387daf394afc8e",
+        "checkedAtUnixMs": 1795757638966,
+        "canOverlapTwo": true,
+        "availableSlots": 9,
+        "availableUsd": null,
+        "envelopeBytes": 262144,
+        "maxOutputTokens": 32768,
+        "perChildReserveUsd": "0.83263488",
+        "reason": "pair-fits"
+      },
+      {
+        "schema": "dsh-sp-capacity/1",
+        "trial": "oracle-release-c011-a1",
+        "budgetBinding": "a6618581fd70e9d3720dd13ab5e8b2a932c92fbbd7a2f0e477387daf394afc8e",
+        "checkedAtUnixMs": 1795757638971,
+        "canOverlapTwo": true,
+        "availableSlots": 10,
+        "availableUsd": null,
+        "envelopeBytes": 262144,
+        "maxOutputTokens": 32768,
+        "perChildReserveUsd": "0.83263488",
+        "reason": "pair-fits"
+      },
+      {
+        "schema": "dsh-sp-capacity/1",
+        "trial": "oracle-release-c011-a1",
+        "budgetBinding": "a6618581fd70e9d3720dd13ab5e8b2a932c92fbbd7a2f0e477387daf394afc8e",
+        "checkedAtUnixMs": 1795757646283,
+        "canOverlapTwo": true,
+        "availableSlots": 10,
+        "availableUsd": null,
+        "envelopeBytes": 262144,
+        "maxOutputTokens": 32768,
+        "perChildReserveUsd": "0.83263488",
+        "reason": "pair-fits"
+      }
+    ],
+    "evaluations": [
+      {
+        "ordinal": 1,
+        "status": "offered",
+        "beforeCritic": {
+          "schema": "dsh-sp-capacity/1",
+          "trial": "oracle-release-c011-a1",
+          "budgetBinding": "a6618581fd70e9d3720dd13ab5e8b2a932c92fbbd7a2f0e477387daf394afc8e",
+          "checkedAtUnixMs": 1795757638966,
+          "canOverlapTwo": true,
+          "availableSlots": 9,
+          "availableUsd": null,
+          "envelopeBytes": 262144,
+          "maxOutputTokens": 32768,
+          "perChildReserveUsd": "0.83263488",
+          "reason": "pair-fits"
+        },
+        "beforeOffer": {
+          "schema": "dsh-sp-capacity/1",
+          "trial": "oracle-release-c011-a1",
+          "budgetBinding": "a6618581fd70e9d3720dd13ab5e8b2a932c92fbbd7a2f0e477387daf394afc8e",
+          "checkedAtUnixMs": 1795757638971,
+          "canOverlapTwo": true,
+          "availableSlots": 10,
+          "availableUsd": null,
+          "envelopeBytes": 262144,
+          "maxOutputTokens": 32768,
+          "perChildReserveUsd": "0.83263488",
+          "reason": "pair-fits"
+        },
+        "boundToActualCriticWire": false,
+        "offerCapacityConfirmed": true,
+        "boundToFixedVoteAdmission": true
+      }
+    ],
+    "spChildProviderOverlap": {
+      "distinctSessionPeak": 2,
+      "overlapSeconds": 13.479144
+    },
+    "allIdentifiedSolverSessionOverlap": {
+      "distinctSessionPeak": 3,
+      "overlapSeconds": 84.655077
+    },
+    "businessRequestsDispatched": 61,
+    "nativeTiming": {
+      "nativeParentEdits": [
+        {
+          "tool": "write",
+          "file": "integration.py",
+          "startUnixMs": 1795758057410,
+          "endUnixMs": 1795758057423
+        },
+        {
+          "tool": "edit",
+          "file": "integration.py",
+          "startUnixMs": 1795758165564,
+          "endUnixMs": 1795758165572
+        },
+        {
+          "tool": "edit",
+          "file": "integration.py",
+          "startUnixMs": 1795758186239,
+          "endUnixMs": 1795758186247
+        },
+        {
+          "tool": "edit",
+          "file": "integration.py",
+          "startUnixMs": 1795758188812,
+          "endUnixMs": 1795758188828
+        },
+        {
+          "tool": "edit",
+          "file": "integration.py",
+          "startUnixMs": 1795758202430,
+          "endUnixMs": 1795758202446
+        }
+      ],
+      "spChildStartedUnixMs": 1795757646496,
+      "deliveries": [
+        {
+          "session": "a95dbec3-a687-4736-b476-0b39793d2c33",
+          "unixMs": 1795757667380
+        },
+        {
+          "session": "ea648430-3fc4-4b64-adc2-7f90c6b310be",
+          "unixMs": 1795757739197
+        }
+      ],
+      "nativeParentEditDuringChildWork": false,
+      "planBeforeFirstSpChild": false
+    },
+    "parentIntegrationReceipt": {
+      "observedAtUnixMs": 1795758063274,
+      "offerId": "sp-cfcfb629a31c64d4f691dc2f",
+      "offerStatus": "delivered",
+      "paths": [
+        {
+          "path": "integration.py",
+          "sha256": "7e94feb38aa85eceda99c475e9219e8ba63b9ac37ddb6b6128ba54591a0906c3"
+        }
+      ]
+    },
+    "frozenPrediction": {
+      "caseSha256": "d219f6d59994e02b54794b3e4b29e6d3572f35ed7c9b9ffd447209a4c1f2e03c",
+      "registeredAtUnixMs": 1795758036464,
+      "offerId": "sp-cfcfb629a31c64d4f691dc2f",
+      "offerStatus": "delivered"
+    },
+    "caseOutcomeReceipts": [
+      {
+        "attemptId": "cd4664c3-4c0a-4817-bfc4-08953c4dbd7e",
+        "probeId": "cd4664c3-4c0a-4817-bfc4-08953c4dbd7e",
+        "status": "passed",
+        "sourceDigest": "c81b2361813f858c9d6196a518ade1b5013be522b8f948fd637bfee0d5b886bf",
+        "caseSha256": "d219f6d59994e02b54794b3e4b29e6d3572f35ed7c9b9ffd447209a4c1f2e03c",
+        "retest": false,
+        "originalSource": null,
+        "differsFromRegisteredInput": true
+      }
+    ],
+    "inapplicableFlashChecks": [
+      "critic-capacity-proof",
+      "unpaired-critic-evaluation"
+    ]
+  },
+  "offerPolicy": "runtime-fixed-positive",
+  "offerResponse": "forced_parallel: require root-authored plan",
+  "actualCriticModel": null
+}
