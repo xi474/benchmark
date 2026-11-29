@@ -1,6 +1,55 @@
 {
   "score_revision": "delivery-bonus-50-v1",
   "primary_sp_arm": "revised_sp",
+  "cache_adjusted_pricing": {
+    "model": "qwen3.8-max",
+    "scope": "Beijing on-demand reference price; observed cached input treated as implicit cache",
+    "source_url": "https://help.aliyun.com/zh/model-studio/qwen3-8-max",
+    "source_checked": "2026-11-29",
+    "cny_per_million_tokens": {
+      "hit": "1.5",
+      "miss": "12",
+      "output": "36"
+    },
+    "native": {
+      "counts": {
+        "miss": 2608543,
+        "output": 639346,
+        "settled": 2815,
+        "hit": 62973312
+      },
+      "costs": {
+        "hit": "94.459968",
+        "miss": "31.302516",
+        "output": "23.016456"
+      },
+      "total": "148.778940"
+    },
+    "revised_sp": {
+      "counts": {
+        "hit": 35106816,
+        "miss": 4103860,
+        "output": 715918,
+        "settled": 2402
+      },
+      "costs": {
+        "hit": "52.660224",
+        "miss": "49.246320",
+        "output": "25.773048"
+      },
+      "total": "127.679592"
+    },
+    "saved_cny": "21.099348",
+    "saving_percent": "14.1816765",
+    "paired_tasks": 59,
+    "revised_relative_cost_counts": {
+      "cheaper": 30,
+      "more_expensive": 29,
+      "equal": 0
+    },
+    "is_invoice": false,
+    "per_task_file": "cache-priced-pairs.csv"
+  },
   "summary": {
     "native": {
       "strict": 28,

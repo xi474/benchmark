@@ -28,7 +28,7 @@ python3 validate_release.py
 
 ## 结果
 
-[Qwen3.8-Max · Nanobot＋SP 与原生 Nanobot 的 59 题三组报告](results/upstream59-v21-nanobot-sp-qwen-three-arm-20261129/README.md) · [逐题对照](results/upstream59-v21-nanobot-sp-qwen-three-arm-20261129/paired.csv) · [总览图](results/upstream59-v21-nanobot-sp-qwen-three-arm-20261129/overview.png)。主表对比新版 Nanobot＋SP 与原生 Nanobot，旧版保留为历史对照。包含缓存和费用口径，以及严格通过回落和 API 丢分的离线归因。
+[Qwen3.8-Max · Nanobot＋SP 与原生 Nanobot 的 59 题三组报告](results/upstream59-v21-nanobot-sp-qwen-three-arm-20261129/README.md) · [逐题对照](results/upstream59-v21-nanobot-sp-qwen-three-arm-20261129/paired.csv) · [总览图](results/upstream59-v21-nanobot-sp-qwen-three-arm-20261129/overview.png)。主表对比新版 Nanobot＋SP 与原生 Nanobot，旧版保留为历史对照。包含缓存分项计费复算，以及严格通过回落和 API 丢分的离线归因。
 
 [旧版 SP＋Nanobot 与原生 Nanobot 的历史对照](results/upstream59-v21-nanobot-sp-vs-native-20261128/README.md) · [逐题数据](results/upstream59-v21-nanobot-sp-vs-native-20261128/paired.csv) · [指标图](results/upstream59-v21-nanobot-sp-vs-native-20261128/overview.png)。包含严格通过、API、reward、完整 E2E、tokens、费用与五道回落题的 trace 归因。
 
