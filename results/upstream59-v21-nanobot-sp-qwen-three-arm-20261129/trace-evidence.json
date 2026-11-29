@@ -1,0 +1,1147 @@
+{
+  "api_lost": 50,
+  "api_gained": 40,
+  "lost_api_parent_by_task": {
+    "C031": 1,
+    "C062": 1,
+    "C074": 1,
+    "C077": 4,
+    "MP06": 6,
+    "MP08": 10,
+    "MP12": 1,
+    "MP22": 8,
+    "MP24": 1,
+    "MS14": 6,
+    "MS28": 3,
+    "N22": 3
+  },
+  "lost_api_child_by_task": {
+    "MP02": 2,
+    "MP09": 1,
+    "MP24": 1,
+    "MS41": 1
+  },
+  "attribution": [
+    {
+      "task": "C031",
+      "origin": "父端整合",
+      "symptom": "C-u 清行后同一提示符可再次出现。父端读取 PTY 时提前返回，截断终端输出。",
+      "offline_replay_or_trace": "原旧产物 8/8、新产物 1/8。只换旧 integration.py 为 8/8，只换旧子组件仍为 1/8。",
+      "old_sp_strict": true,
+      "revised_sp_strict": false,
+      "old_sp_api": 9,
+      "revised_sp_api": 8,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "C031",
+          "check_id": "A/C031-05",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen38-max-off-upstream59-recovery-r2-20261128/run/C031-sp",
+        "raw_checks_sha256": "9a068e2ecffb4c0e44365b3ef4baea9367a88fc3b148a5db3a69b011a5b023f7",
+        "outcome_sha256": "0906792c04abd7485d90996b356e8dacb9222d8698a88e14eafee0680265aa1c",
+        "trace_sha256": {
+          "delivery-receipt.json": "0e48e1188a332497a2fadfd4267f89f300f22a29192f65b827b2632da3d5befb",
+          "parent-trace.json": "5b83b0c2e9ed94102b7e4c8b42d001ec75413990670d896c6740c6edbf1a22c8",
+          "native.jsonl": "f997b3ec4d0dcdbecc06f82d8e78ed56e1e1e18cd3add1d8ffac48ea39c5411f",
+          "requests.jsonl": "383ad94006b006c82b349f8d3cc05320483197fdcacf9a9ef6d5e8bdcc11428c"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/C031-sp-a1",
+        "raw_checks_sha256": "a7efb27960eb4ee51d7bad0e5e3314cabe02dfafe69bb75a4593d27df961497f",
+        "outcome_sha256": "86f2913237cd9342a41fc31cbdbbe93597292f751dbade62dd3164119cad6553",
+        "trace_sha256": {
+          "delivery-receipt.json": "db55c596f200c5e1360ae3e3c816cf247be6478592de65ab1a6acaa79e1f6473",
+          "parent-trace.json": "9eeb230a17976ef60df5aae6218e321a95f4b29f06c717744159ad0451abc337",
+          "native.jsonl": "6dcc681632858983cbe37ed1ea6fcfde74ca7fe00d570d576f1a32512d4ea757",
+          "requests.jsonl": "05ef22b29cb60de17a2176ff816be557866bba14cd429e20f3d989c743236f5a"
+        }
+      }
+    },
+    {
+      "task": "C062",
+      "origin": "父端整合",
+      "symptom": "连续 close 应共用同一取消屏障。父端在回调后为等待项多发一条 close_returned，影响直接调用、独立构建和 CLI 交付。",
+      "offline_replay_or_trace": "保留新组件，只换旧 integration.py 恢复 C062-08。回执为串行回退，store_initializers 被父端改写。",
+      "old_sp_strict": true,
+      "revised_sp_strict": false,
+      "old_sp_api": 8,
+      "revised_sp_api": 7,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "C062",
+          "check_id": "A/C062-08",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "C062",
+          "check_id": "B/clean-build-2",
+          "category": "B",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "C062",
+          "check_id": "D/cli-artifact-2",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen-regression13-repeat3-tokenplan-adaptive-20261128/run/C062-rep2-sp",
+        "raw_checks_sha256": "a018cd19d82d4d36524339748d6acd500a7f6b2bbaaacedc7ec61352352ac89e",
+        "outcome_sha256": "53397a55a2127ad13409438604e4ef2121b87fd44c29167f7e7a07b1c14d34d7",
+        "trace_sha256": {
+          "delivery-receipt.json": "f2cfb5854e5e3ac5915b745821e327cdc59e9a5107b110f9020eb7bd0c9e3576",
+          "parent-trace.json": "fd85bc42b19f8d7d821e91b1af6c8914ebaa7042369d21559d5fe9b396b50dbd",
+          "native.jsonl": "7b21e43f82bc9383183a28b1df10c69bf7a6ecf81e2ee1df17c68ebd7bcf326d",
+          "requests.jsonl": "96afe5d9a1ac1ee0ca86c4305f8abba03d15c700155f0da2248937aeecc88ab7"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/C062-sp-a1",
+        "raw_checks_sha256": "ec6ad010ce8324109e01577aeaea5e8eaac17ed5ae1968cf3417536139c5d682",
+        "outcome_sha256": "91ad4a5d9c6c3c9913485d440817f2e3408152a7626949dc78a77c0c464b1403",
+        "trace_sha256": {
+          "delivery-receipt.json": "f5c6de4abf6eac4dbec2441cd56f2f9391d759ef71a1befc48aae8c8189c6e36",
+          "parent-trace.json": "8767dca52360928ca6b4b99cc2a8203620461f121cda5ba5b84cf157a56b0a25",
+          "native.jsonl": "538dfd3df09c428bd27b0bc09398fdd13d00a6231fa4022ea4ac92a1b754a04d",
+          "requests.jsonl": "f8d2f53d1fa5935957a99bcec1f4d72cb18291660c735189f21ba136be850e37"
+        }
+      }
+    },
+    {
+      "task": "C074",
+      "origin": "父端整合",
+      "symptom": "直接文件变成同名目录时，父端把原文件 A/old 当成应保留的未扫描目录内容。",
+      "offline_replay_or_trace": "两个子文件都被父端改写，保留新组件只换旧 integration.py 即恢复 scan-4。",
+      "old_sp_strict": true,
+      "revised_sp_strict": false,
+      "old_sp_api": 8,
+      "revised_sp_api": 7,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "C074",
+          "check_id": "A/scan-4",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen38-max-off-upstream59-ofox-r7-20261128/run/C074-sp",
+        "raw_checks_sha256": "2d55eb332edbfa9c1e81dbae950a7e6e7bf9a8207e407501c03632cfa65919cb",
+        "outcome_sha256": "9b01346d21ceae59d3205533494c93b71ddf429d3cd2af27eb29ec4352b03260",
+        "trace_sha256": {
+          "delivery-receipt.json": "a74bf2a6a12eecff1efed6b34103aefc556ae59e02943b59027448bc3f6a18a6",
+          "parent-trace.json": "1af1252e6365fd47196d454ca368d86f8bffa192246af2caef504c4648744ea2",
+          "native.jsonl": "593b0f3aecc2ec51da68fbe18ca2c5b3ac03d91d89406a304f810b62e99b2909",
+          "requests.jsonl": "0378a38724db0afc57c92edaeac91e5316b710e206c4b3ddce19f387f87d788f"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/C074-sp-a1",
+        "raw_checks_sha256": "b989bfef51d33bb30e599d98305ae63191bb7cb5b24baf2115844ae3194e53c3",
+        "outcome_sha256": "55fb8092bceead6802bdb42d07a1fa313d66de5752884cb5803b79f9275530a2",
+        "trace_sha256": {
+          "delivery-receipt.json": "7b5ae1725e4a6deb5204cd40bb6ae2211647e80e1f1898c33f981c9711dfbdb8",
+          "parent-trace.json": "60671193be940cde5b451ed2aa5bcff9b320beed367f432e21d472ae83e094b0",
+          "native.jsonl": "720650c8990167214e4307e0d16672710e000faf56b7917c5677653ae6690dfe",
+          "requests.jsonl": "e7c67a4d4597fc2438c376bb5262355f7b31907c2c3ee7a019cdb0892969141b"
+        }
+      }
+    },
+    {
+      "task": "C077",
+      "origin": "父端整合",
+      "symptom": "父端状态机漏发或晚发计时器到期的重试请求，出现 fetch 数量不足或毫秒时刻偏移。",
+      "offline_replay_or_trace": "两个子产物原样采纳。仅替换旧 integration.py，四个失败用例全部恢复。",
+      "old_sp_strict": true,
+      "revised_sp_strict": false,
+      "old_sp_api": 9,
+      "revised_sp_api": 5,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "C077",
+          "check_id": "A/C077-03",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "C077",
+          "check_id": "A/C077-04",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "C077",
+          "check_id": "A/C077-05",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "C077",
+          "check_id": "A/C077-08",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen-regression13-repeat3-tokenplan-20261128/run/C077-rep1-sp",
+        "raw_checks_sha256": "9cc5aca4b9ca5d6e1d1971c4e251de01408fe0588cc678cef5b574a268aa33e2",
+        "outcome_sha256": "6bed2921f151b9842440dbaa67e0e2aae10c04f13959d13bbb5d7505ab7d3ef6",
+        "trace_sha256": {
+          "delivery-receipt.json": "f85ed60da12842a64d4cafa7da665ac2df4a62999980cbb676b699b6bc916fc8",
+          "parent-trace.json": "031ef5d411c5fd79e829ff36fe2fff5819cac7049c0b48a602a6274556b0f1bb",
+          "native.jsonl": "3801b2b95334da385cdb7f12f87641bbd8f6b24fc099acd1061114c092ad4da3",
+          "requests.jsonl": "93f08f694eaaf3889523c1fe6f1169c93ad63c999b07624cbb380ca7c4171bb0"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/C077-sp-a1",
+        "raw_checks_sha256": "140e6d43ecc26c74738e24705be33fefa5008af330ddf1b7852e98406baccc4d",
+        "outcome_sha256": "b20398fab8e4bd799a9a9896b7234668cb9dbce4b6873381fab4a96eead545ed",
+        "trace_sha256": {
+          "delivery-receipt.json": "26f17441a4324ef4772b96fc4dc1344bc4733aecbb31548e1d5be050fbe4881d",
+          "parent-trace.json": "1363b0c0345f43506c2cb26502d386aeb0ccb737b9fb53f9d36555cbaf949c48",
+          "native.jsonl": "974868b9d8bbf10de81dd54771a5004e9990a23cbdbbb692059edde24f07e2c5",
+          "requests.jsonl": "d0508bc5940fcbde1d660e6e0e41f5d29d20410d443113d48ab45749beaf95c4"
+        }
+      }
+    },
+    {
+      "task": "MP02",
+      "origin": "子端实现",
+      "symptom": "attributes 对两类输入都遗漏应登记的冲突，conflicts 从期望 1 项变成空列表，另影响独立 I/O。",
+      "offline_replay_or_trace": "attributes 子产物原样采纳。只换旧模块，两个 API 和一个 I/O 恢复。",
+      "old_sp_strict": true,
+      "revised_sp_strict": false,
+      "old_sp_api": 16,
+      "revised_sp_api": 14,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "MP02",
+          "check_id": "api/attributes/heldout-202",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP02",
+          "check_id": "api/attributes/boundary",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP02",
+          "check_id": "io/attributes",
+          "category": "B",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen38-max-off-upstream59-ofox-r7-20261128/run/MP02-sp",
+        "raw_checks_sha256": "fbbea2ec371851c8fa54da7e012540228bb62f003622a1040fb5f53318fe66a4",
+        "outcome_sha256": "5d5fe94d52b65355367c26452fc8b9ef317fcb010c7b53cd0f586464c69e7e37",
+        "trace_sha256": {
+          "delivery-receipt.json": "9bb40a2787a25c1d3a13c34b3b4aa6390bd0690e0a4498f28e86c481a39c2210",
+          "parent-trace.json": "e34b8be7c7df3f85f43f6f6ef8b27ad785bc98cdc5082e81a78db1bc139cb62f",
+          "native.jsonl": "d1502d2a5dfdb7b655abba265c388a7fbcdcda6e9f5c8a20177150d0997974a0",
+          "requests.jsonl": "237aab38f2d19117edab89df7bb0b8a9681e2ad737b326e5a61ec02988986a42"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/MP02-sp-a1",
+        "raw_checks_sha256": "05e4e3aa3d194f6ebb4a169a4f035bae2f014a348e9a31f39fa5f5fbfb2379b5",
+        "outcome_sha256": "4f148a0cda86c8cd373eeef869d07a130406065af554bedc0bd4585b49cd8264",
+        "trace_sha256": {
+          "delivery-receipt.json": "b0aaf701c3c288bf0737ee5288e3fdd43544f2e92477259bee31411ab2fbd376",
+          "parent-trace.json": "e0d2e183abae35b5d4767b629bc1907c8cca17ba6ab7f9ef222ae5a55d46bd11",
+          "native.jsonl": "96dc7a1d1641d77ad29ae2281bd1e685c7cdc313874a8d7f69786d9223a403e9",
+          "requests.jsonl": "c93d73c34dfd914aa2b2a2c01a9a0ba54a99e0f4be17830b110c830cb0a7987e"
+        }
+      }
+    },
+    {
+      "task": "MP04",
+      "origin": "父端实现／回退",
+      "symptom": "directory 的独立结果和落盘产物不一致。API 通过数持平，公开检查及三项交付检查失分。",
+      "offline_replay_or_trace": "预留轮次的宿主检查已发现失败，并将结果交回父端。父端耗尽轮次，发布回执为 parent_submission_check_not_reached。",
+      "old_sp_strict": false,
+      "revised_sp_strict": false,
+      "old_sp_api": 24,
+      "revised_sp_api": 24,
+      "revised_sp_public": false,
+      "checks_changed": [
+        {
+          "task": "MP04",
+          "check_id": "output/directory",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP04",
+          "check_id": "output/core_manifest",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP04",
+          "check_id": "output/final_report",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP04",
+          "check_id": "P/public-check",
+          "category": "P",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen38-max-off-upstream59-ofox-r7-20261128/run/MP04-sp",
+        "raw_checks_sha256": "ab3b326bf7c5fd275acef9f2204f206e8997d2bcf819f9d9e89f637f418bf462",
+        "outcome_sha256": "7faa4f3535c556b04fa378b9347b8cf42644690f213016389abd52940581943a",
+        "trace_sha256": {
+          "delivery-receipt.json": "cfd3d93da91eeb9bdeb221eda7cf78d2fd5a7329484fb5d78e065f114c855156",
+          "parent-trace.json": "6e175daca6d15f38add0de888043a72d4908aeb85378c7de94e47b1ce6b98af7",
+          "native.jsonl": "8cce9ab2c37b5e387cdf962df7fd6fe1148e8cdf9ada5c02ae070d47d4b575ee",
+          "requests.jsonl": "2b5c63495fcb8b745facdfef2919fcf683d1de5060a8bc838f9400f1f7865790"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/MP04-sp-a1",
+        "raw_checks_sha256": "5e41306e97bad6aed65769e088a22dccccc14ba4e4e17f178132bfc7e15923d8",
+        "outcome_sha256": "fefebeba30de3d5094824a2e4427ac386f051980f9108e6f97c00a106c548b96",
+        "trace_sha256": {
+          "delivery-receipt.json": "4ab3b346bea0d71c7e43c368c0d46abe34ff79950fb513371359c49c3395def3",
+          "parent-trace.json": "be72c943dd73dcdb9a5d55c02b0ceda3fc1864741f829da128b56a7cb6937c11",
+          "native.jsonl": "3367f5c7915829dd083439128c25f659c3dd33b1344ee42bc2de2485e212d3fd",
+          "requests.jsonl": "d49e20390516ca73ec6577dcebe0643ca54b151e588ad40c3bcc6532ac5a12d5"
+        }
+      }
+    },
+    {
+      "task": "MP06",
+      "origin": "父端实现／回退",
+      "symptom": "calendar 的 snapshots 从列表变成字典，且漏拒绝非法业务输入。",
+      "offline_replay_or_trace": "calendar 子交付未通过局部检查。回退时父端写入该模块，换回旧模块恢复六项 API 和独立 I/O。",
+      "old_sp_strict": false,
+      "revised_sp_strict": false,
+      "old_sp_api": 13,
+      "revised_sp_api": 7,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "MP06",
+          "check_id": "api/calendar/heldout-101",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP06",
+          "check_id": "api/calendar/heldout-202",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP06",
+          "check_id": "api/calendar/heldout-303",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP06",
+          "check_id": "api/calendar/boundary",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP06",
+          "check_id": "api/calendar/empty-collection",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP06",
+          "check_id": "api/calendar/invalid-business-field",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP06",
+          "check_id": "io/calendar",
+          "category": "B",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP06",
+          "check_id": "output/calendar",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP06",
+          "check_id": "output/notifications",
+          "category": "D",
+          "old_sp_pass": false,
+          "revised_sp_pass": true
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen38-max-off-upstream59-ofox-r6-20261128/run/MP06-sp",
+        "raw_checks_sha256": "bde2374cd65167d855b7a5b9284ad4464885e549189abfb7e4b7caea1f933252",
+        "outcome_sha256": "01e88ffb43fbbef8ecc381b5b1dba44bb2226d06bf0b542588c437e8c1e68872",
+        "trace_sha256": {
+          "delivery-receipt.json": "d997bdd3310898b8bd984de4ff4800c0f06c91e34384e2547281c89921f1a29f",
+          "parent-trace.json": "64fefe97ed91fb86180b99758bc4f346142f026cde9a6a981aaa9d093c20c7f2",
+          "native.jsonl": "2298878f6c26c61d8849ad0eb5552c8d041b52e1ad531804b16e2a5f0dcc26f2",
+          "requests.jsonl": "aaec2a3e3a20fc77ae0a79135ee14448ec21ac2f5b4b079a1166efb55b816abc"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/MP06-sp-a1",
+        "raw_checks_sha256": "6cfe0e253132def389528b8dfaac5e1abc14fb187365859c5f1daf8b45533b13",
+        "outcome_sha256": "fb4df1f4fcd3ef49e2b9df165e54605dac9c0d3b9d8733fa3870c453fcd5294e",
+        "trace_sha256": {
+          "delivery-receipt.json": "e2506ecaf173804eb5f8e85bb83ea30b31e0ffc76fd00a5f7542715899582ba7",
+          "parent-trace.json": "d6804095f2134d0e27d516f886eeed4068fb9c2ffe401ceaa49cb1989852b1c8",
+          "native.jsonl": "fbd7984ceff782499376a17404ac8b0a5ec30b2b154cbe8fd845e397179b19a9",
+          "requests.jsonl": "de1bef512f4f0b497c22e11769f607c5f4606e6844107d6de223ef29c05df7c1"
+        }
+      }
+    },
+    {
+      "task": "MP08",
+      "origin": "父端实现／回退",
+      "symptom": "migrate 丢弃应保留的未搬迁文件，outbox 又把完整文件清单当成附件清单。",
+      "offline_replay_or_trace": "全程串行。分别换回对应旧模块，两个模块各恢复五项 API 和一个独立 I/O。",
+      "old_sp_strict": false,
+      "revised_sp_strict": false,
+      "old_sp_api": 16,
+      "revised_sp_api": 6,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "MP08",
+          "check_id": "api/migrate/heldout-101",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "api/migrate/heldout-202",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "api/migrate/heldout-303",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "api/migrate/boundary",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "api/migrate/empty-collection",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "io/migrate",
+          "category": "B",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "output/migrate",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "api/outbox/heldout-101",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "api/outbox/heldout-202",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "api/outbox/heldout-303",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "api/outbox/boundary",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "api/outbox/empty-collection",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "io/outbox",
+          "category": "B",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "output/core_manifest",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP08",
+          "check_id": "output/final_report",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen38-max-off-upstream59-ofox-r7-20261128/run/MP08-sp",
+        "raw_checks_sha256": "eca9b52c02a5793e0cfd5f0a8228ff835cb8ab2733b40153a9c87e0ab0163df5",
+        "outcome_sha256": "d9fc398d245c79dfb3cc70aca9b82f8058b2f73abe4942edcb0eb19d64a2035d",
+        "trace_sha256": {
+          "delivery-receipt.json": "ba6c24955faa282cf2de0a3f99c3a776dbf87c2e57ec0c29276af7e1278607bd",
+          "parent-trace.json": "5d1ae30caf5c2c900f2be906b7718ce14845a85d19f998224d664f59e71f4f82",
+          "native.jsonl": "bd39585ee5b8adaa64e8038b73003cbc2b7a0eccfe0ea622058013604ca575db",
+          "requests.jsonl": "490e2bd30240c97a4aa5abff6d960fee0e4e68139c4b64559ec2c2fba3fff5b6"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/MP08-sp-a1",
+        "raw_checks_sha256": "41304d747434f1c1e810414762153fae9c2fa9c41b2046e4548797203c7bd11d",
+        "outcome_sha256": "4b715ae1ad8e29b63958dcb08a70c87b643261dae4cadfbb0db6ddee2967855b",
+        "trace_sha256": {
+          "delivery-receipt.json": "4b01f848407dfcd5d6c65275bc041b25e5a6dc189d3ef5aace82ccfcbe8baff0",
+          "parent-trace.json": "6e577b36a901fe0de431ee2e555513f9ff62954e3e20edf3f7356459ac9fab83",
+          "native.jsonl": "49063f1bd898823194c03e0497abf92375c452da5e1c01cc47b855ae5262db52",
+          "requests.jsonl": "233a9c26f098586a0684abc9acc1376058e358b240598048b3965bf307f04faf"
+        }
+      }
+    },
+    {
+      "task": "MP09",
+      "origin": "子端实现",
+      "symptom": "calendar 对顶层 null 抛 TypeError，契约要求 ValueError。",
+      "offline_replay_or_trace": "calendar 子产物原样采纳，换回旧模块恢复该项。",
+      "old_sp_strict": false,
+      "revised_sp_strict": false,
+      "old_sp_api": 27,
+      "revised_sp_api": 26,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "MP09",
+          "check_id": "api/calendar/invalid-top-level",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen-regression13-repeat3-tokenplan-adaptive-20261128/run/MP09-rep3-sp",
+        "raw_checks_sha256": "14480750e9a86933c3cee6e17385b53d721409a82d102957d531ffec7758e3b6",
+        "outcome_sha256": "d1ad41afbb075433ea2d74172287c7387b7ca43904eb6f3a981c74bf675075b7",
+        "trace_sha256": {
+          "delivery-receipt.json": "5069162955c140bfc6d16d82546a94b0ede6c8d860aca0d76ce085a5224e156e",
+          "parent-trace.json": "8047777f097de27cd3243cf813678b1a4af464c1c4b4f84d5cac09e3c4d95fc8",
+          "native.jsonl": "91ee51b00a97ebbbad8465db8455b7743ee079516366eea227e46c9a63102dc7",
+          "requests.jsonl": "19bab10146b67018a36387104266a9ecf528ef0222095cad00a34fe530af69c2"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/MP09-sp-a1",
+        "raw_checks_sha256": "f376d8410ec12a3820355cc739e7fe7b707e121371e93fb23ef7e636f60db679",
+        "outcome_sha256": "255a7456448ded7329b5031f235cf9f2875dc51de3b1957b9fd79ce56dd2c812",
+        "trace_sha256": {
+          "delivery-receipt.json": "0d23ebf75e8ba6e63d460f56ed292d4c83bcc0e89b728e0d85c52bdc45bd8c77",
+          "parent-trace.json": "96bbacd395db2a94ff40c2b163c7bb8084fe4442a899e8e57160a4d825bdd22d",
+          "native.jsonl": "aa7dff8cef18d4cf3d74be320770d970158cd8ee8d620500abd94e64d692ce21",
+          "requests.jsonl": "a7ce4e791ada5993d290cc9c9adae59d65af19c3e54e760b1cf1e976bfe2c8a5"
+        }
+      }
+    },
+    {
+      "task": "MP12",
+      "origin": "父端实现／回退",
+      "symptom": "父端 mail 模块仅用字符串前缀判断月份，接受 2026-13。",
+      "offline_replay_or_trace": "两个子端都交付，父端未按原样采纳 mail。换回旧 mail 模块恢复非法月份检查。",
+      "old_sp_strict": true,
+      "revised_sp_strict": false,
+      "old_sp_api": 21,
+      "revised_sp_api": 20,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "MP12",
+          "check_id": "api/mail/invalid-business-field",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen38-max-off-upstream59-ofox-r6-20261128/run/MP12-sp",
+        "raw_checks_sha256": "c5b315dd8886c081b620af75cf254a5108bc12ccdef4950c4682141b33470620",
+        "outcome_sha256": "b00b9302ab019878b3ddc3377db6c56a04deca94bbb91196b813cf633ef6b586",
+        "trace_sha256": {
+          "delivery-receipt.json": "29b89d05a14108ac819447bdfec8f067bcce61d0125d446f968e03e361650bba",
+          "parent-trace.json": "e8fce105b608794959371926f4739d37a414b2d2acdf4f316203071bac0ab2b2",
+          "native.jsonl": "5f03306e76393202c7df3fce43b03b976336380125022d6d52e2ec6975285678",
+          "requests.jsonl": "07ffe10f8b092787b671a5ae8df472a46af4cb8f8b82b04e089579fb777611db"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/MP12-sp-a1",
+        "raw_checks_sha256": "da1c1f226318d89015e0327ceb478093b4fb1b09c9fc7d76c9a14e4b336d856e",
+        "outcome_sha256": "b887d2399dc8b392e938a9c9a19af556acebc5e7e5b1e50c776846dd4cc3515c",
+        "trace_sha256": {
+          "delivery-receipt.json": "cf30c5cc3f604781ab96a503254cb88005ef12abf510199e084dea38a2c1cd35",
+          "parent-trace.json": "0fb9c0aeae4fa8417c44aee985ec1766dd45b4cf1e770fff5f4d6b532657f2c3",
+          "native.jsonl": "c0cabeff61816009a153271a2ab2d27f6fb4c35bb2e2c046be7a83f4287f72cb",
+          "requests.jsonl": "6438ad05343d042c285c6dc5674dcae407d6ecc83a7aeb7d7263333b60934649"
+        }
+      }
+    },
+    {
+      "task": "MP22",
+      "origin": "父端实现／回退",
+      "symptom": "names 和 subjects 改写了冒号、句点后的契约空格，连带影响 I/O 和下游产物。",
+      "offline_replay_or_trace": "全程串行。换回两个旧模块，各自恢复四项 API 及独立 I/O。",
+      "old_sp_strict": true,
+      "revised_sp_strict": false,
+      "old_sp_api": 21,
+      "revised_sp_api": 13,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "MP22",
+          "check_id": "api/names/heldout-101",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "api/names/heldout-202",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "api/names/heldout-303",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "api/names/boundary",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "io/names",
+          "category": "B",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "output/names",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "api/subjects/heldout-101",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "api/subjects/heldout-202",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "api/subjects/heldout-303",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "api/subjects/boundary",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "io/subjects",
+          "category": "B",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "output/subjects",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "output/catalog",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "output/core_manifest",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP22",
+          "check_id": "output/final_report",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen38-max-off-upstream59-ofox-r6-20261128/run/MP22-sp",
+        "raw_checks_sha256": "68c3d580fb6e7753dcde4d370ab8ff1f55d517682c8a62e668de1b0bbc54b480",
+        "outcome_sha256": "784f39c0c4b7998aafd59090713d4873ec15b63353ea425f0b2a53d2a17e9765",
+        "trace_sha256": {
+          "delivery-receipt.json": "12abe648f33ad6153fed517fa25cfbc4dc807a7502f1c46479e19765ee19ce5f",
+          "parent-trace.json": "847881cd2c5c905e9e74f0cc0083caa079dde30cbc6b1fc47c0ffe047bca8dee",
+          "native.jsonl": "368a768f283cb8dbbf927ccfb1b7b3444f28da04249d4069c8a9a4a08ec24d0a",
+          "requests.jsonl": "4e083e57d9ba6cde4524603ce3ad4c9102e3a1ade89e42ebf163228cf439cb02"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/MP22-sp-a1",
+        "raw_checks_sha256": "d30cc0cff546ef0f1ef0a5fbe13ba4db7be68dfb0cdcb6389d2a898a672f7b53",
+        "outcome_sha256": "3cfdb74dfd6d7fe2fc32ebd1aea545a790085ac1c50cd006167ac5fe59559db0",
+        "trace_sha256": {
+          "delivery-receipt.json": "8836a82175e57632e6bf1d5f57845e7cbc67aac20a1f0a69fecfbf3c1efc2737",
+          "parent-trace.json": "da9592dfaa178a8d24a1b3c359333fcb62f455b1015be302b567377cab59cd90",
+          "native.jsonl": "5982ed0035da606038dc982d78fc0163b9c25b949dfff8ec655b3a1fac824472",
+          "requests.jsonl": "3ba3f2aaa38c8af28911b564d5bc7ff76efdd2d21a43ca4fc6f47645f080719c"
+        }
+      }
+    },
+    {
+      "task": "MP24",
+      "origin": "混合",
+      "symptom": "eu 和 students 都对顶层 null 抛 TypeError，契约要求 ValueError。",
+      "offline_replay_or_trace": "eu 来自原样采纳的子端；students 来自父端 apply_patch。两检查各自换回旧模块后恢复。",
+      "old_sp_strict": false,
+      "revised_sp_strict": false,
+      "old_sp_api": 24,
+      "revised_sp_api": 22,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "MP24",
+          "check_id": "api/eu/invalid-top-level",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP24",
+          "check_id": "api/students/invalid-top-level",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MP24",
+          "check_id": "output/final_report",
+          "category": "D",
+          "old_sp_pass": false,
+          "revised_sp_pass": true
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen38-max-off-upstream59-ofox-r7-20261128/run/MP24-sp",
+        "raw_checks_sha256": "0e35b6192192f6fff7ad4e13657e83fab399b5b3a18a3b807def298789d54c37",
+        "outcome_sha256": "4af72851d2a4bfcc8e7e331201f2216145c522f802a05b43a88b5d5575864117",
+        "trace_sha256": {
+          "delivery-receipt.json": "8c729f5f4791686e7c3297729ab7fe68230c1277289844022beaff3098c219e0",
+          "parent-trace.json": "6f7da0f05f4c19079501aa5227e7bea4425ec89f8ec6451b637eefc81147c6b7",
+          "native.jsonl": "fbd77d706dac563fbdcc9c702265b85852e686a2d3944778ca03647dc2ecd26c",
+          "requests.jsonl": "05369628b74561fed2967e85369abe7afb54c7ddb436b7af91b3252cae98c2c7"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/MP24-sp-a1",
+        "raw_checks_sha256": "36df676aeaff25c71b30a47695d1dd44852a220e034f791dd175fa2e1a8dca24",
+        "outcome_sha256": "89fb3151f0c19f6cc309572c2168a84a5183c6a30950fed031c79a34da39f650",
+        "trace_sha256": {
+          "delivery-receipt.json": "9589d2858755fcab379b090517e0923f4321108431b52ca95c6d512979352a65",
+          "parent-trace.json": "1b029e5897b35dffce1f5933da2fbced371d843ca93d034732dd9dd862cbfdea",
+          "native.jsonl": "d5282b6f021337fac56cfaa2ae66b2641678094d87f69f93b1fb0a67a689e8d7",
+          "requests.jsonl": "d247408e935f7d95ffb388bd579a8623786f5ceeeb1a5d5b56530edf01050753"
+        }
+      }
+    },
+    {
+      "task": "MS14",
+      "origin": "父端整合",
+      "symptom": "父端找到基数最小的修复集合就停止枚举，漏掉更大但按包含关系仍最小的集合。",
+      "offline_replay_or_trace": "两路子产物均原样采纳。只换旧 integration.py，六项 API 恢复。",
+      "old_sp_strict": false,
+      "revised_sp_strict": false,
+      "old_sp_api": 9,
+      "revised_sp_api": 3,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "MS14",
+          "check_id": "A/late-correction",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MS14",
+          "check_id": "A/shared-provider",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MS14",
+          "check_id": "A/proper-superset",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MS14",
+          "check_id": "A/clipped-windows",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MS14",
+          "check_id": "A/one-event-two-branches",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MS14",
+          "check_id": "A/retrospective",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MS14",
+          "check_id": "B/clean-build-1",
+          "category": "B",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MS14",
+          "check_id": "D/cli-artifact-1",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen-regression13-repeat3-tokenplan-adaptive-20261128/run/MS14-rep3-sp",
+        "raw_checks_sha256": "dd2c93d02cc9acbb6836a2b16da3f4db0ad385a50835f5b098eaae59f5f60af7",
+        "outcome_sha256": "a712d02f0b71eed2b31b4d08907bf0187aabee04fe553ac525ca49444b9c51a8",
+        "trace_sha256": {
+          "delivery-receipt.json": "5f7b9ac4df855c3a577e292fc3a39eb8ff5b7b0a72da2ebf63e8b6ee57adb6cf",
+          "parent-trace.json": "7707ff9124e93e7953899a986fa7b9abccc38c69d60a7cbc5b51f3946cb8490e",
+          "native.jsonl": "9fc2bb31d9aec85034e34fc8d58081e2cd59f6463bc981b878e5b5b6f8e83be7",
+          "requests.jsonl": "2c46edf51ca023562ae7be8eb5e4619168d547e8e9cf69008f3d5d60ce1e5e5b"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/MS14-sp-a1",
+        "raw_checks_sha256": "97da0c6697bd612bb9fd3df9e7fde336a6665ba2a7aabecaf98ee419bdcf78df",
+        "outcome_sha256": "21afbbdbfeb7102cd5dbb2e51abf29cd033a0182b3a0522bcad1af8c3aa10c0e",
+        "trace_sha256": {
+          "delivery-receipt.json": "758b104b737437f8e136a8a7172115cafe34fce73270e2a91e7f2f432501b399",
+          "parent-trace.json": "b1cabdd35fca91c124f0635e84d5476b94fbec3eb64c1eb60ae0f82b22cb5c08",
+          "native.jsonl": "eb5a2b6fa0f724b8300046d0e5bdc80e1857c90ddbadf6d4ef4360ab7b26eb53",
+          "requests.jsonl": "3694f74257117ca6dce63aa807d28f546747799e802ccf5abf71593ba542bcea"
+        }
+      }
+    },
+    {
+      "task": "MS28",
+      "origin": "父端整合",
+      "symptom": "父端统计单个连通分量中的峰值紧集，遗漏等峰分量之间的组合。",
+      "offline_replay_or_trace": "两路子产物均原样采纳。只换旧 integration.py，三项 API 恢复。",
+      "old_sp_strict": false,
+      "revised_sp_strict": false,
+      "old_sp_api": 9,
+      "revised_sp_api": 6,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "MS28",
+          "check_id": "A/identical-peaks",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MS28",
+          "check_id": "A/hidden-implication",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MS28",
+          "check_id": "A/unequal-components",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MS28",
+          "check_id": "B/clean-build-1",
+          "category": "B",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "MS28",
+          "check_id": "D/cli-artifact-1",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen38-max-off-upstream59-ofox-r6-20261128/run/MS28-sp",
+        "raw_checks_sha256": "158b122ef7b04fcb84ea97d4b40fdae5ca87917de3ff094ba2fcee0f273d8671",
+        "outcome_sha256": "8a8269f777082087da2fdcd2f95f143494a66815d3ea093fd0bbf292ce2c8897",
+        "trace_sha256": {
+          "delivery-receipt.json": "9145fbe180cb176093ffe18cbcd0b66670841fa1a2f4ee34ca7a8b44167f7a9f",
+          "parent-trace.json": "21b7facba6f34dbe491980d1b9b6ea281ee774d0382f444138263dae485f4e34",
+          "native.jsonl": "f46cc2047426fafad5ee11412c513eead61502cd7967faa87ee6751aa3bc823f",
+          "requests.jsonl": "ee7f94aa922782e70132476a4be84d19948b0d23a6ba8bbc88d16e9b41c7f754"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/MS28-sp-a1",
+        "raw_checks_sha256": "922df18e7df1cbaa673a3e84fd110d8b9b0fc79c692c16a26b5e3a960a1a7918",
+        "outcome_sha256": "532537158f02d548f1233cbc948f22040619fd0c5943d1aebf62686dda9f3c09",
+        "trace_sha256": {
+          "delivery-receipt.json": "3e145f5bbd5c94dac56db939e47816d08ed4770e63cfb66e1da92dfe3df0d6f3",
+          "parent-trace.json": "bfe598c17f4d7287ccf50dc3ceed459bae24795c8ce547068537aa33ae58ea8f",
+          "native.jsonl": "536bf4159591f612524f8210ee86234acc6c7b82be5a746e537d71524977ffd4",
+          "requests.jsonl": "73a478fa5c6ddd0eff9a5483a24c4264e489460ff552bf56eb67457211f35664"
+        }
+      }
+    },
+    {
+      "task": "MS41",
+      "origin": "子端实现",
+      "symptom": "永久自循环状态令方程奇异，子端求解器把入口到答案 B 的吸收概率错误置零。",
+      "offline_replay_or_trace": "只换旧 answer_absorption 子组件恢复 no-correct。父端复验覆盖多个入口，但使用同一公开输入。",
+      "old_sp_strict": true,
+      "revised_sp_strict": false,
+      "old_sp_api": 11,
+      "revised_sp_api": 10,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "MS41",
+          "check_id": "A/no-correct",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen38-max-off-upstream59-ofox-r6-20261128/run/MS41-sp",
+        "raw_checks_sha256": "f1c2df3ee9441044f421518c24499ce1607897b1bf97736dcf6831bf496e0d0d",
+        "outcome_sha256": "c305c5e4a1ac5b58e61d9b60c80b57fe975cc6932973baa9564635f984e67682",
+        "trace_sha256": {
+          "delivery-receipt.json": "792ba596d0905ea65209eb74ef6a52a5a412e9f9ece92b6ef9bb0f5bae036215",
+          "parent-trace.json": "d21d7b01cf94d0ebf16d896b85d1cdb70673908ab7ff7511f016f3af666738cc",
+          "native.jsonl": "d23b50ae6dd129fa726082f86e25c2d2d1f972f32b88be1f90b78730523882a1",
+          "requests.jsonl": "bd2735e1b3daf627ffd7d2421181167d8c41f5be29f3ecf0402ae7623c268317"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/MS41-sp-a1",
+        "raw_checks_sha256": "9eb92801a450ece35fbfa6d9282aa948d13ef3670fac3c48e44c7fec65665537",
+        "outcome_sha256": "6775c1ffdbda70fae61f43341296ce6feb7d8f3dd8265902089701aa0274069c",
+        "trace_sha256": {
+          "delivery-receipt.json": "8eda0dcc89882fb418c940508a224bb608862188765264b2abe0af1097c43d1f",
+          "parent-trace.json": "33cdafa20684497dc5f963ae70a8a9bae8fe3d74c4de2cecd89ba92ff2c8fc4e",
+          "native.jsonl": "a91208fab065b431dac77d28494453b089e602728c7cd6aef03df272b8099849",
+          "requests.jsonl": "2c54dd2429cd2b1db1043868fede2f80c220bc20eca5b6b906e0b36773640679"
+        }
+      }
+    },
+    {
+      "task": "N22",
+      "origin": "父端实现／回退",
+      "symptom": "Git 归档只收集文件，打包后缺失 .git/refs，解包目录无法被 Git 识别。",
+      "offline_replay_or_trace": "全程串行。三个失败归档均在临时解包目录补齐空引用目录后通过 Git 对象、文件及提交日志检查。",
+      "old_sp_strict": true,
+      "revised_sp_strict": false,
+      "old_sp_api": 9,
+      "revised_sp_api": 6,
+      "revised_sp_public": true,
+      "checks_changed": [
+        {
+          "task": "N22",
+          "check_id": "A/cleaned_repo/1",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "N22",
+          "check_id": "A/cleaned_repo/2",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "N22",
+          "check_id": "A/cleaned_repo/3",
+          "category": "A",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "N22",
+          "check_id": "B/cleaned_repo",
+          "category": "B",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "N22",
+          "check_id": "D/cleaned_repo",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        },
+        {
+          "task": "N22",
+          "check_id": "D/artifact/outputs/cleaned-repo.tar.gz",
+          "category": "D",
+          "old_sp_pass": true,
+          "revised_sp_pass": false
+        }
+      ],
+      "old_sp": {
+        "attempt_dir": "nanobot-sp-qwen-regression13-repeat3-tokenplan-adaptive-20261128/run/N22-rep3-sp",
+        "raw_checks_sha256": "9f63903811e1f56e48c10a8fb42dda34895bcc06ec4443ee43f38443bbd091fc",
+        "outcome_sha256": "ba192e58df446a8548e31150f102567b12d826cf42da82ba1df77f401902b6a8",
+        "trace_sha256": {
+          "delivery-receipt.json": "0d11c8574eb9c6fa064258c5b272f915c31261ac950b51881e8430b18cdc1599",
+          "parent-trace.json": "03c0e60876b2808c9426d084fab654a6cbca4350db3412b2acbcdc6e05d6faf6",
+          "native.jsonl": "c3857452496f29e98918ec03542509026829b4c06ecc660c7805b39a187a38a8",
+          "requests.jsonl": "48363054c09e81717dc9812831a017b6dc72a08061977732e1d93526bc4b7f39"
+        }
+      },
+      "revised_sp": {
+        "attempt_dir": "nanobot-sp-qwen38max-upstream59-r2-20261129/run/attempts/N22-sp-a1",
+        "raw_checks_sha256": "6f455c61ab833e42d8b0218e22b7c8aa3b0c46947ffd9112519a02a7a266195b",
+        "outcome_sha256": "68e014de9cab029ac3376f22d560074eb2b4f8ebbafe0d6e2fae18117e37dd35",
+        "trace_sha256": {
+          "delivery-receipt.json": "a30d4a006ed2beae27d9232131255f70d2d51077f279535460b42fe850b49d0d",
+          "parent-trace.json": "23729e46d6f5858587a0998306b6135414c0753bc2a56f686ff7a12899b356c4",
+          "native.jsonl": "5d321718fbd0a2aa9e14952e4cf4d092e1d49fa51600dbe83e7271524774170c",
+          "requests.jsonl": "07e98d8c20c2dca669613c8b40119c1738ae926ff3d12c1d6eb5ad415e2ce5a2"
+        }
+      }
+    }
+  ],
+  "method": "Read-only archive and trace review plus isolated offline test with selected old files substituted in a temporary new tree. Frozen grading and scores were preserved."
+}
