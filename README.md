@@ -28,6 +28,8 @@ python3 validate_release.py
 
 ## 结果
 
+[DeepSeek 三套完整汇总 · 新版LATTE、DSH＋SP、Nanobot＋SP](results/upstream59-deepseek-latte-dshsp-nanobotsp-summary-20261129/README.md) · [三模型总账入口](results/upstream59-deepseek-latte-dshsp-nanobotsp-summary-20261129/总账报告入口-20261129.md) · [59题矩阵](results/upstream59-deepseek-latte-dshsp-nanobotsp-summary-20261129/DeepSeek三套完整汇总-20261129/逐题矩阵.md)。177个最终题位、254条历史评分；补齐正式公开P，含API、严格通过、reward、完整E2E、tokens、缓存、统一峰价估算与补跑/异常说明。旧结果及215份按内容去重的正式评分副本保留。
+
 [Qwen3.8-Max · Nanobot＋SP 与原生 Nanobot 的 59 题三组报告](results/upstream59-v21-nanobot-sp-qwen-three-arm-20261129/README.md) · [逐题对照](results/upstream59-v21-nanobot-sp-qwen-three-arm-20261129/paired.csv) · [总览图](results/upstream59-v21-nanobot-sp-qwen-three-arm-20261129/overview.png)。主表对比新版 Nanobot＋SP 与原生 Nanobot，旧版保留为历史对照。包含缓存分项计费复算，以及严格通过回落和 API 丢分的离线归因。
 
 [旧版 SP＋Nanobot 与原生 Nanobot 的历史对照](results/upstream59-v21-nanobot-sp-vs-native-20261128/README.md) · [逐题数据](results/upstream59-v21-nanobot-sp-vs-native-20261128/paired.csv) · [指标图](results/upstream59-v21-nanobot-sp-vs-native-20261128/overview.png)。包含严格通过、API、reward、完整 E2E、tokens、费用与五道回落题的 trace 归因。
