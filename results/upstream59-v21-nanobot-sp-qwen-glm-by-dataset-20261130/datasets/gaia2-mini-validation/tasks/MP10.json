@@ -1,0 +1,393 @@
+{
+  "task": "MP10",
+  "title": "晚宴计划、联系人定位与餐具采购",
+  "cohort": "mp25",
+  "upstream_dataset": "GAIA2 公开 mini / validation",
+  "registry_sha256": "f69ab51614c51d0f6064130ac18251ff79d1cbb97b78f529544c0073bf338855",
+  "models": {
+    "qwen": {
+      "model": "Qwen3.8-Max（关闭推理）",
+      "runtime_policy": "codex-offer-component-readiness-v1",
+      "source_run": "qwen-revised-token-plan",
+      "attempt": "MP10-sp-a1",
+      "reward": "2.000000",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": true,
+      "api_passed": 22,
+      "api_total": 22,
+      "registered_passed": 31,
+      "registered_total": 31,
+      "e2e_seconds": 283.284246,
+      "solve_seconds": 259.926559,
+      "input_tokens": 591476,
+      "output_tokens": 12812,
+      "total_tokens": 604288,
+      "cache_hit_input_tokens": 523264,
+      "cache_miss_input_tokens": 68212,
+      "estimated_cost_cny": "2.0646720",
+      "requests_sent": 38,
+      "requests_settled": 38,
+      "usage_unknown": 0,
+      "children_created": 2,
+      "children_with_model_work": 2,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "08a06fa49b217b340aac2c45fca6b10d51b1e5dfe431053e38d9a547cd33d549",
+      "checks": [
+        {
+          "id": "api/dinner/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/invalid-business-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/domain-nonfinite-used-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/dinner",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/dinner",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/contact/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/contact/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/contact/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/contact/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/contact/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/contact/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/contact/domain-nonfinite-used-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/contact",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/contact",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/domain-nonfinite-used-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/shopping",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/shopping",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/core_manifest",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/final_report",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "enhanced_public_spec": false
+    },
+    "glm": {
+      "model": "GLM-5.3（推理 low）",
+      "runtime_policy": "codex-offer-component-readiness-v3",
+      "source_run": "glm-resume-v3",
+      "attempt": "MP10-sp-a1",
+      "reward": "2.000000",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": true,
+      "api_passed": 22,
+      "api_total": 22,
+      "registered_passed": 31,
+      "registered_total": 31,
+      "e2e_seconds": 243.01562,
+      "solve_seconds": 233.71229,
+      "input_tokens": 413772,
+      "output_tokens": 12028,
+      "total_tokens": 425800,
+      "cache_hit_input_tokens": 348864,
+      "cache_miss_input_tokens": 64908,
+      "estimated_cost_cny": "1.5537760",
+      "requests_sent": 23,
+      "requests_settled": 23,
+      "usage_unknown": 0,
+      "children_created": 0,
+      "children_with_model_work": 0,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "08a06fa49b217b340aac2c45fca6b10d51b1e5dfe431053e38d9a547cd33d549",
+      "checks": [
+        {
+          "id": "api/dinner/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/invalid-business-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/dinner/domain-nonfinite-used-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/dinner",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/dinner",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/contact/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/contact/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/contact/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/contact/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/contact/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/contact/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/contact/domain-nonfinite-used-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/contact",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/contact",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/shopping/domain-nonfinite-used-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/shopping",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/shopping",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/core_manifest",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/final_report",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "carried_old_result": false,
+      "reran_interrupted_attempt": true,
+      "enhanced_public_spec": false
+    }
+  }
+}

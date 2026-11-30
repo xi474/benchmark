@@ -1,0 +1,403 @@
+{
+  "task": "MP03",
+  "title": "三种挂载格式的离线事实归并",
+  "cohort": "mp25",
+  "upstream_dataset": "SWE-bench Pro V2",
+  "registry_sha256": "374a6e73190188d29e4d4e8e13c96c295886adea8aebbe3c41885680bd3dd200",
+  "models": {
+    "qwen": {
+      "model": "Qwen3.8-Max（关闭推理）",
+      "runtime_policy": "codex-offer-component-readiness-v1",
+      "source_run": "qwen-revised-token-plan",
+      "attempt": "MP03-sp-a1",
+      "reward": "2.000000",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": true,
+      "api_passed": 21,
+      "api_total": 21,
+      "registered_passed": 32,
+      "registered_total": 32,
+      "e2e_seconds": 427.084095,
+      "solve_seconds": 412.270381,
+      "input_tokens": 1172862,
+      "output_tokens": 20599,
+      "total_tokens": 1193461,
+      "cache_hit_input_tokens": 1077504,
+      "cache_miss_input_tokens": 95358,
+      "estimated_cost_cny": "3.5021160",
+      "requests_sent": 71,
+      "requests_settled": 71,
+      "usage_unknown": 0,
+      "children_created": 2,
+      "children_with_model_work": 2,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "2274de177691826f812c793a3d794fc96588b15caf9b64e2518eac4cb18e20aa",
+      "checks": [
+        {
+          "id": "api/fstab/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/fstab/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/fstab/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/fstab/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/fstab/empty-inputs",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/fstab/invalid-business-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/fstab",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/fstab",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/aix/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/aix/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/aix/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/aix/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/aix/empty-inputs",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/aix",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/aix",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/mount/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/mount/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/mount/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/mount/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/mount/empty-inputs",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/mount",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/mount",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/merged/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/merged/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/merged/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/merged/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/merged/empty-inputs",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/merged",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/merged",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/core_manifest",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/final_report",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "enhanced_public_spec": false
+    },
+    "glm": {
+      "model": "GLM-5.3（推理 low）",
+      "runtime_policy": "codex-offer-component-readiness-v1",
+      "source_run": "glm-carried-v1",
+      "attempt": "MP03-sp-a1",
+      "reward": "2.000000",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": true,
+      "api_passed": 21,
+      "api_total": 21,
+      "registered_passed": 32,
+      "registered_total": 32,
+      "e2e_seconds": 308.118066,
+      "solve_seconds": 296.406953,
+      "input_tokens": 414022,
+      "output_tokens": 12101,
+      "total_tokens": 426123,
+      "cache_hit_input_tokens": 393216,
+      "cache_miss_input_tokens": 20806,
+      "estimated_cost_cny": "1.2917080",
+      "requests_sent": 21,
+      "requests_settled": 21,
+      "usage_unknown": 0,
+      "children_created": 0,
+      "children_with_model_work": 0,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "2274de177691826f812c793a3d794fc96588b15caf9b64e2518eac4cb18e20aa",
+      "checks": [
+        {
+          "id": "api/fstab/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/fstab/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/fstab/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/fstab/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/fstab/empty-inputs",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/fstab/invalid-business-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/fstab",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/fstab",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/aix/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/aix/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/aix/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/aix/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/aix/empty-inputs",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/aix",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/aix",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/mount/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/mount/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/mount/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/mount/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/mount/empty-inputs",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/mount",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/mount",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/merged/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/merged/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/merged/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/merged/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/merged/empty-inputs",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/merged",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/merged",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/core_manifest",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/final_report",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "carried_old_result": true,
+      "reran_interrupted_attempt": false,
+      "enhanced_public_spec": false
+    }
+  }
+}

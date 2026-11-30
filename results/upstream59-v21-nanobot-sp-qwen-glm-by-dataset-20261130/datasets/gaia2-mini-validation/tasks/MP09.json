@@ -1,0 +1,473 @@
+{
+  "task": "MP09",
+  "title": "两场座谈会、群邀请与物资采购",
+  "cohort": "mp25",
+  "upstream_dataset": "GAIA2 公开 mini / validation",
+  "registry_sha256": "2e8b136b53c7353f11ed6520026f5bb46fdd64c4903036a5c974d6d6bcad1c20",
+  "models": {
+    "qwen": {
+      "model": "Qwen3.8-Max（关闭推理）",
+      "runtime_policy": "codex-offer-component-readiness-v1",
+      "source_run": "qwen-revised-token-plan",
+      "attempt": "MP09-sp-a1",
+      "reward": "0.948718",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": false,
+      "api_passed": 26,
+      "api_total": 28,
+      "registered_passed": 37,
+      "registered_total": 39,
+      "e2e_seconds": 377.624695,
+      "solve_seconds": 349.731995,
+      "input_tokens": 625956,
+      "output_tokens": 18673,
+      "total_tokens": 644629,
+      "cache_hit_input_tokens": 518656,
+      "cache_miss_input_tokens": 107300,
+      "estimated_cost_cny": "2.7378120",
+      "requests_sent": 47,
+      "requests_settled": 47,
+      "usage_unknown": 0,
+      "children_created": 2,
+      "children_with_model_work": 2,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "74da6f47d03048c386dc0c2f38dd46b97103fc54ae83fc9a195cbfa87c2df8e5",
+      "checks": [
+        {
+          "id": "api/calendar/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/invalid-top-level",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/calendar/invalid-business-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/domain-nonfinite-used-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/calendar",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/calendar",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/invitees/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/invitees/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/invitees/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/invitees/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/invitees/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/invitees/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/invitees",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/invitees",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/domain-nonfinite-used-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/supplies",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/supplies",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/commit/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/commit/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/commit/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/commit/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/commit/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/commit/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/commit/domain-nonfinite-used-field",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "io/commit",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/commit",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/core_manifest",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/final_report",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "enhanced_public_spec": false
+    },
+    "glm": {
+      "model": "GLM-5.3（推理 low）",
+      "runtime_policy": "codex-offer-component-readiness-v1",
+      "source_run": "glm-carried-v1",
+      "attempt": "MP09-sp-a1",
+      "reward": "2.000000",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": true,
+      "api_passed": 28,
+      "api_total": 28,
+      "registered_passed": 39,
+      "registered_total": 39,
+      "e2e_seconds": 237.043541,
+      "solve_seconds": 225.504627,
+      "input_tokens": 238629,
+      "output_tokens": 9508,
+      "total_tokens": 248137,
+      "cache_hit_input_tokens": 221184,
+      "cache_miss_input_tokens": 17445,
+      "estimated_cost_cny": "0.8481520",
+      "requests_sent": 15,
+      "requests_settled": 15,
+      "usage_unknown": 0,
+      "children_created": 0,
+      "children_with_model_work": 0,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "e47b7acb7dbd369e53677cd339e189a34b415a433b6f470a2f85850b1b080170",
+      "checks": [
+        {
+          "id": "api/calendar/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/invalid-business-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/domain-nonfinite-used-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/calendar",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/calendar",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/invitees/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/invitees/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/invitees/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/invitees/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/invitees/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/invitees/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/invitees",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/invitees",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/supplies/domain-nonfinite-used-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/supplies",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/supplies",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/commit/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/commit/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/commit/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/commit/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/commit/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/commit/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/commit/domain-nonfinite-used-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/commit",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/commit",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/core_manifest",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/final_report",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "carried_old_result": true,
+      "reran_interrupted_attempt": false,
+      "enhanced_public_spec": false
+    }
+  }
+}

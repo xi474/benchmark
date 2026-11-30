@@ -1,0 +1,363 @@
+{
+  "task": "MP08",
+  "title": "节日照片迁移后发送与缺失报告",
+  "cohort": "mp25",
+  "upstream_dataset": "GAIA2 公开 mini / validation",
+  "registry_sha256": "72903e345740aa7e146a9391cfbc6fb423d1232532d7cda3de3c02995330b2d0",
+  "models": {
+    "qwen": {
+      "model": "Qwen3.8-Max（关闭推理）",
+      "runtime_policy": "codex-offer-component-readiness-v1",
+      "source_run": "qwen-revised-token-plan",
+      "attempt": "MP08-sp-a1",
+      "reward": "0.357143",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": false,
+      "api_passed": 6,
+      "api_total": 19,
+      "registered_passed": 10,
+      "registered_total": 28,
+      "e2e_seconds": 180.044513,
+      "solve_seconds": 158.695828,
+      "input_tokens": 594799,
+      "output_tokens": 7138,
+      "total_tokens": 601937,
+      "cache_hit_input_tokens": 562048,
+      "cache_miss_input_tokens": 32751,
+      "estimated_cost_cny": "1.4930520",
+      "requests_sent": 33,
+      "requests_settled": 33,
+      "usage_unknown": 0,
+      "children_created": 0,
+      "children_with_model_work": 0,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "035cd366575fdb8f38125b8710f8d5faae1227d8ac8759fd64e6bedf0045032b",
+      "checks": [
+        {
+          "id": "api/classify/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/classify/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/classify/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/classify/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/classify/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/classify/invalid-top-level",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/classify/invalid-business-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/classify",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/classify",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/migrate/heldout-101",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/migrate/heldout-202",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/migrate/heldout-303",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/migrate/boundary",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/migrate/empty-collection",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/migrate/invalid-top-level",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "io/migrate",
+          "group": "B",
+          "passed": false
+        },
+        {
+          "id": "output/migrate",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "api/outbox/heldout-101",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/outbox/heldout-202",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/outbox/heldout-303",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/outbox/boundary",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/outbox/empty-collection",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/outbox/invalid-top-level",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "io/outbox",
+          "group": "B",
+          "passed": false
+        },
+        {
+          "id": "output/outbox",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/core_manifest",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "output/final_report",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "enhanced_public_spec": false
+    },
+    "glm": {
+      "model": "GLM-5.3（推理 low）",
+      "runtime_policy": "codex-offer-component-readiness-v2",
+      "source_run": "glm-phase1-v2",
+      "attempt": "MP08-sp-a1",
+      "reward": "2.000000",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": true,
+      "api_passed": 19,
+      "api_total": 19,
+      "registered_passed": 28,
+      "registered_total": 28,
+      "e2e_seconds": 206.120849,
+      "solve_seconds": 196.818876,
+      "input_tokens": 248339,
+      "output_tokens": 8194,
+      "total_tokens": 256533,
+      "cache_hit_input_tokens": 232448,
+      "cache_miss_input_tokens": 15891,
+      "estimated_cost_cny": "0.8214560",
+      "requests_sent": 16,
+      "requests_settled": 16,
+      "usage_unknown": 0,
+      "children_created": 0,
+      "children_with_model_work": 0,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "6023f485261abf558057d9b4547f282d866eac1546a5b27d34fddf2a6606090c",
+      "checks": [
+        {
+          "id": "api/classify/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/classify/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/classify/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/classify/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/classify/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/classify/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/classify/invalid-business-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/classify",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/classify",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/migrate/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/migrate/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/migrate/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/migrate/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/migrate/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/migrate/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/migrate",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/migrate",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/outbox/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/outbox/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/outbox/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/outbox/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/outbox/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/outbox/invalid-top-level",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/outbox",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/outbox",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/core_manifest",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/final_report",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "carried_old_result": false,
+      "reran_interrupted_attempt": false,
+      "enhanced_public_spec": false
+    }
+  }
+}

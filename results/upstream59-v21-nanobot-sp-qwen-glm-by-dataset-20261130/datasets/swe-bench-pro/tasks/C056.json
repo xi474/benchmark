@@ -1,0 +1,213 @@
+{
+  "task": "C056",
+  "title": "带依赖批次的单次委派与重试回放",
+  "cohort": "c20",
+  "upstream_dataset": "SWE-bench Pro",
+  "registry_sha256": "57008715783c99a7cb206a618572818e169f40469f4baa6814b3cb227c6f0442",
+  "models": {
+    "qwen": {
+      "model": "Qwen3.8-Max（关闭推理）",
+      "runtime_policy": "codex-offer-component-readiness-v1",
+      "source_run": "qwen-revised-token-plan",
+      "attempt": "C056-sp-a1",
+      "reward": "2.000000",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": true,
+      "api_passed": 9,
+      "api_total": 9,
+      "registered_passed": 13,
+      "registered_total": 13,
+      "e2e_seconds": 215.053626,
+      "solve_seconds": 176.583078,
+      "input_tokens": 399408,
+      "output_tokens": 6421,
+      "total_tokens": 405829,
+      "cache_hit_input_tokens": 349824,
+      "cache_miss_input_tokens": 49584,
+      "estimated_cost_cny": "1.3509000",
+      "requests_sent": 28,
+      "requests_settled": 28,
+      "usage_unknown": 0,
+      "children_created": 2,
+      "children_with_model_work": 2,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "e901b11d084598e818e4651a577cd77a1756d109b18a8260f131c15e130ee0ec",
+      "checks": [
+        {
+          "id": "A/single-retry",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/chain",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/diamond",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/fanout",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/two-sources",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/same-host",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/unused-feed",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/uneven-depth",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/independent",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "B/solution",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "D/cli-artifact-1",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "D/cli-artifact-2",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "enhanced_public_spec": false
+    },
+    "glm": {
+      "model": "GLM-5.3（推理 low）",
+      "runtime_policy": "codex-offer-component-readiness-v1",
+      "source_run": "glm-carried-v1",
+      "attempt": "C056-sp-a1",
+      "reward": "2.000000",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": true,
+      "api_passed": 9,
+      "api_total": 9,
+      "registered_passed": 13,
+      "registered_total": 13,
+      "e2e_seconds": 110.813921,
+      "solve_seconds": 99.65501,
+      "input_tokens": 127033,
+      "output_tokens": 3635,
+      "total_tokens": 130668,
+      "cache_hit_input_tokens": 117504,
+      "cache_miss_input_tokens": 9529,
+      "estimated_cost_cny": "0.4130200",
+      "requests_sent": 10,
+      "requests_settled": 10,
+      "usage_unknown": 0,
+      "children_created": 0,
+      "children_with_model_work": 0,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "e901b11d084598e818e4651a577cd77a1756d109b18a8260f131c15e130ee0ec",
+      "checks": [
+        {
+          "id": "A/single-retry",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/chain",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/diamond",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/fanout",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/two-sources",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/same-host",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/unused-feed",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/uneven-depth",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/independent",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "B/solution",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "D/cli-artifact-1",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "D/cli-artifact-2",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "carried_old_result": true,
+      "reran_interrupted_attempt": false,
+      "enhanced_public_spec": false
+    }
+  }
+}

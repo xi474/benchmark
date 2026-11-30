@@ -1,0 +1,165 @@
+{
+  "schema": "nanobot-sp-upstream59-selected-cells-v1",
+  "dataset": "Upstream59 v2.1.0",
+  "scoring_revision": "delivery-bonus-50-v1",
+  "reward_policy_sha256": "7cf383ca7b92cdc0cbfc555e8193391fa0da198b21cdda5a915fea34f02483b8",
+  "selected_task_cells": 118,
+  "models": {
+    "qwen": "Qwen3.8-Max（关闭推理）",
+    "glm": "GLM-5.3（推理 low）"
+  },
+  "cache_rates_cny_per_million": {
+    "qwen": {
+      "cache_hit": "1.50",
+      "cache_miss": "12",
+      "output": "36"
+    },
+    "glm": {
+      "cache_hit": "2",
+      "cache_miss": "8",
+      "output": "28"
+    }
+  },
+  "upstream_datasets": {
+    "GAIA2 公开 mini / validation": {
+      "directory": "gaia2-mini-validation",
+      "tasks": [
+        "MP05",
+        "MP06",
+        "MP07",
+        "MP08",
+        "MP09",
+        "MP10",
+        "MP12",
+        "MP26"
+      ]
+    },
+    "MS-Eval": {
+      "directory": "ms-eval",
+      "tasks": [
+        "MS02",
+        "MS11",
+        "MS12",
+        "MS14",
+        "MS23",
+        "MS28",
+        "MS29",
+        "MS30",
+        "MS41",
+        "MS42"
+      ]
+    },
+    "SWE-bench Pro": {
+      "directory": "swe-bench-pro",
+      "tasks": [
+        "C055",
+        "C056",
+        "C058",
+        "C062",
+        "C066",
+        "C067",
+        "C068",
+        "C069",
+        "C074",
+        "C077",
+        "C079",
+        "N17"
+      ]
+    },
+    "SWE-bench Pro V2": {
+      "directory": "swe-bench-pro-v2",
+      "tasks": [
+        "MP03",
+        "MP17",
+        "MP18",
+        "MP19",
+        "MP20",
+        "MP21",
+        "MP22"
+      ]
+    },
+    "SWE-bench Verified": {
+      "directory": "swe-bench-verified",
+      "tasks": [
+        "MP01",
+        "MP02",
+        "MP13",
+        "MP14",
+        "MP15",
+        "MP16",
+        "N11"
+      ]
+    },
+    "Terminal-Bench": {
+      "directory": "terminal-bench",
+      "tasks": [
+        "MP04",
+        "MP23",
+        "MP24",
+        "MP25"
+      ]
+    },
+    "Terminal-Bench 2.0": {
+      "directory": "terminal-bench-2.0",
+      "tasks": [
+        "C031",
+        "C033",
+        "C039",
+        "C049",
+        "N22",
+        "N24"
+      ]
+    },
+    "Terminal-Bench 4.1": {
+      "directory": "terminal-bench-4.1",
+      "tasks": [
+        "C007",
+        "C008",
+        "C009",
+        "C011",
+        "C017"
+      ]
+    }
+  },
+  "input_sha256": {
+    "catalog.json": "a02780d1508a5ed1adfabe0c1276b9528e2cf5a4fad5e97cabf4925212f2ca01",
+    "qwen_report_cells_csv": "2e83fd89d1922accaa61b00f7056a97546fc9072e2bc23ebebc215854a79d3c3",
+    "qwen_report_cached_cost_csv": "aae47f359354f42e9417ba22bd6526208d565b8828aafa943a589fad67beca08",
+    "qwen_run_manifest": "ec336761adc10d86d8a7ca6c14c11cb9451362d258718f449c0e803865273637",
+    "glm_phase1_v2_outcomes": "a18fe5c805032f24d80d1c61aa895e434ae6cb69d70179e8c29c4b6aed83d690",
+    "glm_resume_v3_outcomes": "91669eceb82c3407e19480b8f3cd960fc117e5100842b004091fb45195965aea",
+    "glm_carried_v1_outcomes": "9e95a77cbcf75be8fe8809a0ff5dcbd7f5e187a1d7dfacba8ddfef1298d86bed"
+  },
+  "summary": {
+    "qwen": {
+      "n": 59,
+      "strict": 33,
+      "public": 58,
+      "published": 58,
+      "api_passed": 711,
+      "api_total": 803,
+      "reward": "98.866467",
+      "max_reward": 138,
+      "mean_e2e": 320.78861,
+      "median_e2e": 289.554042,
+      "total_tokens": 39926594,
+      "settled": 2402,
+      "estimated_cost_cny": "127.6795920"
+    },
+    "glm": {
+      "n": 59,
+      "strict": 46,
+      "public": 59,
+      "published": 58,
+      "api_passed": 763,
+      "api_total": 803,
+      "reward": "116.676740",
+      "max_reward": 138,
+      "mean_e2e": 333.813708,
+      "median_e2e": 332.548254,
+      "total_tokens": 26269431,
+      "settled": 1637,
+      "estimated_cost_cny": "87.6644040"
+    }
+  }
+}

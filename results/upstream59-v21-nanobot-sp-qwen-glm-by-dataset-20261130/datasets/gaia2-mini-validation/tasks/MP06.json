@@ -1,0 +1,333 @@
+{
+  "task": "MP06",
+  "title": "取消日程后多渠道通知",
+  "cohort": "mp25",
+  "upstream_dataset": "GAIA2 公开 mini / validation",
+  "registry_sha256": "3c7008a02e50579821d2318cb154718eca1b5da330fbd5e963021262d1e9bdbb",
+  "models": {
+    "qwen": {
+      "model": "Qwen3.8-Max（关闭推理）",
+      "runtime_policy": "codex-offer-component-readiness-v1",
+      "source_run": "qwen-revised-token-plan",
+      "attempt": "MP06-sp-a1",
+      "reward": "0.440000",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": false,
+      "api_passed": 7,
+      "api_total": 16,
+      "registered_passed": 11,
+      "registered_total": 25,
+      "e2e_seconds": 300.393331,
+      "solve_seconds": 270.595441,
+      "input_tokens": 786354,
+      "output_tokens": 11652,
+      "total_tokens": 798006,
+      "cache_hit_input_tokens": 725120,
+      "cache_miss_input_tokens": 61234,
+      "estimated_cost_cny": "2.2419600",
+      "requests_sent": 44,
+      "requests_settled": 44,
+      "usage_unknown": 0,
+      "children_created": 2,
+      "children_with_model_work": 2,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "be5f96751c90e365e1300098a4cb709cbb2f6c0a37a609fbfef698db7b66850a",
+      "checks": [
+        {
+          "id": "api/calendar/heldout-101",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/calendar/heldout-202",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/calendar/heldout-303",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/calendar/boundary",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/calendar/empty-collection",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/calendar/invalid-business-field",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "io/calendar",
+          "group": "B",
+          "passed": false
+        },
+        {
+          "id": "output/calendar",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "api/channels/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/channels/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/channels/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/channels/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/channels/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/channels",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/channels",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/notifications/heldout-101",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/notifications/heldout-202",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/notifications/heldout-303",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/notifications/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/notifications/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/notifications",
+          "group": "B",
+          "passed": false
+        },
+        {
+          "id": "output/notifications",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/core_manifest",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "output/final_report",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "enhanced_public_spec": false
+    },
+    "glm": {
+      "model": "GLM-5.3（推理 low）",
+      "runtime_policy": "codex-offer-component-readiness-v1",
+      "source_run": "glm-carried-v1",
+      "attempt": "MP06-sp-a1",
+      "reward": "2.000000",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": true,
+      "api_passed": 16,
+      "api_total": 16,
+      "registered_passed": 25,
+      "registered_total": 25,
+      "e2e_seconds": 300.428417,
+      "solve_seconds": 290.539593,
+      "input_tokens": 293082,
+      "output_tokens": 14331,
+      "total_tokens": 307413,
+      "cache_hit_input_tokens": 246528,
+      "cache_miss_input_tokens": 46554,
+      "estimated_cost_cny": "1.2667560",
+      "requests_sent": 20,
+      "requests_settled": 20,
+      "usage_unknown": 0,
+      "children_created": 0,
+      "children_with_model_work": 0,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "c2a5fcb672fd300c3aef5973baa15e60ba6e4b0909747413c31bffb413371b93",
+      "checks": [
+        {
+          "id": "api/calendar/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/calendar/invalid-business-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/calendar",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/calendar",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/channels/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/channels/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/channels/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/channels/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/channels/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/channels",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/channels",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/notifications/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/notifications/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/notifications/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/notifications/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/notifications/empty-collection",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/notifications",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/notifications",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/core_manifest",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/final_report",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "carried_old_result": true,
+      "reran_interrupted_attempt": false,
+      "enhanced_public_spec": false
+    }
+  }
+}

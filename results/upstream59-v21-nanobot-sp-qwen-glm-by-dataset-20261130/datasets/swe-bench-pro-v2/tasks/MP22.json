@@ -1,0 +1,423 @@
+{
+  "task": "MP22",
+  "title": "MARC 作者标题、语言和主题导入",
+  "cohort": "mp25",
+  "upstream_dataset": "SWE-bench Pro V2",
+  "registry_sha256": "f33ad4276fec127fcbbd2d056f19e911d8d39b33a11690ba50db9673364f6e1c",
+  "models": {
+    "qwen": {
+      "model": "Qwen3.8-Max（关闭推理）",
+      "runtime_policy": "codex-offer-component-readiness-v1",
+      "source_run": "qwen-revised-token-plan",
+      "attempt": "MP22-sp-a1",
+      "reward": "0.558824",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": false,
+      "api_passed": 13,
+      "api_total": 21,
+      "registered_passed": 19,
+      "registered_total": 34,
+      "e2e_seconds": 336.669256,
+      "solve_seconds": 303.303857,
+      "input_tokens": 1118322,
+      "output_tokens": 13216,
+      "total_tokens": 1131538,
+      "cache_hit_input_tokens": 1025152,
+      "cache_miss_input_tokens": 93170,
+      "estimated_cost_cny": "3.1315440",
+      "requests_sent": 62,
+      "requests_settled": 62,
+      "usage_unknown": 0,
+      "children_created": 0,
+      "children_with_model_work": 0,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "ae1e0f7d7f42fbe21e62523a72e9439b5a89362bc84439f76b254b335ba6da07",
+      "checks": [
+        {
+          "id": "api/reader/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/reader/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/reader/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/reader/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/reader/invalid-business-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/reader",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/reader",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/names/heldout-101",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/names/heldout-202",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/names/heldout-303",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/names/boundary",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "io/names",
+          "group": "B",
+          "passed": false
+        },
+        {
+          "id": "output/names",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "api/languages/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/languages/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/languages/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/languages/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/languages",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/languages",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/subjects/heldout-101",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/subjects/heldout-202",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/subjects/heldout-303",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "api/subjects/boundary",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "io/subjects",
+          "group": "B",
+          "passed": false
+        },
+        {
+          "id": "output/subjects",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "api/catalog/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/catalog/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/catalog/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/catalog/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/catalog",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/catalog",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "output/core_manifest",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "output/final_report",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "enhanced_public_spec": false
+    },
+    "glm": {
+      "model": "GLM-5.3（推理 low）",
+      "runtime_policy": "codex-offer-component-readiness-v3",
+      "source_run": "glm-resume-v3",
+      "attempt": "MP22-sp-a1",
+      "reward": "2.000000",
+      "max_reward": 2,
+      "difficulty": "M",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": true,
+      "api_passed": 21,
+      "api_total": 21,
+      "registered_passed": 34,
+      "registered_total": 34,
+      "e2e_seconds": 347.731616,
+      "solve_seconds": 326.707,
+      "input_tokens": 307844,
+      "output_tokens": 14885,
+      "total_tokens": 322729,
+      "cache_hit_input_tokens": 282112,
+      "cache_miss_input_tokens": 25732,
+      "estimated_cost_cny": "1.1868600",
+      "requests_sent": 19,
+      "requests_settled": 19,
+      "usage_unknown": 0,
+      "children_created": 0,
+      "children_with_model_work": 0,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "1c9154c67ed1bab035b458684d721153d14c8f0901096dc23bed30528cc15471",
+      "checks": [
+        {
+          "id": "api/reader/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/reader/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/reader/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/reader/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/reader/invalid-business-field",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/reader",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/reader",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/names/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/names/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/names/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/names/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/names",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/names",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/languages/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/languages/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/languages/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/languages/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/languages",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/languages",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/subjects/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/subjects/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/subjects/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/subjects/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/subjects",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/subjects",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "api/catalog/heldout-101",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/catalog/heldout-202",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/catalog/heldout-303",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "api/catalog/boundary",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "io/catalog",
+          "group": "B",
+          "passed": true
+        },
+        {
+          "id": "output/catalog",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/core_manifest",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "output/final_report",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "carried_old_result": false,
+      "reran_interrupted_attempt": false,
+      "enhanced_public_spec": false
+    }
+  }
+}

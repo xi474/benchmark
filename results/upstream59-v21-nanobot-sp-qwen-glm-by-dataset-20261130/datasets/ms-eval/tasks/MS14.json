@@ -1,0 +1,223 @@
+{
+  "task": "MS14",
+  "title": "共享故障域的可用性报告与持续恢复方案",
+  "cohort": "ms10",
+  "upstream_dataset": "MS-Eval",
+  "registry_sha256": "6a73d1567a29a12c9903767b9e37ae68dd78030908d4b707b4d40d7eb72fefcf",
+  "models": {
+    "qwen": {
+      "model": "Qwen3.8-Max（关闭推理）",
+      "runtime_policy": "codex-offer-component-readiness-v1",
+      "source_run": "qwen-revised-token-plan",
+      "attempt": "MS14-sp-a1",
+      "reward": "0.428571",
+      "max_reward": 3,
+      "difficulty": "H",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": false,
+      "api_passed": 3,
+      "api_total": 10,
+      "registered_passed": 4,
+      "registered_total": 14,
+      "e2e_seconds": 489.230039,
+      "solve_seconds": 462.225408,
+      "input_tokens": 788483,
+      "output_tokens": 14936,
+      "total_tokens": 803419,
+      "cache_hit_input_tokens": 714880,
+      "cache_miss_input_tokens": 73603,
+      "estimated_cost_cny": "2.4932520",
+      "requests_sent": 49,
+      "requests_settled": 49,
+      "usage_unknown": 0,
+      "children_created": 2,
+      "children_with_model_work": 2,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "b3327c83f04f8dd6436052b0671b2320a90ce07a69844418b5e399e275ed5f56",
+      "checks": [
+        {
+          "id": "A/late-correction",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "A/persistent-repair",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/shared-provider",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "A/proper-superset",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "A/already-up",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/clipped-windows",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "A/multiple-quorums",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/one-event-two-branches",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "A/retrospective",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "A/replicated-rings",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "B/solution",
+          "group": "B",
+          "passed": false
+        },
+        {
+          "id": "D/cli-artifact-1",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "D/cli-artifact-2",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "enhanced_public_spec": false
+    },
+    "glm": {
+      "model": "GLM-5.3（推理 low）",
+      "runtime_policy": "codex-offer-component-readiness-v3",
+      "source_run": "glm-resume-v3",
+      "attempt": "MS14-sp-a1",
+      "reward": "1.178571",
+      "max_reward": 3,
+      "difficulty": "H",
+      "integrity_ok": true,
+      "public_pass": true,
+      "strict_pass": false,
+      "api_passed": 9,
+      "api_total": 10,
+      "registered_passed": 11,
+      "registered_total": 14,
+      "e2e_seconds": 430.347952,
+      "solve_seconds": 337.010911,
+      "input_tokens": 371537,
+      "output_tokens": 11197,
+      "total_tokens": 382734,
+      "cache_hit_input_tokens": 347136,
+      "cache_miss_input_tokens": 24401,
+      "estimated_cost_cny": "1.2029960",
+      "requests_sent": 19,
+      "requests_settled": 19,
+      "usage_unknown": 0,
+      "children_created": 0,
+      "children_with_model_work": 0,
+      "terminal": "completed",
+      "publication": "published",
+      "publication_reason": null,
+      "score_sha256": "e22a53aa62f160db29f93123f1b0df90021c73e0cfed5237acbe2f01573cf72d",
+      "checks": [
+        {
+          "id": "A/late-correction",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/persistent-repair",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/shared-provider",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/proper-superset",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/already-up",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/clipped-windows",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/multiple-quorums",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/one-event-two-branches",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/retrospective",
+          "group": "A",
+          "passed": true
+        },
+        {
+          "id": "A/replicated-rings",
+          "group": "A",
+          "passed": false
+        },
+        {
+          "id": "B/solution",
+          "group": "B",
+          "passed": false
+        },
+        {
+          "id": "D/cli-artifact-1",
+          "group": "D",
+          "passed": true
+        },
+        {
+          "id": "D/cli-artifact-2",
+          "group": "D",
+          "passed": false
+        },
+        {
+          "id": "P/public-check",
+          "group": "P",
+          "passed": true
+        }
+      ],
+      "carried_old_result": false,
+      "reran_interrupted_attempt": false,
+      "enhanced_public_spec": false
+    }
+  }
+}
