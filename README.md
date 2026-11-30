@@ -28,6 +28,10 @@ python3 validate_release.py
 
 ## 结果
 
+[DeepSeek V4 Pro · 最新十套总账与 Nanobot＋SP v3](results/upstream59-v21-nanobot-sp-v3-deepseek-by-dataset-20261201/README.md) · [59 题逐题 CSV](results/upstream59-v21-nanobot-sp-v3-deepseek-by-dataset-20261201/results.csv)。按 8 个原始上游数据集分组，含补齐后的原生 Nanobot 同题对照。
+
+[Qwen3.8-Max · 更新后的八套配置总账](results/upstream59-v21-qwen-harness-ledger-20261201/README.md)。主表纳入新版 Nanobot＋SP 的 59 题，同时列出统一美元等价费用和 Qwen 缓存分项人民币估算。
+
 [Nanobot＋SP · Qwen 与 GLM 的 Upstream59 逐题结果](results/upstream59-v21-nanobot-sp-qwen-glm-by-dataset-20261130/README.md) · [118 条结果 CSV](results/upstream59-v21-nanobot-sp-qwen-glm-by-dataset-20261130/results.csv)。按原始上游数据集和版本整理，含每题正式评分、API 检查、完整 E2E、tokens、缓存分项费用及试次标签。
 
 [新版 LATTE · 三模型59题按上游来源分布](results/upstream59-v4pro-latte-repair-handoff-v2-20261128/source-breakdown-v2-20261130/README.md) · [177格逐题CSV](results/upstream59-v4pro-latte-repair-handoff-v2-20261128/source-breakdown-v2-20261130/task-results-by-source.csv) · [来源分布图](results/upstream59-v4pro-latte-repair-handoff-v2-20261128/source-breakdown-v2-20261130/latte-source-reward.png)。含SWE-bench系列26题、Terminal-Bench系列15题、MS-Eval10题、GAIA2共8题，均为改编任务；Qwen修复交接v2补跑后的归一化reward为27.0%，旧适配版0.6%仅作历史记录。
