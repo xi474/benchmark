@@ -30,6 +30,8 @@ python3 validate_release.py
 
 [Nanobot＋SP · Qwen 与 GLM 的 Upstream59 逐题结果](results/upstream59-v21-nanobot-sp-qwen-glm-by-dataset-20261130/README.md) · [118 条结果 CSV](results/upstream59-v21-nanobot-sp-qwen-glm-by-dataset-20261130/results.csv)。按原始上游数据集和版本整理，含每题正式评分、API 检查、完整 E2E、tokens、缓存分项费用及试次标签。
 
+[新版 LATTE · 三模型59题按上游来源分布](results/upstream59-v4pro-latte-repair-handoff-v2-20261128/source-breakdown-v2-20261130/README.md) · [177格逐题CSV](results/upstream59-v4pro-latte-repair-handoff-v2-20261128/source-breakdown-v2-20261130/task-results-by-source.csv) · [来源分布图](results/upstream59-v4pro-latte-repair-handoff-v2-20261128/source-breakdown-v2-20261130/latte-source-reward.png)。含SWE-bench系列26题、Terminal-Bench系列15题、MS-Eval10题、GAIA2共8题，均为改编任务；Qwen修复交接v2补跑后的归一化reward为27.0%，旧适配版0.6%仅作历史记录。
+
 [GPT-6 Luna low · 五套 Harness × 59题完整报告与全部 trace](results/upstream59-gpt6-luna-low-five59-20261129/README.md) · [逐题矩阵](results/upstream59-gpt6-luna-low-five59-20261129/report/README.md) · [314次trace索引](results/upstream59-gpt6-luna-low-five59-20261129/TRACE.md)。295个最终题位、19次基础设施补跑；Codex含自定义可选委派提醒，条件已注明；含API/严格通过、新版reward、完整E2E、tokens/cache、估算费用和实际子Agent证据，保留原结果、异常与两笔未知用量。
 
 [DeepSeek 三套完整汇总 · 新版LATTE、DSH＋SP、Nanobot＋SP](results/upstream59-deepseek-latte-dshsp-nanobotsp-summary-20261129/README.md) · [三模型总账入口](results/upstream59-deepseek-latte-dshsp-nanobotsp-summary-20261129/总账报告入口-20261129.md) · [59题矩阵](results/upstream59-deepseek-latte-dshsp-nanobotsp-summary-20261129/DeepSeek三套完整汇总-20261129/逐题矩阵.md)。177个最终题位、254条历史评分；补齐正式公开P，含API、严格通过、reward、完整E2E、tokens、缓存、统一峰价估算与补跑/异常说明。旧结果及215份按内容去重的正式评分副本保留。

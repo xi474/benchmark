@@ -2,6 +2,8 @@
 
 Upstream59 v2.1.0 · 59 道同题 · 2026 年 11 月 29 日更新
 
+2026-11-30 补充：[新版 LATTE 按上游来源分组的177格逐题结果与图表](source-breakdown-v2-20261130/README.md) · [分组汇总CSV](source-breakdown-v2-20261130/source-summary.csv)。三模型均采用修复交接v2系列，Qwen已计入8题补跑，归一化总reward为27.0%，替换旧适配版的0.6%口径；既有评分及历史记录不改。
+
 ## 新版 LATTE 在三个模型上的最终结果
 
 每题取最新一次有正式评分的试次，包括下降的结果。DeepSeek 已纳入 MP16、MP25、MS23 的 XML 修复版，GLM 已纳入 21 题技术补跑和 C058 独立补跑，Qwen 已纳入 8 题独立补跑。
