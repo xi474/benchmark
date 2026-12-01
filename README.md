@@ -28,6 +28,8 @@ python3 validate_release.py
 
 ## 结果
 
+[GPT-5.6 Luna medium · Codex、DSH、Nanobot 三套原生 59 题](results/upstream59-gpt56-luna-medium-native3-20261201/README.md) · [249 次 trace](results/upstream59-gpt56-luna-medium-native3-20261201/TRACE.md) · [自主委派分析](results/upstream59-gpt56-luna-medium-native3-20261201/DELEGATION.md)。177 格完整评分，Codex 移除额外委派提示，Nanobot 两个实际委派案例，附逐题结果、补跑与未知用量。
+
 [DeepSeek V4 Pro · 最新十套总账与 Nanobot＋SP v3](results/upstream59-v21-nanobot-sp-v3-deepseek-by-dataset-20261201/README.md) · [59 题逐题 CSV](results/upstream59-v21-nanobot-sp-v3-deepseek-by-dataset-20261201/results.csv)。按 8 个原始上游数据集分组，含补齐后的原生 Nanobot 同题对照。
 
 [Qwen3.8-Max · 更新后的八套配置总账](results/upstream59-v21-qwen-harness-ledger-20261201/README.md)。主表纳入新版 Nanobot＋SP 的 59 题，同时列出统一美元等价费用和 Qwen 缓存分项人民币估算。

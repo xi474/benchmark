@@ -1,0 +1,98 @@
+{
+  "harness": "nanobot",
+  "task": "MS41",
+  "attempt": "luna59m-gpt-5.6-luna-nanobot-ms41-r1",
+  "stage": "r1",
+  "selected": true,
+  "topology_present": true,
+  "children": [
+    "nanobot-subagent-90c11785",
+    "nanobot-subagent-b91af30b"
+  ],
+  "child_responses": {
+    "nanobot-subagent-90c11785": 4,
+    "nanobot-subagent-b91af30b": 9
+  },
+  "gateway_request_records": 35,
+  "gateway_records_with_spawn_tool": 19,
+  "provider_spawn_calls": 2,
+  "spawn_call_results_later_in_model_input": 2,
+  "offered_tools": [
+    "apply_patch",
+    "create_goal",
+    "edit_file",
+    "exec",
+    "exec_session",
+    "find_files",
+    "grep",
+    "list_dir",
+    "list_exec_sessions",
+    "list_sessions",
+    "message",
+    "my",
+    "read_file",
+    "read_session",
+    "run_cli_app",
+    "search_sessions",
+    "send_session_message",
+    "spawn",
+    "update_goal",
+    "web_fetch",
+    "web_search",
+    "write_file"
+  ],
+  "provider_returned_tool_counts": {
+    "exec": 6,
+    "read_file": 57,
+    "write_file": 5,
+    "list_sessions": 1,
+    "create_goal": 1,
+    "list_dir": 3,
+    "my": 1,
+    "exec_session": 2,
+    "spawn": 2
+  },
+  "event_type_counts": {
+    "telemetry.capability": 5,
+    "agent.run.started": 3,
+    "model.request": 32,
+    "model.response": 30,
+    "tool.started": 62,
+    "tool.finished": 56,
+    "branch.opened": 10,
+    "branch.joined": 10,
+    "agent.created": 2,
+    "delegation.created": 2,
+    "agent.status": 4,
+    "delegation.started": 2,
+    "tool.failed": 6,
+    "agent.run.failed": 2,
+    "custom.event": 2,
+    "agent.run.cancelled": 2,
+    "delegation.cancelled": 2
+  },
+  "native_prompt_fingerprint_count": 2,
+  "native_events": [
+    {
+      "span_id": "span-fcd3da2f68d440f1b33d51152c0291f1",
+      "event_type": "agent.created",
+      "monotonic_ns": 16367506025481,
+      "agent_id": "nanobot-subagent-90c11785",
+      "parent_agent_id": "nanobot-harness-v3",
+      "tool_name": null,
+      "status": ""
+    },
+    {
+      "span_id": "span-f5ce40ca04f4483f997212cf58175128",
+      "event_type": "agent.created",
+      "monotonic_ns": 16367506803717,
+      "agent_id": "nanobot-subagent-b91af30b",
+      "parent_agent_id": "nanobot-harness-v3",
+      "tool_name": null,
+      "status": ""
+    }
+  ],
+  "child_run_overlap_seconds_until_cancel": 259.044595445,
+  "child_completion_message_observed": false,
+  "case_result": "Both child runs cancelled after parent transport failure"
+}
