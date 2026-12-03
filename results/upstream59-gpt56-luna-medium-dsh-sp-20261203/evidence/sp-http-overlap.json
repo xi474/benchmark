@@ -1,0 +1,3191 @@
+{
+  "method": [
+    "Select the most recent attempt with an official score for each task across the 59-task main stage and its four recovery cohorts; two directories comprise the first recovery cohort.",
+    "Link each wave to the root DSH tool/call by matching the semantic-eu-status dispatchCallId to the exact native sp_decide_offer call ID. Assign a provider sent event to the interval from dispatch to the next dispatch (or to trial end for the last wave).",
+    "A branch-classified provider request has no native DSH session ID and has a SP request ID. Join its sent and settled/unknown events by provider request ID. Intersect actual send-to-terminal intervals; raw overlap only identifies two SP requests in the same wave, leaving their unit ownership open.",
+    "Take the exact executionUnit UUID and item id from the structured request text at provider egress input[0].content[0].text. Cross-match both with the named wave and intersect request intervals only for different execution units in that wave. Record request artifact SHA-256 without exporting its payload.",
+    "Where terminal unit receipts survive, independently confirm ownership by exhaustive unique assignment on per-unit request count, settled receipt count and exact aggregate input/output tokens. The interrupted C049 wave still has exact egress UUID matches for its two overlapping execution units.",
+    "Request timing establishes temporal overlap. Applying branch delivery and end-to-end speedup require separate evidence."
+  ],
+  "schema": "dsh-sp-selected-59-http-overlap-v1",
+  "scope": {
+    "benchmark_tasks": 59,
+    "raw_sp_request_overlap": {
+      "tasks": 25,
+      "waves": 32
+    },
+    "selected_dispatched_waves": 32,
+    "selected_tasks_without_sp_dispatch": [
+      "C008",
+      "C031",
+      "C033",
+      "C055",
+      "C056",
+      "C062",
+      "C066",
+      "C067",
+      "C068",
+      "C069",
+      "C074",
+      "MP01",
+      "MP06",
+      "MP07",
+      "MP08",
+      "MP09",
+      "MP12",
+      "MP14",
+      "MP17",
+      "MP18",
+      "MP19",
+      "MP20",
+      "MP22",
+      "MP23",
+      "MS11",
+      "MS12",
+      "MS23",
+      "MS28",
+      "MS29",
+      "MS41",
+      "N11",
+      "N17",
+      "N22",
+      "N24"
+    ],
+    "selected_trials_with_sp_dispatch": 25,
+    "verified_distinct_sibling_overlap": {
+      "tasks": 25,
+      "waves": 32
+    },
+    "verified_distinct_sibling_overlap_with_terminal_unit_receipts": {
+      "tasks": 24,
+      "waves": 31
+    }
+  },
+  "selected_trials": [
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-disconnect-c007-a2/gateway/events.jsonl",
+        "sha256": "309128174d5f92c906132a07791379ae4bdffae7fc69c0e4642f387da49cf2bc"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-65dfc3ee-5985-4863-864d-34b66d9da994/session.v4.jsonl.zstd",
+        "sha256": "d9c360a9819438916d6c0062089a5d6d547b2064554a2bd38049d9043f182e5f"
+      },
+      "stage": "20261203-disconnect-retries",
+      "task": "C007",
+      "trial": "luna-multiwave-r3-disconnect-c007-a2",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_mjSrJXxRkgXZriZ0GYAMkb1e",
+          "dispatch_native_sequence": 58,
+          "dispatch_unix_seconds": 1796235864.279,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 9.720927,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-disconnect-c007-a2/gateway/29f21cd9523d4938a5a5ef37c85ef8a0.json",
+              "egress_wire_sha256": "2fa7dd980cca8d5551da24e37fd52e6ff8b244068eaf96096ad42cac915e52ea",
+              "execution_unit_id": "2c09640f-87c1-4731-b451-8d87a7d53810",
+              "input_tokens": 4586,
+              "item": "internet_streaming",
+              "output_tokens": 1272,
+              "provider_request_id": "29f21cd9523d4938a5a5ef37c85ef8a0",
+              "sent_unix_seconds": 1796235864.5447114,
+              "sp_request_id": "2e39e6653c2e4408a69dc429411a42b2",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796236006.8273673
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-disconnect-c007-a2/gateway/df95f00decf34d9ca33d4127f49dad87.json",
+              "egress_wire_sha256": "ff33820757950aac1f16c436d8494c3a6ffdd801161793696ff758cf2ae191c7",
+              "execution_unit_id": "27464fcc-8e65-40db-929c-81c12f850be8",
+              "input_tokens": 4608,
+              "item": "mobile_cable",
+              "output_tokens": 1514,
+              "provider_request_id": "df95f00decf34d9ca33d4127f49dad87",
+              "sent_unix_seconds": 1796235864.5561588,
+              "sp_request_id": "5d68f99ac50243348646cd86f4b146cf",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796235874.2770855
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "29f21cd9523d4938a5a5ef37c85ef8a0",
+              "overlap_seconds": 9.720927,
+              "second_provider_request_id": "df95f00decf34d9ca33d4127f49dad87"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "29f21cd9523d4938a5a5ef37c85ef8a0"
+              ],
+              "id": "2c09640f-87c1-4731-b451-8d87a7d53810",
+              "input_tokens": 4586,
+              "item": "internet_streaming",
+              "output_tokens": 1272,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "df95f00decf34d9ca33d4127f49dad87"
+              ],
+              "id": "27464fcc-8e65-40db-929c-81c12f850be8",
+              "input_tokens": 4608,
+              "item": "mobile_cable",
+              "output_tokens": 1514,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "29f21cd9523d4938a5a5ef37c85ef8a0",
+              "overlap_seconds": 9.720927,
+              "second_provider_request_id": "df95f00decf34d9ca33d4127f49dad87"
+            }
+          ],
+          "wave_id": "5276306e4c55e12a2ae8493cb9b29261647ec83f2d5a20de1699a05c51b144ba",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/4aa8e46d56f12bb9238f433847571c9551cd46567cb1015a4ed8bbf01bf4c5bf/semantic-eu-status.json",
+          "wave_status_sha256": "cccbac4b4fddfc66289bd876cea5086b2cefe55a552f4e655a81d876afe6c112"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-c009-a1/gateway/events.jsonl",
+        "sha256": "82bd4a820bfe741c6fa48e5c056e42a075e4190fe0e991b24b522d17532159a1"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-0efe5b92-51f8-45c2-b656-985145892d5d/session.v4.jsonl.zstd",
+        "sha256": "48aef504b80f76b327c34f8a26edce394a519c2c10c389a952d6dbfacb3e1ac8"
+      },
+      "stage": "20261203-r3",
+      "task": "C009",
+      "trial": "luna-multiwave-r3-c009-a1",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_fnna2M9uvyryeQK7fUcxDXNK",
+          "dispatch_native_sequence": 113,
+          "dispatch_unix_seconds": 1796231203.155,
+          "join_status": "partial-joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 2.760068,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-c009-a1/gateway/50cec276bc6d4826a8447a58f0d2a46f.json",
+              "egress_wire_sha256": "b22add6be5ab66f08c59eb43fddf42cf7c502f469aff489b6c5bc8c49d612104",
+              "execution_unit_id": "9e2f2d6d-a9e4-401a-836e-d22b9eec61b5",
+              "input_tokens": 1404,
+              "item": "visible_events",
+              "output_tokens": 199,
+              "provider_request_id": "50cec276bc6d4826a8447a58f0d2a46f",
+              "sent_unix_seconds": 1796231203.5000708,
+              "sp_request_id": "80700e73eafb4b23b8da410e2e169fca",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796231206.2689786
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-c009-a1/gateway/418722a1cd8c4c59870040d2cb09711e.json",
+              "egress_wire_sha256": "43203814bb2d436346de435adcb464283134480159088a958ed6a10d97814134",
+              "execution_unit_id": "f4b62168-a1dd-4067-8593-744c624d7437",
+              "input_tokens": 915,
+              "item": "crew_compatibility",
+              "output_tokens": 330,
+              "provider_request_id": "418722a1cd8c4c59870040d2cb09711e",
+              "sent_unix_seconds": 1796231203.5089104,
+              "sp_request_id": "66c28e36ac194303b262ee4a3b138cfc",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796231207.145153
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "418722a1cd8c4c59870040d2cb09711e",
+              "overlap_seconds": 2.760068,
+              "second_provider_request_id": "50cec276bc6d4826a8447a58f0d2a46f"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "418722a1cd8c4c59870040d2cb09711e"
+              ],
+              "id": "f4b62168-a1dd-4067-8593-744c624d7437",
+              "input_tokens": 915,
+              "item": "crew_compatibility",
+              "output_tokens": 330,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "50cec276bc6d4826a8447a58f0d2a46f"
+              ],
+              "id": "9e2f2d6d-a9e4-401a-836e-d22b9eec61b5",
+              "input_tokens": 1404,
+              "item": "visible_events",
+              "output_tokens": 199,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "50cec276bc6d4826a8447a58f0d2a46f",
+              "overlap_seconds": 2.760068,
+              "second_provider_request_id": "418722a1cd8c4c59870040d2cb09711e"
+            }
+          ],
+          "wave_id": "d74913fabf9e4fdc33827fef121356e495adaf58d785b956aba0dfdd193d7e4c",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/dc73542dd3e7cc85c939c85e36d9f3c32731622e1c16001faa290a53d7b28563/semantic-eu-status.json",
+          "wave_status_sha256": "777f6ab94270f471b6238d7e0fb0d3820f34b85eb7ebcf40fed52c98340e5307"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-c011-a1/gateway/events.jsonl",
+        "sha256": "58e0501746a2039fb15e6635ffe6f90dafdf4d3b801598b69f9041448876d79e"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-6e5a3ffa-86d9-4fa9-a33f-29c908d55e77/session.v4.jsonl.zstd",
+        "sha256": "72c9a369ee447c4fbf4f22d842f7484b1f70f729656126040c744a67cc8f47cf"
+      },
+      "stage": "20261203-r3",
+      "task": "C011",
+      "trial": "luna-multiwave-r3-c011-a1",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_PcW9rlmYhZpej8eECjWxlARU",
+          "dispatch_native_sequence": 54,
+          "dispatch_unix_seconds": 1796232466.624,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 8.806702,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-c011-a1/gateway/aaee998b2cf647eba9a63e9e952ee593.json",
+              "egress_wire_sha256": "138483d62b239e308ebd234b61b421f7da99a3f05cce0835e088945c8de5d790",
+              "execution_unit_id": "071b2b5f-03cf-4208-ba15-589c9fa60994",
+              "input_tokens": 1400,
+              "item": "line_windows",
+              "output_tokens": 1878,
+              "provider_request_id": "aaee998b2cf647eba9a63e9e952ee593",
+              "sent_unix_seconds": 1796232466.8843935,
+              "sp_request_id": "aa356f96d85145e281ba4e0fcf604d40",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796232480.911528
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-c011-a1/gateway/cbd8ddcebf71448ba2a9241501030d63.json",
+              "egress_wire_sha256": "27de3adf1c62711590d04952c4617acce25e38df9c4a67dc1ba0a18aae057435",
+              "execution_unit_id": "4f0542c2-89a5-4f14-a9a8-521480b0ab1b",
+              "input_tokens": 861,
+              "item": "material_demand",
+              "output_tokens": 1202,
+              "provider_request_id": "cbd8ddcebf71448ba2a9241501030d63",
+              "sent_unix_seconds": 1796232466.8948019,
+              "sp_request_id": "bcec00f26cdf41118f3344317a67d937",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796232475.701504
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "aaee998b2cf647eba9a63e9e952ee593",
+              "overlap_seconds": 8.806702,
+              "second_provider_request_id": "cbd8ddcebf71448ba2a9241501030d63"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "aaee998b2cf647eba9a63e9e952ee593"
+              ],
+              "id": "071b2b5f-03cf-4208-ba15-589c9fa60994",
+              "input_tokens": 1400,
+              "item": "line_windows",
+              "output_tokens": 1878,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "cbd8ddcebf71448ba2a9241501030d63"
+              ],
+              "id": "4f0542c2-89a5-4f14-a9a8-521480b0ab1b",
+              "input_tokens": 861,
+              "item": "material_demand",
+              "output_tokens": 1202,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "aaee998b2cf647eba9a63e9e952ee593",
+              "overlap_seconds": 8.806702,
+              "second_provider_request_id": "cbd8ddcebf71448ba2a9241501030d63"
+            }
+          ],
+          "wave_id": "ff5f2e644776e9f62214426880bc9891037c845684cbb94939d3d6e49c25b1d0",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/766ff95b04bbd22bcae9e2b0215859878d1623e72c954aab4027f0d9700df18c/semantic-eu-status.json",
+          "wave_status_sha256": "05e78652c1bd739b6f9f8ef28ac68224b5b5a24ce993c4453011a1c943f21d6d"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-c017-a1/gateway/events.jsonl",
+        "sha256": "829a2d6526dc34024042ed235fd59e9caca7e247f5369d29db0d63bd29d8bbc8"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-3eaf5d49-6291-45ae-9894-8f8b8cb8586b/session.v4.jsonl.zstd",
+        "sha256": "7369d88b7b960e10de1fb894828c4ad10f30cc7065fe6540885aaf5fc1fb3955"
+      },
+      "stage": "20261203-r3",
+      "task": "C017",
+      "trial": "luna-multiwave-r3-c017-a1",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_aOiS3QjYoP9v3NsVTjzVHi81",
+          "dispatch_native_sequence": 43,
+          "dispatch_unix_seconds": 1796230708.335,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 3.497985,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-c017-a1/gateway/c44ca8a5dea148e7a32c68cb8fc7955b.json",
+              "egress_wire_sha256": "cc73ab6a936f01e8e2b6f608bf1dfd2c4636ff9574328d174abd639f5fb3f3c2",
+              "execution_unit_id": "06e25f21-4c87-4824-93f2-634cd962a05f",
+              "input_tokens": 835,
+              "item": "contact_profiles",
+              "output_tokens": 491,
+              "provider_request_id": "c44ca8a5dea148e7a32c68cb8fc7955b",
+              "sent_unix_seconds": 1796230708.633084,
+              "sp_request_id": "312edc072df74da8afe5798342d9930d",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796230749.2457495
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-c017-a1/gateway/7c4a422172544ba6932749bbb27c059b.json",
+              "egress_wire_sha256": "3068fe2bdb01169ffff2a24c5cc24bcad235124e0f48a0120d8355e633afaff0",
+              "execution_unit_id": "0367b3f6-6d63-4c32-8cc1-82e07745c596",
+              "input_tokens": 755,
+              "item": "contact_keys",
+              "output_tokens": 284,
+              "provider_request_id": "7c4a422172544ba6932749bbb27c059b",
+              "sent_unix_seconds": 1796230708.6555352,
+              "sp_request_id": "b4f1aa294267424a8fa8bbc765134a9c",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796230712.1535203
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "7c4a422172544ba6932749bbb27c059b",
+              "overlap_seconds": 3.497985,
+              "second_provider_request_id": "c44ca8a5dea148e7a32c68cb8fc7955b"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "7c4a422172544ba6932749bbb27c059b"
+              ],
+              "id": "0367b3f6-6d63-4c32-8cc1-82e07745c596",
+              "input_tokens": 755,
+              "item": "contact_keys",
+              "output_tokens": 284,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "c44ca8a5dea148e7a32c68cb8fc7955b"
+              ],
+              "id": "06e25f21-4c87-4824-93f2-634cd962a05f",
+              "input_tokens": 835,
+              "item": "contact_profiles",
+              "output_tokens": 491,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "c44ca8a5dea148e7a32c68cb8fc7955b",
+              "overlap_seconds": 3.497985,
+              "second_provider_request_id": "7c4a422172544ba6932749bbb27c059b"
+            }
+          ],
+          "wave_id": "2096773c40888727c550bc9b9b802ee482942c2f84df785e0068aef78ea9bf22",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/44d813490e8570b9b0e395c885fd7ba3f63f1965279db60ab5414e42114d9152/semantic-eu-status.json",
+          "wave_status_sha256": "943d53c5600d70b10fe7bab3fb760e0c28041a7c1b4eaf58ab8aa7d3bd86ffe0"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 4,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-final-transport-c039-a3/gateway/events.jsonl",
+        "sha256": "8539e00146800a8c54c2c144413325945efa9d944b0c0723bb1ea0fe19223650"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-29f5f39f-66ea-44fb-939b-6add1ee458f4/session.v4.jsonl.zstd",
+        "sha256": "bc06fb2d5f1388d885813e23c4212d840a7ea25faef00567988513ec89bc734a"
+      },
+      "stage": "20261203-final-transport-retries",
+      "task": "C039",
+      "trial": "luna-multiwave-r3-final-transport-c039-a3",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_vGOtFatOwuOAY7g8Znb5nYyk",
+          "dispatch_native_sequence": 57,
+          "dispatch_unix_seconds": 1796268958.114,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": 1796269054.055,
+          "raw_request_overlap_max_seconds": 2.638074,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-c039-a3/gateway/5a7152f6f245451ebee648c007ba8de0.json",
+              "egress_wire_sha256": "967990da8794b6c5d9c9ab712b769254f68044dc1eb53fb7ed7eb1a1e166e20f",
+              "execution_unit_id": "0cfa01a4-4e88-4a22-8206-0811295a9fc9",
+              "input_tokens": 941,
+              "item": "admissible_edges",
+              "output_tokens": 233,
+              "provider_request_id": "5a7152f6f245451ebee648c007ba8de0",
+              "sent_unix_seconds": 1796268958.3302577,
+              "sp_request_id": "3cfbbb6e643944808fb68f83748cdce9",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796268960.9754364
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-c039-a3/gateway/1d0d5758d23a40f8a45ba0a3fcb61772.json",
+              "egress_wire_sha256": "e2d0fc52813579d798d656f4bd39bb7780c62bcc91e4cb33b9a6d370ac13fff0",
+              "execution_unit_id": "d8174a73-82ff-41ac-9eb1-a0a68a31c175",
+              "input_tokens": 1579,
+              "item": "local_regressions",
+              "output_tokens": 2141,
+              "provider_request_id": "1d0d5758d23a40f8a45ba0a3fcb61772",
+              "sent_unix_seconds": 1796268958.3373625,
+              "sp_request_id": "eac20ed5062e4db98c3f55c00e4645a4",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796268972.9577086
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "5a7152f6f245451ebee648c007ba8de0",
+              "overlap_seconds": 2.638074,
+              "second_provider_request_id": "1d0d5758d23a40f8a45ba0a3fcb61772"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "5a7152f6f245451ebee648c007ba8de0"
+              ],
+              "id": "0cfa01a4-4e88-4a22-8206-0811295a9fc9",
+              "input_tokens": 941,
+              "item": "admissible_edges",
+              "output_tokens": 233,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "1d0d5758d23a40f8a45ba0a3fcb61772"
+              ],
+              "id": "d8174a73-82ff-41ac-9eb1-a0a68a31c175",
+              "input_tokens": 1579,
+              "item": "local_regressions",
+              "output_tokens": 2141,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "5a7152f6f245451ebee648c007ba8de0",
+              "overlap_seconds": 2.638074,
+              "second_provider_request_id": "1d0d5758d23a40f8a45ba0a3fcb61772"
+            }
+          ],
+          "wave_id": "8acdbe5b92dea1d401436a7abef795c2e6e5d3f449bc23d1f30e136166ac5d77",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/5ced89958d5e4aa7ec5695d084122ce5593748ae20ed8b811b61ab588aa3e6f9/paper-waves/8acdbe5b92dea1d401436a7abef795c2e6e5d3f449bc23d1f30e136166ac5d77/semantic-eu-status.json",
+          "wave_status_sha256": "013135a3b346afd1027581559fd75aa3abafc082db9fc0cda459f4f50a12c51b"
+        },
+        {
+          "applied": false,
+          "dispatch_call_id": "call_Wz0d0NjJaoEpQKLVDYOEhiDB",
+          "dispatch_native_sequence": 113,
+          "dispatch_unix_seconds": 1796269054.055,
+          "join_status": null,
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 2.814631,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-c039-a3/gateway/ae1c2b98f3514e69a170c5c7ea8462a6.json",
+              "egress_wire_sha256": "978a8c8161d3f8bfe23c9c41f7b6657df2ae423bd11663718e2d98a88470f64d",
+              "execution_unit_id": "65e6b4d2-bfd2-4071-8bbf-50e24dcbc15e",
+              "input_tokens": 3887,
+              "item": "local_regressions",
+              "output_tokens": 1506,
+              "provider_request_id": "ae1c2b98f3514e69a170c5c7ea8462a6",
+              "sent_unix_seconds": 1796269054.2459812,
+              "sp_request_id": "c6643e1eae0046b781e1757f278de213",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269062.7710125
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-c039-a3/gateway/19e9580a224743e699eb838ecb42f3d6.json",
+              "egress_wire_sha256": "fde48be3235b01015896bdb8f71bbaf805e45dd047955b58ba5f599dc11c74eb",
+              "execution_unit_id": "79cf1ba1-e910-444f-95cb-8d516f123e7a",
+              "input_tokens": 2243,
+              "item": "admissible_edges",
+              "output_tokens": 228,
+              "provider_request_id": "19e9580a224743e699eb838ecb42f3d6",
+              "sent_unix_seconds": 1796269054.2527132,
+              "sp_request_id": "7d9ddb75bfae41108a7c90e3d4cd5b26",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269057.0673437
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "19e9580a224743e699eb838ecb42f3d6",
+              "overlap_seconds": 2.814631,
+              "second_provider_request_id": "ae1c2b98f3514e69a170c5c7ea8462a6"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "19e9580a224743e699eb838ecb42f3d6"
+              ],
+              "id": "79cf1ba1-e910-444f-95cb-8d516f123e7a",
+              "input_tokens": 2243,
+              "item": "admissible_edges",
+              "output_tokens": 228,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "ae1c2b98f3514e69a170c5c7ea8462a6"
+              ],
+              "id": "65e6b4d2-bfd2-4071-8bbf-50e24dcbc15e",
+              "input_tokens": 3887,
+              "item": "local_regressions",
+              "output_tokens": 1506,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "ae1c2b98f3514e69a170c5c7ea8462a6",
+              "overlap_seconds": 2.814631,
+              "second_provider_request_id": "19e9580a224743e699eb838ecb42f3d6"
+            }
+          ],
+          "wave_id": "088f3562581b9fd8558fbdfc6ef5332ee7532207296fd6df2e1babd36b8a19f6",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/5ced89958d5e4aa7ec5695d084122ce5593748ae20ed8b811b61ab588aa3e6f9/semantic-eu-status.json",
+          "wave_status_sha256": "62ecee6fd346454da75f7af338054a7eafeeef3fe518e740d1644382c1890d55"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 3,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-c049-a3/gateway/events.jsonl",
+        "sha256": "378b9c57a262574c41a839f045c15e0cdcfb08323b018204800fc0937c437f4c"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-b469b354-97cf-4979-b55f-bff32a22bb3c/session.v4.jsonl.zstd",
+        "sha256": "64bb30ac818f45173b11e6ca37d51c16d03e98f769aec38af8fb0405932fdf1f"
+      },
+      "stage": "20261203-r3",
+      "task": "C049",
+      "trial": "luna-multiwave-r3-c049-a3",
+      "waves": [
+        {
+          "applied": false,
+          "dispatch_call_id": "call_Nc1LeJvCTx1xCqJqggfZ8JEv",
+          "dispatch_native_sequence": 52,
+          "dispatch_unix_seconds": 1796235588.908,
+          "join_status": null,
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 12.266999,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-c049-a3/gateway/280df5f828b844d6bfce8d0b57d426bf.json",
+              "egress_wire_sha256": "4d0c1cc7ce735e309fa12fa8c7db9b40acb5994ddc821a8a68cd1f7cd9c9daf4",
+              "execution_unit_id": "3f8338a4-1cc2-4901-a5be-03bb24156f23",
+              "input_tokens": 1075,
+              "item": "pipeline_schedule",
+              "output_tokens": 1548,
+              "provider_request_id": "280df5f828b844d6bfce8d0b57d426bf",
+              "sent_unix_seconds": 1796235589.1348765,
+              "sp_request_id": "462786d4b41f4006852caa826a3e4e01",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796235601.4084363
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-c049-a3/gateway/325f1784d5b146ec83d13d0559094bf7.json",
+              "egress_wire_sha256": "c8dc1f4375576ea709444f3a474f7dfbbd87b0db29622bb10250740b28a140db",
+              "execution_unit_id": "d6cce9c5-c753-4e09-bbea-1bc1a5b99a84",
+              "input_tokens": 1279,
+              "item": "batch_gradients",
+              "output_tokens": 2309,
+              "provider_request_id": "325f1784d5b146ec83d13d0559094bf7",
+              "sent_unix_seconds": 1796235589.1414373,
+              "sp_request_id": "945dfc5b85f24978bbcbdb9615b8f154",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796235604.4843757
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-c049-a3/gateway/48086b9633ff4a579968297028310402.json",
+              "egress_wire_sha256": "51a7cbff03e8e4b43ac09e91507ea828d4760b440a9415c176d28afc78f3f0e9",
+              "execution_unit_id": "d6cce9c5-c753-4e09-bbea-1bc1a5b99a84",
+              "input_tokens": 2436,
+              "item": "batch_gradients",
+              "output_tokens": 5233,
+              "provider_request_id": "48086b9633ff4a579968297028310402",
+              "sent_unix_seconds": 1796235607.404348,
+              "sp_request_id": "7f6e20ce2438400fa473f20433d3195f",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796235645.0445726
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [],
+          "unique_owner_assignments": 0,
+          "unit_receipts": [],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "280df5f828b844d6bfce8d0b57d426bf",
+              "overlap_seconds": 12.266999,
+              "second_provider_request_id": "325f1784d5b146ec83d13d0559094bf7"
+            }
+          ],
+          "wave_id": "dd9bfc1b21fdfe5f3f8f3afe7c1faaa796a452676448d1f22e93ef6fb2329c14",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/1658b3bef7417f81bba8e356257191de4e235dccdcd262511d9d4bfd4d7d4a3d/semantic-eu-status.json",
+          "wave_status_sha256": "527e4772b643ae897158a24eca6472c267cc420190ee220e10aae7165f3bb28a"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 5,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-read-timeout-c058-a2/gateway/events.jsonl",
+        "sha256": "7038494f48f646ccc0d468c9f774be8cacdc64f34aee65228342adae7720133b"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-b64dc20c-ff92-4dba-89e3-32aa81247829/session.v4.jsonl.zstd",
+        "sha256": "8796591d7bd9c6fc24843dcd40a1c5123838683e0d10d3e478571969aacde0f2"
+      },
+      "stage": "20261203-read-timeout-retries",
+      "task": "C058",
+      "trial": "luna-multiwave-r3-read-timeout-c058-a2",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_o5zOEwXZWZ2Cc25AMbG98Inq",
+          "dispatch_native_sequence": 56,
+          "dispatch_unix_seconds": 1796268273.303,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": 1796268329.47,
+          "raw_request_overlap_max_seconds": 16.568324,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-read-timeout-c058-a2/gateway/2538155b13c24e768be8d2d60acacbd1.json",
+              "egress_wire_sha256": "3012458a3a16df5c942e6db874c4645a70a0fd3722db37e9679f529e4f4baf12",
+              "execution_unit_id": "27f448ab-ebf6-4b0f-ad2f-2b8fe99bb53b",
+              "input_tokens": 648,
+              "item": "handler_bindings",
+              "output_tokens": 2696,
+              "provider_request_id": "2538155b13c24e768be8d2d60acacbd1",
+              "sent_unix_seconds": 1796268273.6614242,
+              "sp_request_id": "ac8fb014095145b0a9f746d8fbe56372",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796268296.987397
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-read-timeout-c058-a2/gateway/8064fa97b7e64944a256853053ad6570.json",
+              "egress_wire_sha256": "db55c31d7c6bfb285ceaedd71ae42cd62b5f91bf1ec78a83a72be43023bb7399",
+              "execution_unit_id": "eb1719ba-119e-4f84-8a8b-ab403e88db62",
+              "input_tokens": 654,
+              "item": "host_conditions",
+              "output_tokens": 2236,
+              "provider_request_id": "8064fa97b7e64944a256853053ad6570",
+              "sent_unix_seconds": 1796268273.670629,
+              "sp_request_id": "8d73f80370cd441e85679c2a004a28fd",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796268290.2389529
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-read-timeout-c058-a2/gateway/43ede7a23b894d7eb127f09693de2ca3.json",
+              "egress_wire_sha256": "4d5f35443e01828dbcf04253cd2decebf6713e9770cc23975b2e56a58e58e37f",
+              "execution_unit_id": "27f448ab-ebf6-4b0f-ad2f-2b8fe99bb53b",
+              "input_tokens": 1912,
+              "item": "handler_bindings",
+              "output_tokens": 2282,
+              "provider_request_id": "43ede7a23b894d7eb127f09693de2ca3",
+              "sent_unix_seconds": 1796268299.6924858,
+              "sp_request_id": "fbc3c9649b484fafa0fb1a47fe05b3cc",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796268314.0981593
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "2538155b13c24e768be8d2d60acacbd1",
+              "overlap_seconds": 16.568324,
+              "second_provider_request_id": "8064fa97b7e64944a256853053ad6570"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "2538155b13c24e768be8d2d60acacbd1",
+                "43ede7a23b894d7eb127f09693de2ca3"
+              ],
+              "id": "27f448ab-ebf6-4b0f-ad2f-2b8fe99bb53b",
+              "input_tokens": 2560,
+              "item": "handler_bindings",
+              "output_tokens": 4978,
+              "recorded_requests": 2,
+              "settled_receipts": 2,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "8064fa97b7e64944a256853053ad6570"
+              ],
+              "id": "eb1719ba-119e-4f84-8a8b-ab403e88db62",
+              "input_tokens": 654,
+              "item": "host_conditions",
+              "output_tokens": 2236,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "2538155b13c24e768be8d2d60acacbd1",
+              "overlap_seconds": 16.568324,
+              "second_provider_request_id": "8064fa97b7e64944a256853053ad6570"
+            }
+          ],
+          "wave_id": "3b454044e7762aa87f57c1e05e21b8021943a256cb6b7e4437d18d915246b983",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/78f716fd827b173b289675f4c156528eca2b84237626631c6e06c82b5e962a4a/paper-waves/3b454044e7762aa87f57c1e05e21b8021943a256cb6b7e4437d18d915246b983/semantic-eu-status.json",
+          "wave_status_sha256": "4e8280e35e0d813d7f8b76552a36f9d402dd7aa6c06a03b849489e3865c5760b"
+        },
+        {
+          "applied": true,
+          "dispatch_call_id": "call_w3DDFeg0JvaexKtvhY5vn4aI",
+          "dispatch_native_sequence": 108,
+          "dispatch_unix_seconds": 1796268329.47,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 15.691062,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-read-timeout-c058-a2/gateway/afc5ac28a4384ffc9835dd724dbabfc3.json",
+              "egress_wire_sha256": "9bd7312f2ce2116e1260e1cbf6dd4aad187cd026688052969f274109c72b63ac",
+              "execution_unit_id": "cfbc10f2-9c0e-4b45-b140-84ea1969dccd",
+              "input_tokens": 2910,
+              "item": "handler_bindings",
+              "output_tokens": 2161,
+              "provider_request_id": "afc5ac28a4384ffc9835dd724dbabfc3",
+              "sent_unix_seconds": 1796268329.7045608,
+              "sp_request_id": "975accbf8388439ca720ba8f6c1eb925",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796268345.4085386
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-read-timeout-c058-a2/gateway/f2b8d7c96bcb400dbdcfbecac67c506f.json",
+              "egress_wire_sha256": "d28ce6805ab0e7abbc72ee7d43a74acddb2448d5333fcadad4a2f5bcf0311f7c",
+              "execution_unit_id": "af2f4847-5a01-43a8-a101-ee64c0ff088b",
+              "input_tokens": 2906,
+              "item": "host_conditions",
+              "output_tokens": 2223,
+              "provider_request_id": "f2b8d7c96bcb400dbdcfbecac67c506f",
+              "sent_unix_seconds": 1796268329.7174764,
+              "sp_request_id": "47024bf83bbd424ea68d7bb953fc9ec0",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796268345.8099868
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "afc5ac28a4384ffc9835dd724dbabfc3",
+              "overlap_seconds": 15.691062,
+              "second_provider_request_id": "f2b8d7c96bcb400dbdcfbecac67c506f"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "afc5ac28a4384ffc9835dd724dbabfc3"
+              ],
+              "id": "cfbc10f2-9c0e-4b45-b140-84ea1969dccd",
+              "input_tokens": 2910,
+              "item": "handler_bindings",
+              "output_tokens": 2161,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "f2b8d7c96bcb400dbdcfbecac67c506f"
+              ],
+              "id": "af2f4847-5a01-43a8-a101-ee64c0ff088b",
+              "input_tokens": 2906,
+              "item": "host_conditions",
+              "output_tokens": 2223,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "afc5ac28a4384ffc9835dd724dbabfc3",
+              "overlap_seconds": 15.691062,
+              "second_provider_request_id": "f2b8d7c96bcb400dbdcfbecac67c506f"
+            }
+          ],
+          "wave_id": "19c044b3cbb3c972b24fb839aea1068739a441ec09958c095a7e250960e786d5",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/78f716fd827b173b289675f4c156528eca2b84237626631c6e06c82b5e962a4a/semantic-eu-status.json",
+          "wave_status_sha256": "5f5f34b3fe0133cb1a8d124844c424314910888b81e7d09c81aa51b2196f1051"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 4,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-final-transport-c077-a3/gateway/events.jsonl",
+        "sha256": "976c6773e5ed98ad88f75930e78dc87134c8a5071993d52acd3f2edd1c6606b6"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-6480a03d-6601-4c81-9abe-e9cb1830a385/session.v4.jsonl.zstd",
+        "sha256": "e0299245824ba68a50093f54c81893e68e5fb2e044110835178c5f12b1572014"
+      },
+      "stage": "20261203-final-transport-retries",
+      "task": "C077",
+      "trial": "luna-multiwave-r3-final-transport-c077-a3",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_nE2s7UU3ITFxQgvilD61KoR9",
+          "dispatch_native_sequence": 56,
+          "dispatch_unix_seconds": 1796269346.298,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": 1796269420.26,
+          "raw_request_overlap_max_seconds": 5.548669,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-c077-a3/gateway/5a0ffcf738f54f1c8dda830423aad373.json",
+              "egress_wire_sha256": "cbfa19fff2a467a04f58167e646c8758036ec38fed93c4740a4ad02cbab614e2",
+              "execution_unit_id": "220352ee-b6da-4302-b328-019866a5441e",
+              "input_tokens": 681,
+              "item": "mutation_membership",
+              "output_tokens": 914,
+              "provider_request_id": "5a0ffcf738f54f1c8dda830423aad373",
+              "sent_unix_seconds": 1796269346.8491895,
+              "sp_request_id": "174d6a44b7604507a6a565e2111f0e67",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269354.3361568
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-c077-a3/gateway/4a29d4e8ec6d4331b37c25391c54363f.json",
+              "egress_wire_sha256": "87110c774a9b13197e301e3be9ba1fb3dab5a0fb50ce08961723f19976d012d1",
+              "execution_unit_id": "141c9bd8-50f0-4353-8722-c5b97d1a6f39",
+              "input_tokens": 720,
+              "item": "response_deadlines",
+              "output_tokens": 622,
+              "provider_request_id": "4a29d4e8ec6d4331b37c25391c54363f",
+              "sent_unix_seconds": 1796269346.8621163,
+              "sp_request_id": "c3524698d2b94bf5b3b2f4e63447aa54",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269352.4107857
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "5a0ffcf738f54f1c8dda830423aad373",
+              "overlap_seconds": 5.548669,
+              "second_provider_request_id": "4a29d4e8ec6d4331b37c25391c54363f"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "5a0ffcf738f54f1c8dda830423aad373"
+              ],
+              "id": "220352ee-b6da-4302-b328-019866a5441e",
+              "input_tokens": 681,
+              "item": "mutation_membership",
+              "output_tokens": 914,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "4a29d4e8ec6d4331b37c25391c54363f"
+              ],
+              "id": "141c9bd8-50f0-4353-8722-c5b97d1a6f39",
+              "input_tokens": 720,
+              "item": "response_deadlines",
+              "output_tokens": 622,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "5a0ffcf738f54f1c8dda830423aad373",
+              "overlap_seconds": 5.548669,
+              "second_provider_request_id": "4a29d4e8ec6d4331b37c25391c54363f"
+            }
+          ],
+          "wave_id": "605194b42be7296514cdcc613b138f2f407495d7c5d297f86ba584dfde5c2e3d",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/3615e0e9347869e653ff318059d0e380852193bd811d0de409b1bf11dd4b59ca/paper-waves/605194b42be7296514cdcc613b138f2f407495d7c5d297f86ba584dfde5c2e3d/semantic-eu-status.json",
+          "wave_status_sha256": "91cc67f91a4ea80a1334db73a632122b8e6396c1abdd1d7f6f1087d197b26a29"
+        },
+        {
+          "applied": false,
+          "dispatch_call_id": "call_xwSlXRQSgBfrfpHHV3wGej08",
+          "dispatch_native_sequence": 112,
+          "dispatch_unix_seconds": 1796269420.26,
+          "join_status": null,
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 3.138049,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-c077-a3/gateway/4e2fa5773efe49d0922fe09b6befb02b.json",
+              "egress_wire_sha256": "d52351035d0a18b64fc298745d349279b1327bbac91a5c1e51dec56f9bf04e65",
+              "execution_unit_id": "765945d5-7563-4d88-bc95-3ebecc655209",
+              "input_tokens": 831,
+              "item": "response_deadlines",
+              "output_tokens": 381,
+              "provider_request_id": "4e2fa5773efe49d0922fe09b6befb02b",
+              "sent_unix_seconds": 1796269420.545679,
+              "sp_request_id": "8b48e6d1772c4137920fab4913443c89",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269433.6457186
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-c077-a3/gateway/07b726ceba7c49c7a7fcbc1d133d5885.json",
+              "egress_wire_sha256": "6fccb86e9740dbd34fe9a0fc1a138133373c091c14aab9ba220157c25b5703e6",
+              "execution_unit_id": "03a35ba1-725c-41c2-8854-315e347e596c",
+              "input_tokens": 837,
+              "item": "mutation_membership",
+              "output_tokens": 402,
+              "provider_request_id": "07b726ceba7c49c7a7fcbc1d133d5885",
+              "sent_unix_seconds": 1796269420.5844607,
+              "sp_request_id": "1b0cf25942e14bfeb982516a8e68d054",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269423.7225096
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "07b726ceba7c49c7a7fcbc1d133d5885",
+              "overlap_seconds": 3.138049,
+              "second_provider_request_id": "4e2fa5773efe49d0922fe09b6befb02b"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "07b726ceba7c49c7a7fcbc1d133d5885"
+              ],
+              "id": "03a35ba1-725c-41c2-8854-315e347e596c",
+              "input_tokens": 837,
+              "item": "mutation_membership",
+              "output_tokens": 402,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "4e2fa5773efe49d0922fe09b6befb02b"
+              ],
+              "id": "765945d5-7563-4d88-bc95-3ebecc655209",
+              "input_tokens": 831,
+              "item": "response_deadlines",
+              "output_tokens": 381,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "4e2fa5773efe49d0922fe09b6befb02b",
+              "overlap_seconds": 3.138049,
+              "second_provider_request_id": "07b726ceba7c49c7a7fcbc1d133d5885"
+            }
+          ],
+          "wave_id": "1abdb61a4fe078edd12d89f9f87d1d59431852ec1d56e38e27214741f71ad085",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/3615e0e9347869e653ff318059d0e380852193bd811d0de409b1bf11dd4b59ca/semantic-eu-status.json",
+          "wave_status_sha256": "c54f98537bb35b9957bd2d1fb1b3ababde7e3cfa82edacae81daf90e96711209"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-c079-a1/gateway/events.jsonl",
+        "sha256": "f88a8b2ddf93271dce5e7e03f9342a45a4d284116395d37b3f6e496da36cdbd5"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-3d91b66b-5926-4041-8259-763dadcf9e94/session.v4.jsonl.zstd",
+        "sha256": "947842a528538906dc64f282592d53bfc658cacc5aa8f71ce8e8d4fa0ed8b9fe"
+      },
+      "stage": "20261203-r3",
+      "task": "C079",
+      "trial": "luna-multiwave-r3-c079-a1",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_EWcXwR8sAa6brt6AgmygbBN9",
+          "dispatch_native_sequence": 89,
+          "dispatch_unix_seconds": 1796231319.177,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 4.54345,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-c079-a1/gateway/2ad5ae1e4f9b42eeaa68f1e5caadf699.json",
+              "egress_wire_sha256": "aad90791a29e57bd6d8fff3b1ba788e7a064b8c608f93b280375f55c0711a5f2",
+              "execution_unit_id": "fe181e85-671f-4559-b927-e32811943528",
+              "input_tokens": 1805,
+              "item": "block_manifest",
+              "output_tokens": 344,
+              "provider_request_id": "2ad5ae1e4f9b42eeaa68f1e5caadf699",
+              "sent_unix_seconds": 1796231319.6134655,
+              "sp_request_id": "007d4b878bb94bd1a601f390ec7f862d",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796231324.1682632
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-c079-a1/gateway/c829f0f59cd3465288244375fea9b006.json",
+              "egress_wire_sha256": "f5dbfa8616ddbba42da74c9946bfde8b445a240844c44d841aea5c5008bf461e",
+              "execution_unit_id": "2f08fab2-74ad-4216-9305-494245c20083",
+              "input_tokens": 1727,
+              "item": "retry_faults",
+              "output_tokens": 512,
+              "provider_request_id": "c829f0f59cd3465288244375fea9b006",
+              "sent_unix_seconds": 1796231319.6248133,
+              "sp_request_id": "ca69cef30a514f8b9fbbdb903357a3ee",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796231324.6926796
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "2ad5ae1e4f9b42eeaa68f1e5caadf699",
+              "overlap_seconds": 4.54345,
+              "second_provider_request_id": "c829f0f59cd3465288244375fea9b006"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "2ad5ae1e4f9b42eeaa68f1e5caadf699"
+              ],
+              "id": "fe181e85-671f-4559-b927-e32811943528",
+              "input_tokens": 1805,
+              "item": "block_manifest",
+              "output_tokens": 344,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "c829f0f59cd3465288244375fea9b006"
+              ],
+              "id": "2f08fab2-74ad-4216-9305-494245c20083",
+              "input_tokens": 1727,
+              "item": "retry_faults",
+              "output_tokens": 512,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "2ad5ae1e4f9b42eeaa68f1e5caadf699",
+              "overlap_seconds": 4.54345,
+              "second_provider_request_id": "c829f0f59cd3465288244375fea9b006"
+            }
+          ],
+          "wave_id": "3d872efab7f5980c634ddbc063a71cc52f91044a53f703d97d832269ebc4e10b",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/2e2599a14c469b79c9d4549dd38f27a3c9527dce96b3b06e39f3e5c31003cdce/semantic-eu-status.json",
+          "wave_status_sha256": "d78c13718e0ef3f37f2120c2fadc65ac8c8b71191e089bbe3661f029f36f6b4d"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-mp02-a1/gateway/events.jsonl",
+        "sha256": "5201894764b085ef05b8c4161cbdba181b59fefbb20230a7eed5cc82271ee3ee"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-455a2734-0e11-45bf-80d2-7acbb87a9225/session.v4.jsonl.zstd",
+        "sha256": "88e41f2fd95b551fdbec67bc087a9927bf289dc7eccf489da2e7331b7f9ba3a9"
+      },
+      "stage": "20261203-r3",
+      "task": "MP02",
+      "trial": "luna-multiwave-r3-mp02-a1",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_iNsxjn3wSfq6A5fF14CNwOcK",
+          "dispatch_native_sequence": 68,
+          "dispatch_unix_seconds": 1796230866.484,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 15.649377,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-mp02-a1/gateway/77f00f3ba6704ec89e66a285de9b0974.json",
+              "egress_wire_sha256": "1a7134626c8793c0242cc397fbbb453c274120dcef4d1e94373b716cdd5ddcad",
+              "execution_unit_id": "8e0655e2-48bd-46ba-86f5-45db387ba6a1",
+              "input_tokens": 2266,
+              "item": "attributes",
+              "output_tokens": 3227,
+              "provider_request_id": "77f00f3ba6704ec89e66a285de9b0974",
+              "sent_unix_seconds": 1796230866.694964,
+              "sp_request_id": "7ed73f092dba469d8ad0561fa130b6fa",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796230888.1030707
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-mp02-a1/gateway/2d4a08807562412b9989f7a22adffc91.json",
+              "egress_wire_sha256": "6c632040d35a33bb0ffc5e98621c3a31fda97b290b21b119ae1bb9d2f06dee60",
+              "execution_unit_id": "92b8e73d-ea39-41ba-a092-5396e8eacb14",
+              "input_tokens": 2250,
+              "item": "index",
+              "output_tokens": 2486,
+              "provider_request_id": "2d4a08807562412b9989f7a22adffc91",
+              "sent_unix_seconds": 1796230866.7039,
+              "sp_request_id": "061a9accc30543178ae239959d40e8c3",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796230882.3532772
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "77f00f3ba6704ec89e66a285de9b0974",
+              "overlap_seconds": 15.649377,
+              "second_provider_request_id": "2d4a08807562412b9989f7a22adffc91"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "77f00f3ba6704ec89e66a285de9b0974"
+              ],
+              "id": "8e0655e2-48bd-46ba-86f5-45db387ba6a1",
+              "input_tokens": 2266,
+              "item": "attributes",
+              "output_tokens": 3227,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "2d4a08807562412b9989f7a22adffc91"
+              ],
+              "id": "92b8e73d-ea39-41ba-a092-5396e8eacb14",
+              "input_tokens": 2250,
+              "item": "index",
+              "output_tokens": 2486,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "77f00f3ba6704ec89e66a285de9b0974",
+              "overlap_seconds": 15.649377,
+              "second_provider_request_id": "2d4a08807562412b9989f7a22adffc91"
+            }
+          ],
+          "wave_id": "a53019c2dfe91cbe1a232351df7be30eeff97373ce1a57887f96ecc4c753e16a",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/3a3affc32993dea1e0410c4542bc35d45e8c22d4f0cb77fe3af0faac98c4fa81/semantic-eu-status.json",
+          "wave_status_sha256": "cf6d92a65679c300d0e85a4bbee65b970120cfcf5d9e1f6f89a3a0a53c244e1b"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-mp03-a1/gateway/events.jsonl",
+        "sha256": "b1c4ad27159b61335b0551a6858f941f3b1677b4376aeb4dcbea43151b91070b"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-35d9b589-8b6e-4a63-9c2a-432bb0649fd8/session.v4.jsonl.zstd",
+        "sha256": "c24038359ff060b1458a77df820eb0acc3e8dc963e2381eff8859cd115ba25d3"
+      },
+      "stage": "20261203-r3",
+      "task": "MP03",
+      "trial": "luna-multiwave-r3-mp03-a1",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_2v01TkuJZc1yjUM0tE7ilVn9",
+          "dispatch_native_sequence": 152,
+          "dispatch_unix_seconds": 1796232120.751,
+          "join_status": "partial-joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 15.942541,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-mp03-a1/gateway/6c9aac7ef7a744fbb60b3a12d890f551.json",
+              "egress_wire_sha256": "fb44abb4f7476179cbb786e3131b48f2e5d01eb0407e211d85a106fcb58b3925",
+              "execution_unit_id": "07ddfae7-393d-4f0a-9456-30f7de45660f",
+              "input_tokens": 3183,
+              "item": "aix",
+              "output_tokens": 2933,
+              "provider_request_id": "6c9aac7ef7a744fbb60b3a12d890f551",
+              "sent_unix_seconds": 1796232120.965761,
+              "sp_request_id": "efb052441ed54595beee42bca68e41d8",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796232140.183834
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-mp03-a1/gateway/e6160f391e6443b29427bf91d63e24a8.json",
+              "egress_wire_sha256": "9911a1b3b3ee50675264e31ab7f47fd603322b6f422460cacc313e066e6ad7f3",
+              "execution_unit_id": "25aa9f47-f7f3-4cbf-bc4e-2162c94778a6",
+              "input_tokens": 3065,
+              "item": "fstab",
+              "output_tokens": 2219,
+              "provider_request_id": "e6160f391e6443b29427bf91d63e24a8",
+              "sent_unix_seconds": 1796232120.9741998,
+              "sp_request_id": "caa6b35375e743e29617241b2c70ddaa",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796232136.9167404
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "6c9aac7ef7a744fbb60b3a12d890f551",
+              "overlap_seconds": 15.942541,
+              "second_provider_request_id": "e6160f391e6443b29427bf91d63e24a8"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "6c9aac7ef7a744fbb60b3a12d890f551"
+              ],
+              "id": "07ddfae7-393d-4f0a-9456-30f7de45660f",
+              "input_tokens": 3183,
+              "item": "aix",
+              "output_tokens": 2933,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "e6160f391e6443b29427bf91d63e24a8"
+              ],
+              "id": "25aa9f47-f7f3-4cbf-bc4e-2162c94778a6",
+              "input_tokens": 3065,
+              "item": "fstab",
+              "output_tokens": 2219,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "6c9aac7ef7a744fbb60b3a12d890f551",
+              "overlap_seconds": 15.942541,
+              "second_provider_request_id": "e6160f391e6443b29427bf91d63e24a8"
+            }
+          ],
+          "wave_id": "e4c40a9739e3c262575372bf57a39a34311ae0265a818f1ab3939f9da5910ff1",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/0afe3d9414eb4c278cd4da4ce2a427828ae29276097c9763982df2404dc63e9c/semantic-eu-status.json",
+          "wave_status_sha256": "76a2d62d81f2a10f362c8fedb46b33e3ebf1970870dfa617d94636d2d5271750"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 4,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-disconnect-mp04-a2/gateway/events.jsonl",
+        "sha256": "dbe84059f80cf57b4197788dcdd789dbb57b8557477b73e180d676da192ff993"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-8b859427-57ea-40bb-bc3a-614ce662441d/session.v4.jsonl.zstd",
+        "sha256": "c50258a7a279eda56d46d294f5eb987f830a8455ec7e0c4153a39d3b9b4dc49d"
+      },
+      "stage": "20261203-disconnect-http30",
+      "task": "MP04",
+      "trial": "luna-multiwave-r3-disconnect-mp04-a2",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_bsNksWi1bSvKhfjgUy4Dx0K5",
+          "dispatch_native_sequence": 64,
+          "dispatch_unix_seconds": 1796236605.845,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": 1796236716.4,
+          "raw_request_overlap_max_seconds": 19.081515,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-disconnect-mp04-a2/gateway/9b0a66ac58ff4302b79628fba04894a1.json",
+              "egress_wire_sha256": "c3e269e1a90653a97e8eacd821b7c94ebe03995b4ec2cfd534235659ea490789",
+              "execution_unit_id": "85f2bd44-c37a-4958-814c-03fa68f953b0",
+              "input_tokens": 2668,
+              "item": "csv_users",
+              "output_tokens": 3053,
+              "provider_request_id": "9b0a66ac58ff4302b79628fba04894a1",
+              "sent_unix_seconds": 1796236606.038764,
+              "sp_request_id": "354be98c8f7f4d4188b4319ed6aafafa",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796236625.1327271
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-disconnect-mp04-a2/gateway/3c7170fa468e4c668473c4fb3b05a94e.json",
+              "egress_wire_sha256": "61665f58c30861716e4c7acebe01405c799e37786bf5d36d59ad2cec6ddccff8",
+              "execution_unit_id": "d78f9290-25ef-4292-ad26-641826d71022",
+              "input_tokens": 2658,
+              "item": "json_users",
+              "output_tokens": 2890,
+              "provider_request_id": "3c7170fa468e4c668473c4fb3b05a94e",
+              "sent_unix_seconds": 1796236606.0512125,
+              "sp_request_id": "0413ee54af794a0d9bf538312a77b987",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796236627.7165515
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "9b0a66ac58ff4302b79628fba04894a1",
+              "overlap_seconds": 19.081515,
+              "second_provider_request_id": "3c7170fa468e4c668473c4fb3b05a94e"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "9b0a66ac58ff4302b79628fba04894a1"
+              ],
+              "id": "85f2bd44-c37a-4958-814c-03fa68f953b0",
+              "input_tokens": 2668,
+              "item": "csv_users",
+              "output_tokens": 3053,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "3c7170fa468e4c668473c4fb3b05a94e"
+              ],
+              "id": "d78f9290-25ef-4292-ad26-641826d71022",
+              "input_tokens": 2658,
+              "item": "json_users",
+              "output_tokens": 2890,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "9b0a66ac58ff4302b79628fba04894a1",
+              "overlap_seconds": 19.081515,
+              "second_provider_request_id": "3c7170fa468e4c668473c4fb3b05a94e"
+            }
+          ],
+          "wave_id": "b8997a2ed612b6ab7c787f895d39c88fc6b8dbbd718a7d7bcc26b3cb300a2dea",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/0fff1ba8d54a41ab9ad000afbbb695d8e2b6a526c0168eeb66d5343b5a8616e2/paper-waves/b8997a2ed612b6ab7c787f895d39c88fc6b8dbbd718a7d7bcc26b3cb300a2dea/semantic-eu-status.json",
+          "wave_status_sha256": "b3c2b3ffa979eb242d850c79745074da676b9acc334dccf8333978372f87a36e"
+        },
+        {
+          "applied": true,
+          "dispatch_call_id": "call_T8TJUWpxlwAW0HFZWPYxbz69",
+          "dispatch_native_sequence": 176,
+          "dispatch_unix_seconds": 1796236716.4,
+          "join_status": "partial-joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 19.472568,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-disconnect-mp04-a2/gateway/fd6f084ab3244bea88cff8fbef858761.json",
+              "egress_wire_sha256": "cba8a1aaef00a198befa08fcfbc4f94fdbafbfc97641afa68f805c82bccd870b",
+              "execution_unit_id": "db8027d8-3650-40c7-8412-70551599440f",
+              "input_tokens": 4731,
+              "item": "csv_users",
+              "output_tokens": 3098,
+              "provider_request_id": "fd6f084ab3244bea88cff8fbef858761",
+              "sent_unix_seconds": 1796236716.7222717,
+              "sp_request_id": "fe897fb0220a48f29c4cda75434aa4c9",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796236736.2028816
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-disconnect-mp04-a2/gateway/d98c55321ffb47719ec7af5288afaf9a.json",
+              "egress_wire_sha256": "85391afec8c17b99eb387920063cda37b5cc489c8babdfdd36cdd5cb93e79ecb",
+              "execution_unit_id": "ad0da242-cb16-4137-b2ca-7b600a653a53",
+              "input_tokens": 4520,
+              "item": "json_users",
+              "output_tokens": 2979,
+              "provider_request_id": "d98c55321ffb47719ec7af5288afaf9a",
+              "sent_unix_seconds": 1796236716.730314,
+              "sp_request_id": "e424f06407b74fc2a888dccdbb0ff886",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796236736.909427
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "fd6f084ab3244bea88cff8fbef858761",
+              "overlap_seconds": 19.472568,
+              "second_provider_request_id": "d98c55321ffb47719ec7af5288afaf9a"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "fd6f084ab3244bea88cff8fbef858761"
+              ],
+              "id": "db8027d8-3650-40c7-8412-70551599440f",
+              "input_tokens": 4731,
+              "item": "csv_users",
+              "output_tokens": 3098,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "d98c55321ffb47719ec7af5288afaf9a"
+              ],
+              "id": "ad0da242-cb16-4137-b2ca-7b600a653a53",
+              "input_tokens": 4520,
+              "item": "json_users",
+              "output_tokens": 2979,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "fd6f084ab3244bea88cff8fbef858761",
+              "overlap_seconds": 19.472568,
+              "second_provider_request_id": "d98c55321ffb47719ec7af5288afaf9a"
+            }
+          ],
+          "wave_id": "6ecdc1ee61a8f9bac9bfa2d131b53bd217eb1b008a8cd891c2f241b6f747e872",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/0fff1ba8d54a41ab9ad000afbbb695d8e2b6a526c0168eeb66d5343b5a8616e2/semantic-eu-status.json",
+          "wave_status_sha256": "2adab4eaca8e3d76e4bcd1906190b9e812946c2be43972f9fc93ca85a0e47be5"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 5,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-mp05-a1/gateway/events.jsonl",
+        "sha256": "d55f0c905a48b86c0353741bc84ab9513459a1c327474a8763573eff76416e22"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-778263d4-dbf1-4866-98bb-f258b69479af/session.v4.jsonl.zstd",
+        "sha256": "8469f9631ce1ff1a884e0728c2c7be78a5aed2cfe387467e89d55649328e906e"
+      },
+      "stage": "20261203-r3",
+      "task": "MP05",
+      "trial": "luna-multiwave-r3-mp05-a1",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_TCWkAv7mFyMLLNaYSVt2Vw2Y",
+          "dispatch_native_sequence": 61,
+          "dispatch_unix_seconds": 1796230345.658,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": 1796230509.727,
+          "raw_request_overlap_max_seconds": 18.15479,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-mp05-a1/gateway/434548cebd044364afba8a1940d19886.json",
+              "egress_wire_sha256": "95c565207ff88eb1dfa7fec131c95e584121f7255d42aa9608d829fa65485623",
+              "execution_unit_id": "e682c781-5fbe-4cb9-b27c-f7831f685a4d",
+              "input_tokens": 2346,
+              "item": "calendar",
+              "output_tokens": 3047,
+              "provider_request_id": "434548cebd044364afba8a1940d19886",
+              "sent_unix_seconds": 1796230345.9964726,
+              "sp_request_id": "4169019979ac4ea89902f22b23ef370a",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796230366.622251
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-mp05-a1/gateway/c1abf47e6c8b46c697272113b67a623f.json",
+              "egress_wire_sha256": "f3a1aac50bf5fa596eafa734670ce477ee6cb567104d4ed4eea0588779595da8",
+              "execution_unit_id": "91f1a4d9-50bd-405f-80dc-d98f7f00486d",
+              "input_tokens": 2348,
+              "item": "groups",
+              "output_tokens": 2985,
+              "provider_request_id": "c1abf47e6c8b46c697272113b67a623f",
+              "sent_unix_seconds": 1796230346.0050156,
+              "sp_request_id": "6262a2bcd71e487ab55551197f0cfe40",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796230364.1598058
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-mp05-a1/gateway/bb8b088b351e46e5b25582adbf7cb29d.json",
+              "egress_wire_sha256": "ea2e5ef4088ffe05ec13b1b7e3ea3691078859202c7d6843b7a57667380ebc66",
+              "execution_unit_id": "91f1a4d9-50bd-405f-80dc-d98f7f00486d",
+              "input_tokens": 4733,
+              "item": "groups",
+              "output_tokens": 3115,
+              "provider_request_id": "bb8b088b351e46e5b25582adbf7cb29d",
+              "sent_unix_seconds": 1796230370.3315408,
+              "sp_request_id": "77fc0555de5f4b4caf16a8117992ba2b",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796230388.6800115
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "434548cebd044364afba8a1940d19886",
+              "overlap_seconds": 18.15479,
+              "second_provider_request_id": "c1abf47e6c8b46c697272113b67a623f"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "434548cebd044364afba8a1940d19886"
+              ],
+              "id": "e682c781-5fbe-4cb9-b27c-f7831f685a4d",
+              "input_tokens": 2346,
+              "item": "calendar",
+              "output_tokens": 3047,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "c1abf47e6c8b46c697272113b67a623f",
+                "bb8b088b351e46e5b25582adbf7cb29d"
+              ],
+              "id": "91f1a4d9-50bd-405f-80dc-d98f7f00486d",
+              "input_tokens": 7081,
+              "item": "groups",
+              "output_tokens": 6100,
+              "recorded_requests": 2,
+              "settled_receipts": 2,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "434548cebd044364afba8a1940d19886",
+              "overlap_seconds": 18.15479,
+              "second_provider_request_id": "c1abf47e6c8b46c697272113b67a623f"
+            }
+          ],
+          "wave_id": "ce7dc20a86240319b1f8896383ecf287f614d76cbe0ccdb1313b69e22635780a",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/7376e50e150281866f2da0c1cd7ef2989472b1ef03da316058caa28d2e45c55b/paper-waves/ce7dc20a86240319b1f8896383ecf287f614d76cbe0ccdb1313b69e22635780a/semantic-eu-status.json",
+          "wave_status_sha256": "ece92535d96f8a1a91d55117e08b60e29f99aa7e7669e79cfa9ea856d6dd4177"
+        },
+        {
+          "applied": false,
+          "dispatch_call_id": "call_eoJBw9qMdwfagZEspiYKiDJ1",
+          "dispatch_native_sequence": 161,
+          "dispatch_unix_seconds": 1796230509.727,
+          "join_status": null,
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 12.624133,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-mp05-a1/gateway/8dc4eca40c34492b8d22175ab08590c4.json",
+              "egress_wire_sha256": "03e569c0b56f30b97c467654debfad412189169bba22444ffb4ee108cccd88ad",
+              "execution_unit_id": "bbf55cb1-8351-4ee2-bb59-2f7123970732",
+              "input_tokens": 5460,
+              "item": "calendar",
+              "output_tokens": 2467,
+              "provider_request_id": "8dc4eca40c34492b8d22175ab08590c4",
+              "sent_unix_seconds": 1796230509.9491713,
+              "sp_request_id": "1d3139177b314e1491a427e853477d91",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796230522.5813818
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-mp05-a1/gateway/8e2ebb4958c34bffb6af93f97b0e0396.json",
+              "egress_wire_sha256": "cccb0ff1e0209e13a1ca663d414b46495eebf95cb9d2e24fa60e3c2de661ca5d",
+              "execution_unit_id": "3d031914-d32c-4c9e-b125-bf5ef98579a4",
+              "input_tokens": 5635,
+              "item": "groups",
+              "output_tokens": 2864,
+              "provider_request_id": "8e2ebb4958c34bffb6af93f97b0e0396",
+              "sent_unix_seconds": 1796230509.9572492,
+              "sp_request_id": "56057ad26d694afa81036dfaf595bd56",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796230526.6396778
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "8dc4eca40c34492b8d22175ab08590c4",
+              "overlap_seconds": 12.624133,
+              "second_provider_request_id": "8e2ebb4958c34bffb6af93f97b0e0396"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "8dc4eca40c34492b8d22175ab08590c4"
+              ],
+              "id": "bbf55cb1-8351-4ee2-bb59-2f7123970732",
+              "input_tokens": 5460,
+              "item": "calendar",
+              "output_tokens": 2467,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "8e2ebb4958c34bffb6af93f97b0e0396"
+              ],
+              "id": "3d031914-d32c-4c9e-b125-bf5ef98579a4",
+              "input_tokens": 5635,
+              "item": "groups",
+              "output_tokens": 2864,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "8dc4eca40c34492b8d22175ab08590c4",
+              "overlap_seconds": 12.624133,
+              "second_provider_request_id": "8e2ebb4958c34bffb6af93f97b0e0396"
+            }
+          ],
+          "wave_id": "421b8e76f0a4cd8afe6b83fd7eaebf716a3f379826854d2d130650fd4aeb4623",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/7376e50e150281866f2da0c1cd7ef2989472b1ef03da316058caa28d2e45c55b/semantic-eu-status.json",
+          "wave_status_sha256": "d34281035d31d3f0d41845cd4ff6970b170a0115024167970364aceb765bcc06"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 4,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-transport-repair-mp10-a4/gateway/events.jsonl",
+        "sha256": "a1a55a21c76cd0a46d04bd68c17a8c9093e1a43125ffc615fe2190bc420e5161"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-04bafd2f-bfa2-4705-9e15-26b550752c90/session.v4.jsonl.zstd",
+        "sha256": "9fd2131cae5deebc7ae9a140598c081a33f5964bf3d88e495c6b5e404248f90c"
+      },
+      "stage": "20261203-mp10-mp22-transport-repair",
+      "task": "MP10",
+      "trial": "luna-multiwave-r3-transport-repair-mp10-a4",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_HtAfkXmNq3rDfh4qN3nXby7g",
+          "dispatch_native_sequence": 57,
+          "dispatch_unix_seconds": 1796271336.444,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": 1796271434.544,
+          "raw_request_overlap_max_seconds": 13.148023,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-transport-repair-mp10-a4/gateway/963e0ac0668e4050bf84748c491c4c5e.json",
+              "egress_wire_sha256": "0316b2c6213bff4df60effa29462746c77ec0b26fcfdbf3434da07f4a02049c4",
+              "execution_unit_id": "54591fa3-5fad-42fc-a812-f4409496dde9",
+              "input_tokens": 3767,
+              "item": "contact",
+              "output_tokens": 2301,
+              "provider_request_id": "963e0ac0668e4050bf84748c491c4c5e",
+              "sent_unix_seconds": 1796271336.7650177,
+              "sp_request_id": "3db88a4fe03e4ee8a55529f27ea7b3a0",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796271349.9262989
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-transport-repair-mp10-a4/gateway/9d2c0038c83248eba1679fe8294f19b8.json",
+              "egress_wire_sha256": "0dcc9a0c2d90b8569626b3fe55bef912b8ed0bd12e79e4fdad92dbae283b53a2",
+              "execution_unit_id": "8ee7b38f-1d86-4009-b8e5-ced228cf5c3e",
+              "input_tokens": 3788,
+              "item": "dinner",
+              "output_tokens": 2056,
+              "provider_request_id": "9d2c0038c83248eba1679fe8294f19b8",
+              "sent_unix_seconds": 1796271336.7782762,
+              "sp_request_id": "52cc1aff5084443bb2cd9c35f3fd1f8e",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796271354.8183362
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "963e0ac0668e4050bf84748c491c4c5e",
+              "overlap_seconds": 13.148023,
+              "second_provider_request_id": "9d2c0038c83248eba1679fe8294f19b8"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "963e0ac0668e4050bf84748c491c4c5e"
+              ],
+              "id": "54591fa3-5fad-42fc-a812-f4409496dde9",
+              "input_tokens": 3767,
+              "item": "contact",
+              "output_tokens": 2301,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "9d2c0038c83248eba1679fe8294f19b8"
+              ],
+              "id": "8ee7b38f-1d86-4009-b8e5-ced228cf5c3e",
+              "input_tokens": 3788,
+              "item": "dinner",
+              "output_tokens": 2056,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "963e0ac0668e4050bf84748c491c4c5e",
+              "overlap_seconds": 13.148023,
+              "second_provider_request_id": "9d2c0038c83248eba1679fe8294f19b8"
+            }
+          ],
+          "wave_id": "93032c4e69f7aabcc18179016ae475c48bc5695e5b0fca513aef1f788bdb5c5a",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/d24d9740ca1c41f07a16c7020e867cf7ee7c3a1cd8d319fb3dd193879d42c02f/paper-waves/93032c4e69f7aabcc18179016ae475c48bc5695e5b0fca513aef1f788bdb5c5a/semantic-eu-status.json",
+          "wave_status_sha256": "9e46d39e59957c15162bc5c68729ea9a2a837321693c4f8c3d6a4c0812479856"
+        },
+        {
+          "applied": true,
+          "dispatch_call_id": "call_RqZ1Ug6qBldWhEMiYFsxg6Hq",
+          "dispatch_native_sequence": 143,
+          "dispatch_unix_seconds": 1796271434.544,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 14.122912,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-transport-repair-mp10-a4/gateway/c88c9dadac754814a4ec359b09593d97.json",
+              "egress_wire_sha256": "c55baef98c34a6cc68343e256b701382c32514a529f351e16de18a426b1e0b26",
+              "execution_unit_id": "155dabeb-0fd8-4482-bcdd-394a74c6f711",
+              "input_tokens": 5155,
+              "item": "dinner",
+              "output_tokens": 2572,
+              "provider_request_id": "c88c9dadac754814a4ec359b09593d97",
+              "sent_unix_seconds": 1796271434.8168814,
+              "sp_request_id": "853077472eb34317ad400a2774dc3ba0",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796271448.9485781
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-transport-repair-mp10-a4/gateway/8e128671b4ef4d2bb1156134f3714c74.json",
+              "egress_wire_sha256": "2ee461a85aefd62402fe8a01c55d640105815b4bc6cb2c5f1ad4b51eab5b6c1a",
+              "execution_unit_id": "9aa97fe4-18a0-4824-90b5-158480a8b347",
+              "input_tokens": 5355,
+              "item": "contact",
+              "output_tokens": 2966,
+              "provider_request_id": "8e128671b4ef4d2bb1156134f3714c74",
+              "sent_unix_seconds": 1796271434.8256657,
+              "sp_request_id": "49db3fa2694a4accb0ae7441b579b39e",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796271453.421648
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "8e128671b4ef4d2bb1156134f3714c74",
+              "overlap_seconds": 14.122912,
+              "second_provider_request_id": "c88c9dadac754814a4ec359b09593d97"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "8e128671b4ef4d2bb1156134f3714c74"
+              ],
+              "id": "9aa97fe4-18a0-4824-90b5-158480a8b347",
+              "input_tokens": 5355,
+              "item": "contact",
+              "output_tokens": 2966,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "c88c9dadac754814a4ec359b09593d97"
+              ],
+              "id": "155dabeb-0fd8-4482-bcdd-394a74c6f711",
+              "input_tokens": 5155,
+              "item": "dinner",
+              "output_tokens": 2572,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "c88c9dadac754814a4ec359b09593d97",
+              "overlap_seconds": 14.122912,
+              "second_provider_request_id": "8e128671b4ef4d2bb1156134f3714c74"
+            }
+          ],
+          "wave_id": "8cd80bdce605288d1c5c061d449c9fdac9c50ba3fdaec9ad8607658d4d5aae35",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/d24d9740ca1c41f07a16c7020e867cf7ee7c3a1cd8d319fb3dd193879d42c02f/semantic-eu-status.json",
+          "wave_status_sha256": "c19179c7bcea8aa116bc35631c55578a03c185bfef02544358377a6ffb4ecd56"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-mp13-a1/gateway/events.jsonl",
+        "sha256": "87cf6c01bb14e757556454c10ef3eab6aceb370930eedc91a36edd2915a09fe2"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-189e6031-2c72-4207-99eb-1fdfdba7f4a0/session.v4.jsonl.zstd",
+        "sha256": "bca9eb8b3c308e52c1e8ac32bb2794176de4640f00718004ee745ee3d09f661f"
+      },
+      "stage": "20261203-r3",
+      "task": "MP13",
+      "trial": "luna-multiwave-r3-mp13-a1",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_R8AeW6mfavei7Bp4CAy7dX3d",
+          "dispatch_native_sequence": 412,
+          "dispatch_unix_seconds": 1796233635.797,
+          "join_status": "partial-joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 45.605222,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-mp13-a1/gateway/ed6b173d4ccd4756a2120805d4f4f2b9.json",
+              "egress_wire_sha256": "e683a6747354aae6fbc92ebde7584e127bb2d00340d9807ede1338e8abe0d5ca",
+              "execution_unit_id": "697d56c6-48cd-41fe-8f07-f7923ddc0e57",
+              "input_tokens": 2018,
+              "item": "category",
+              "output_tokens": 1347,
+              "provider_request_id": "ed6b173d4ccd4756a2120805d4f4f2b9",
+              "sent_unix_seconds": 1796233636.052798,
+              "sp_request_id": "e41459d514e9440a9d210ea97845a2c8",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796233682.802238
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-mp13-a1/gateway/b9ea0b163baf4d30b76629dfd8636c6e.json",
+              "egress_wire_sha256": "175260c1987272e9ada0aaa261085b84ec1835a3d6f0a8849d7cfae2b1c0dcd0",
+              "execution_unit_id": "15933434-eb8e-4f0b-8aea-b0f333d87710",
+              "input_tokens": 2079,
+              "item": "numeric",
+              "output_tokens": 1268,
+              "provider_request_id": "b9ea0b163baf4d30b76629dfd8636c6e",
+              "sent_unix_seconds": 1796233636.0636563,
+              "sp_request_id": "1c0753b8f1a440788639506a97836e0d",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796233681.6688788
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "ed6b173d4ccd4756a2120805d4f4f2b9",
+              "overlap_seconds": 45.605222,
+              "second_provider_request_id": "b9ea0b163baf4d30b76629dfd8636c6e"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "ed6b173d4ccd4756a2120805d4f4f2b9"
+              ],
+              "id": "697d56c6-48cd-41fe-8f07-f7923ddc0e57",
+              "input_tokens": 2018,
+              "item": "category",
+              "output_tokens": 1347,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "b9ea0b163baf4d30b76629dfd8636c6e"
+              ],
+              "id": "15933434-eb8e-4f0b-8aea-b0f333d87710",
+              "input_tokens": 2079,
+              "item": "numeric",
+              "output_tokens": 1268,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "ed6b173d4ccd4756a2120805d4f4f2b9",
+              "overlap_seconds": 45.605222,
+              "second_provider_request_id": "b9ea0b163baf4d30b76629dfd8636c6e"
+            }
+          ],
+          "wave_id": "652061c96defa8d6c2ed1708c8d8e1a187bc03fc4857384ae1bd222bbed566f6",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/06d1a33dee9aaa9bc82b5a799dab7b1964597d24119f49aeea266e2c95d8bbe2/semantic-eu-status.json",
+          "wave_status_sha256": "193c2d69a753d39d216255d22d7607fa7fd742d4ee697c503cfae3030cd8c4ef"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 6,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-final-transport-mp15-a3/gateway/events.jsonl",
+        "sha256": "5c2fa7f0c37d56c9ee2be94296f0bc78902f73d91bdce76939e907f9e39d68dd"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-31deab53-23c8-4c96-9632-046c486d78a4/session.v4.jsonl.zstd",
+        "sha256": "189ec00f1f3e1e6c0ee27aac9dcd7e4e796985cb2fe7faee5910f98b681712cf"
+      },
+      "stage": "20261203-final-transport-retries",
+      "task": "MP15",
+      "trial": "luna-multiwave-r3-final-transport-mp15-a3",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_AcmMFezT3NSsndBldZmp9kv6",
+          "dispatch_native_sequence": 54,
+          "dispatch_unix_seconds": 1796268957.296,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": 1796269054.327,
+          "raw_request_overlap_max_seconds": 17.458726,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp15-a3/gateway/2ef0626f352a4c86b68304126967e2c7.json",
+              "egress_wire_sha256": "2fa5093f04cf6cfbfcce409cca7d4667fea16a01b8e1d651f41acb50557af74e",
+              "execution_unit_id": "66aa25a3-f6fd-47b2-af98-8c74773e6f7b",
+              "input_tokens": 2573,
+              "item": "annotations",
+              "output_tokens": 2925,
+              "provider_request_id": "2ef0626f352a4c86b68304126967e2c7",
+              "sent_unix_seconds": 1796268957.4996402,
+              "sp_request_id": "c7189be25e444eb88ce726a13752d7be",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796268974.9673133
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp15-a3/gateway/69445056e156485f80bae570cac84c37.json",
+              "egress_wire_sha256": "c2c79cda99c95cd06bc4ca09b45cd07b07d05aee545718c313f4dee3904fdc69",
+              "execution_unit_id": "a5674f4b-f828-4885-8e5f-c5e165aea075",
+              "input_tokens": 2536,
+              "item": "comments",
+              "output_tokens": 2931,
+              "provider_request_id": "69445056e156485f80bae570cac84c37",
+              "sent_unix_seconds": 1796268957.5085871,
+              "sp_request_id": "d45db0713dcb48e2a3ec9a8e67dca283",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796268976.7005556
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp15-a3/gateway/286c050e385d40e499d554b82ab9f857.json",
+              "egress_wire_sha256": "fbbf0b2e3e428e6d2c4fb0cef111bc322f928dd7b190488607ef60d11dcd2acd",
+              "execution_unit_id": "66aa25a3-f6fd-47b2-af98-8c74773e6f7b",
+              "input_tokens": 4684,
+              "item": "annotations",
+              "output_tokens": 3272,
+              "provider_request_id": "286c050e385d40e499d554b82ab9f857",
+              "sent_unix_seconds": 1796268980.9315255,
+              "sp_request_id": "34d78a023ed34190886b12ee4f4f7cf7",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269000.4900188
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp15-a3/gateway/0ee16c7ec8d048ee97a79c99d0c04896.json",
+              "egress_wire_sha256": "50b6a0469c63a1d2a08d3d43947f2773a653e24a1d7926353a2c675d3e9daac2",
+              "execution_unit_id": "a5674f4b-f828-4885-8e5f-c5e165aea075",
+              "input_tokens": 4497,
+              "item": "comments",
+              "output_tokens": 2840,
+              "provider_request_id": "0ee16c7ec8d048ee97a79c99d0c04896",
+              "sent_unix_seconds": 1796268982.4793315,
+              "sp_request_id": "27e3f62a694f4187ad393b170d80179a",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796268999.8152347
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "2ef0626f352a4c86b68304126967e2c7",
+              "overlap_seconds": 17.458726,
+              "second_provider_request_id": "69445056e156485f80bae570cac84c37"
+            },
+            {
+              "first_provider_request_id": "286c050e385d40e499d554b82ab9f857",
+              "overlap_seconds": 17.335903,
+              "second_provider_request_id": "0ee16c7ec8d048ee97a79c99d0c04896"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "2ef0626f352a4c86b68304126967e2c7",
+                "286c050e385d40e499d554b82ab9f857"
+              ],
+              "id": "66aa25a3-f6fd-47b2-af98-8c74773e6f7b",
+              "input_tokens": 7257,
+              "item": "annotations",
+              "output_tokens": 6197,
+              "recorded_requests": 2,
+              "settled_receipts": 2,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "69445056e156485f80bae570cac84c37",
+                "0ee16c7ec8d048ee97a79c99d0c04896"
+              ],
+              "id": "a5674f4b-f828-4885-8e5f-c5e165aea075",
+              "input_tokens": 7033,
+              "item": "comments",
+              "output_tokens": 5771,
+              "recorded_requests": 2,
+              "settled_receipts": 2,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "2ef0626f352a4c86b68304126967e2c7",
+              "overlap_seconds": 17.458726,
+              "second_provider_request_id": "69445056e156485f80bae570cac84c37"
+            },
+            {
+              "first_provider_request_id": "286c050e385d40e499d554b82ab9f857",
+              "overlap_seconds": 17.335903,
+              "second_provider_request_id": "0ee16c7ec8d048ee97a79c99d0c04896"
+            }
+          ],
+          "wave_id": "24c1631fc6a1f925877e902b947a4c33a3f1af9932b50b019dc5497598976923",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/c514178cb612ce5cc1d303dafe764198a1c48eea4855d69d9056a53631596f6c/paper-waves/24c1631fc6a1f925877e902b947a4c33a3f1af9932b50b019dc5497598976923/semantic-eu-status.json",
+          "wave_status_sha256": "b7ca52926ff8dc306cc516b22c224de5ae07d41979bbcb148cde41a122b26abb"
+        },
+        {
+          "applied": true,
+          "dispatch_call_id": "call_QW4oPFAxdw76Wj8sVnUNfEaf",
+          "dispatch_native_sequence": 160,
+          "dispatch_unix_seconds": 1796269054.327,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 17.518499,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp15-a3/gateway/9cbaf55e45b44d7bbcd8a628ad5fd83c.json",
+              "egress_wire_sha256": "4137dc51e34e278a2e865959a8323f39883b950754140298f84f8a0762ecede9",
+              "execution_unit_id": "b35d71ae-e6ea-40d7-94c5-1df9a037e2df",
+              "input_tokens": 4384,
+              "item": "annotations",
+              "output_tokens": 3103,
+              "provider_request_id": "9cbaf55e45b44d7bbcd8a628ad5fd83c",
+              "sent_unix_seconds": 1796269054.5584486,
+              "sp_request_id": "48ca18d1086e4a52903b711542ec34eb",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269072.0874102
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp15-a3/gateway/b71ab9f517974bfe865c3d02248ebaaf.json",
+              "egress_wire_sha256": "a5365cb4b66fac14d635343b3bf2a0d8e9262e6c139181e506f2672438b3ea80",
+              "execution_unit_id": "2414411e-49fb-4cb2-ad4a-e9654a047d77",
+              "input_tokens": 4237,
+              "item": "comments",
+              "output_tokens": 3519,
+              "provider_request_id": "b71ab9f517974bfe865c3d02248ebaaf",
+              "sent_unix_seconds": 1796269054.5689116,
+              "sp_request_id": "1589082a923c43c1968b0630035910c1",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269077.0234408
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "9cbaf55e45b44d7bbcd8a628ad5fd83c",
+              "overlap_seconds": 17.518499,
+              "second_provider_request_id": "b71ab9f517974bfe865c3d02248ebaaf"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "9cbaf55e45b44d7bbcd8a628ad5fd83c"
+              ],
+              "id": "b35d71ae-e6ea-40d7-94c5-1df9a037e2df",
+              "input_tokens": 4384,
+              "item": "annotations",
+              "output_tokens": 3103,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "b71ab9f517974bfe865c3d02248ebaaf"
+              ],
+              "id": "2414411e-49fb-4cb2-ad4a-e9654a047d77",
+              "input_tokens": 4237,
+              "item": "comments",
+              "output_tokens": 3519,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "9cbaf55e45b44d7bbcd8a628ad5fd83c",
+              "overlap_seconds": 17.518499,
+              "second_provider_request_id": "b71ab9f517974bfe865c3d02248ebaaf"
+            }
+          ],
+          "wave_id": "f718031182fd79b72deccfcce5b68e22b261805ceb2decf487b587953186d1c3",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/c514178cb612ce5cc1d303dafe764198a1c48eea4855d69d9056a53631596f6c/semantic-eu-status.json",
+          "wave_status_sha256": "003b05d2d2e8210b1cf679d694a56c10ad47a507af0c084764596d6272be366e"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-final-transport-mp16-a3/gateway/events.jsonl",
+        "sha256": "a37548ff64f33ada5802c772d2161818d400405f268f4aef012d80a8cb08886e"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-112e68f7-f85f-4fc2-ab90-15467f051dd2/session.v4.jsonl.zstd",
+        "sha256": "3bfa6b3c05f5a2b06be1e9a6ee9f118544cf6d7468b629f3256023dfede89ce8"
+      },
+      "stage": "20261203-final-transport-retries",
+      "task": "MP16",
+      "trial": "luna-multiwave-r3-final-transport-mp16-a3",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_v9m4PthZUdWsLEGx8kACSRE8",
+          "dispatch_native_sequence": 75,
+          "dispatch_unix_seconds": 1796269243.699,
+          "join_status": "partial-joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 17.638318,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp16-a3/gateway/8f6b45c036164f888c059be218f5fd5f.json",
+              "egress_wire_sha256": "904797250551754369391e4696f74e8f3412b9227160d4b1ee08628af560de82",
+              "execution_unit_id": "54f96375-e178-473b-a8ff-1b957e07c332",
+              "input_tokens": 2553,
+              "item": "inheritance",
+              "output_tokens": 3496,
+              "provider_request_id": "8f6b45c036164f888c059be218f5fd5f",
+              "sent_unix_seconds": 1796269243.9565096,
+              "sp_request_id": "e002b2ffe32e4ea6af7a182968bf6020",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269264.0143929
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp16-a3/gateway/ff2e7c59ad5240d9b01cf9536f4f2358.json",
+              "egress_wire_sha256": "70bf8c92e60e33a2d76abfa2f263f5f0e6c14687f1b9470862fb309208be68a6",
+              "execution_unit_id": "241c368e-3c30-41d9-9cae-e69ce2872f1b",
+              "input_tokens": 2553,
+              "item": "parameters",
+              "output_tokens": 3049,
+              "provider_request_id": "ff2e7c59ad5240d9b01cf9536f4f2358",
+              "sent_unix_seconds": 1796269243.9649503,
+              "sp_request_id": "2a2d1589a5e04f879c272f13ec6e413e",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269261.6032681
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "8f6b45c036164f888c059be218f5fd5f",
+              "overlap_seconds": 17.638318,
+              "second_provider_request_id": "ff2e7c59ad5240d9b01cf9536f4f2358"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "8f6b45c036164f888c059be218f5fd5f"
+              ],
+              "id": "54f96375-e178-473b-a8ff-1b957e07c332",
+              "input_tokens": 2553,
+              "item": "inheritance",
+              "output_tokens": 3496,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "ff2e7c59ad5240d9b01cf9536f4f2358"
+              ],
+              "id": "241c368e-3c30-41d9-9cae-e69ce2872f1b",
+              "input_tokens": 2553,
+              "item": "parameters",
+              "output_tokens": 3049,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "8f6b45c036164f888c059be218f5fd5f",
+              "overlap_seconds": 17.638318,
+              "second_provider_request_id": "ff2e7c59ad5240d9b01cf9536f4f2358"
+            }
+          ],
+          "wave_id": "d96544bc242d8ad684ee64305a29e7876c8a9c7c8c51e963006138a78ff73b86",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/59dc0ab54910ac948f97786624962f513c99578e30fc1c8038c8fa6705d8c245/semantic-eu-status.json",
+          "wave_status_sha256": "c182c6e01cb88c1e0b13670717d7d3ef158eee60331c5afcaf6d0c8672f18cdf"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-final-transport-mp21-a3/gateway/events.jsonl",
+        "sha256": "042a8a7e2013a700b92436fe89cd8ba793a9dcdf5cd63acd938383ed24afcc95"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-ad0d9ad2-acce-4a7f-ba32-b943f3cebec3/session.v4.jsonl.zstd",
+        "sha256": "23fac96d7e8db7236e802a3c29956afcdaeebe7a4ed92f4ee04683e26a0698c0"
+      },
+      "stage": "20261203-final-transport-retries",
+      "task": "MP21",
+      "trial": "luna-multiwave-r3-final-transport-mp21-a3",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_ddsbKaGF5iR3E8fUtChBTyKg",
+          "dispatch_native_sequence": 58,
+          "dispatch_unix_seconds": 1796269234.165,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 13.335509,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp21-a3/gateway/d390fd3c2e3d465aa2e539ad37bcaded.json",
+              "egress_wire_sha256": "3e81cdc99c2297072e693fc8782d25ee68881bcbaf312202765da98a53828a6c",
+              "execution_unit_id": "952cbcbe-e741-4a60-8bc8-3291852a5e90",
+              "input_tokens": 3098,
+              "item": "playlist",
+              "output_tokens": 2797,
+              "provider_request_id": "d390fd3c2e3d465aa2e539ad37bcaded",
+              "sent_unix_seconds": 1796269234.366674,
+              "sp_request_id": "fab65b451796467f9c76357bd42098e7",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269249.8431358
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp21-a3/gateway/67d3c9ad60d54ea38e8131de03ce28f1.json",
+              "egress_wire_sha256": "54b37a2ea7cadacf327bca449114cf5955ee93de18b9ba890ee1384761ac676c",
+              "execution_unit_id": "c6b75a35-fad5-4e38-89ef-c92ac48bd6d8",
+              "input_tokens": 3097,
+              "item": "query",
+              "output_tokens": 2381,
+              "provider_request_id": "67d3c9ad60d54ea38e8131de03ce28f1",
+              "sent_unix_seconds": 1796269234.3768241,
+              "sp_request_id": "e5e93a849457498dac579b5d52d7f9c5",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269247.7123327
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "d390fd3c2e3d465aa2e539ad37bcaded",
+              "overlap_seconds": 13.335509,
+              "second_provider_request_id": "67d3c9ad60d54ea38e8131de03ce28f1"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "d390fd3c2e3d465aa2e539ad37bcaded"
+              ],
+              "id": "952cbcbe-e741-4a60-8bc8-3291852a5e90",
+              "input_tokens": 3098,
+              "item": "playlist",
+              "output_tokens": 2797,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "67d3c9ad60d54ea38e8131de03ce28f1"
+              ],
+              "id": "c6b75a35-fad5-4e38-89ef-c92ac48bd6d8",
+              "input_tokens": 3097,
+              "item": "query",
+              "output_tokens": 2381,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "d390fd3c2e3d465aa2e539ad37bcaded",
+              "overlap_seconds": 13.335509,
+              "second_provider_request_id": "67d3c9ad60d54ea38e8131de03ce28f1"
+            }
+          ],
+          "wave_id": "a8264687f525d77bf40e2d5ace34dee0280ae2f8e1eaa23dc40274b277938b51",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/a5a356dce7f305d836260cb95fa6ff4a9a6ca19acb9b83331f01f817e248e4ee/semantic-eu-status.json",
+          "wave_status_sha256": "170fbd05330c56dd364661b448cb8ebeeb4e1a1355074af8b894386dfcc9c6d7"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 3,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-final-transport-mp24-a3/gateway/events.jsonl",
+        "sha256": "05cc772907424d274e81d8a8ecc5dc3342bc503e1040ef29c1422ecb3a2ea26a"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-b2b60162-65ca-41cc-9e30-431b4d4bb12b/session.v4.jsonl.zstd",
+        "sha256": "35bb3e39f7b904f64b155504ce213c9f8b104396698a0d51967ab53e3ee526e2"
+      },
+      "stage": "20261203-final-transport-retries",
+      "task": "MP24",
+      "trial": "luna-multiwave-r3-final-transport-mp24-a3",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_DB7F5PZqiWg6RleLbCcBMBs6",
+          "dispatch_native_sequence": 68,
+          "dispatch_unix_seconds": 1796269241.402,
+          "join_status": "partial-joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 14.43354,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp24-a3/gateway/bce55fb203074283a6dcb31258049a3a.json",
+              "egress_wire_sha256": "f997927b27d8795b4d79a229a3b2032100fd681ac1bb90633963f7387447c59a",
+              "execution_unit_id": "6aec1f9e-1b81-488e-9ead-5b3e785bde2c",
+              "input_tokens": 2598,
+              "item": "countries",
+              "output_tokens": 2914,
+              "provider_request_id": "bce55fb203074283a6dcb31258049a3a",
+              "sent_unix_seconds": 1796269241.6249528,
+              "sp_request_id": "be116dff64b741139a3aa64f49dd7514",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269256.065648
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp24-a3/gateway/ba4c26cc04ef473d9683c7ce5de01d4a.json",
+              "egress_wire_sha256": "e6bd000c825ed14414f1530cf0b85ca7702dcab3a0ecdb7488cf732bd4d3c5fd",
+              "execution_unit_id": "a0014f94-3ec5-4af7-8c91-e654c597c2bc",
+              "input_tokens": 2580,
+              "item": "eu",
+              "output_tokens": 3333,
+              "provider_request_id": "ba4c26cc04ef473d9683c7ce5de01d4a",
+              "sent_unix_seconds": 1796269241.6321082,
+              "sp_request_id": "ca890b9f256c44f0bf5fb8f964b42dc9",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269259.1262348
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp24-a3/gateway/61f7e0ace114469f821508a9ab1a86be.json",
+              "egress_wire_sha256": "e69cbeed29d018f214d91ccc3f90f83f1e35776fb50722ac4c8a93cd23193f9e",
+              "execution_unit_id": "6aec1f9e-1b81-488e-9ead-5b3e785bde2c",
+              "input_tokens": 5249,
+              "item": "countries",
+              "output_tokens": 3322,
+              "provider_request_id": "61f7e0ace114469f821508a9ab1a86be",
+              "sent_unix_seconds": 1796269261.916469,
+              "sp_request_id": "56e96773c5fe40f8be5ad74622c6e941",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269279.2211382
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "bce55fb203074283a6dcb31258049a3a",
+              "overlap_seconds": 14.43354,
+              "second_provider_request_id": "ba4c26cc04ef473d9683c7ce5de01d4a"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "bce55fb203074283a6dcb31258049a3a",
+                "61f7e0ace114469f821508a9ab1a86be"
+              ],
+              "id": "6aec1f9e-1b81-488e-9ead-5b3e785bde2c",
+              "input_tokens": 7847,
+              "item": "countries",
+              "output_tokens": 6236,
+              "recorded_requests": 2,
+              "settled_receipts": 2,
+              "state": "failed"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "ba4c26cc04ef473d9683c7ce5de01d4a"
+              ],
+              "id": "a0014f94-3ec5-4af7-8c91-e654c597c2bc",
+              "input_tokens": 2580,
+              "item": "eu",
+              "output_tokens": 3333,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "bce55fb203074283a6dcb31258049a3a",
+              "overlap_seconds": 14.43354,
+              "second_provider_request_id": "ba4c26cc04ef473d9683c7ce5de01d4a"
+            }
+          ],
+          "wave_id": "62447cd3dff09cdd1451a1b32033e07170474de1916b474e02ed6bd67121f86a",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/07f2ea9786cd670f609be1a0016e54988e7368a898c07af12364f026105665aa/semantic-eu-status.json",
+          "wave_status_sha256": "ab600c99ca914205e13b462fa8ae7ab86cdeda0df1872b0c4ac3c8fc4e148954"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-mp25-a1/gateway/events.jsonl",
+        "sha256": "ea537bc3803e2ebf896a5703d38cbd5cfdaaad33fb62b7b3cfc73e39e1a6ba14"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-587a3064-2963-4f98-aaed-b7a965c3f21f/session.v4.jsonl.zstd",
+        "sha256": "c29d136940393c50c40f53810cd671bd86229263c6e2bae2bd6f11836db28cde"
+      },
+      "stage": "20261203-r3",
+      "task": "MP25",
+      "trial": "luna-multiwave-r3-mp25-a1",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_Yp6IMYxXWRiVVfWq05AIznwM",
+          "dispatch_native_sequence": 105,
+          "dispatch_unix_seconds": 1796234180.235,
+          "join_status": "partial-joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 16.078247,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-mp25-a1/gateway/30af6470815c4fbd8a0e717d4573504c.json",
+              "egress_wire_sha256": "15c9a1229fdf48a759173273d7f88360d34b09fd2291485c0e0b9acf2b21d955",
+              "execution_unit_id": "ea9b235f-17c4-419c-9eeb-461534a07e23",
+              "input_tokens": 2521,
+              "item": "amounts",
+              "output_tokens": 2414,
+              "provider_request_id": "30af6470815c4fbd8a0e717d4573504c",
+              "sent_unix_seconds": 1796234180.4335778,
+              "sp_request_id": "3beda97b8f6b4bfaad8ea1917bc00a35",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796234196.5214717
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-mp25-a1/gateway/936a4f4d92844d408d06d88c15f067c8.json",
+              "egress_wire_sha256": "9b9bfef65d8668f5736842f546db14fa4c1387fcb10241e4303a0cf0bc7e1915",
+              "execution_unit_id": "291dffee-3090-44cc-9019-ca7f2af2e40d",
+              "input_tokens": 2502,
+              "item": "classification",
+              "output_tokens": 3349,
+              "provider_request_id": "936a4f4d92844d408d06d88c15f067c8",
+              "sent_unix_seconds": 1796234180.443225,
+              "sp_request_id": "304a75f961a14d98bfdf27a6bdf074ed",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796234200.8767245
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "30af6470815c4fbd8a0e717d4573504c",
+              "overlap_seconds": 16.078247,
+              "second_provider_request_id": "936a4f4d92844d408d06d88c15f067c8"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "30af6470815c4fbd8a0e717d4573504c"
+              ],
+              "id": "ea9b235f-17c4-419c-9eeb-461534a07e23",
+              "input_tokens": 2521,
+              "item": "amounts",
+              "output_tokens": 2414,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "936a4f4d92844d408d06d88c15f067c8"
+              ],
+              "id": "291dffee-3090-44cc-9019-ca7f2af2e40d",
+              "input_tokens": 2502,
+              "item": "classification",
+              "output_tokens": 3349,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "30af6470815c4fbd8a0e717d4573504c",
+              "overlap_seconds": 16.078247,
+              "second_provider_request_id": "936a4f4d92844d408d06d88c15f067c8"
+            }
+          ],
+          "wave_id": "37b5807143552c05e8a314eed3233bbfbcec40a2278d3a48b969663b462927bc",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/5fabee01bf508d6c4638fd211aa3ec9b884a867948ec6feaa5d37fdc89e10941/semantic-eu-status.json",
+          "wave_status_sha256": "3391e46014da136cef0afaa85b298a43e12e4f4d7e8193aa275274a0accfae71"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 4,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-final-transport-mp26-a3/gateway/events.jsonl",
+        "sha256": "0e1be1e29cd35712fc4f2d8c6f1341f8495756f80dbcf14ccc1359233cc3c984"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-53f7b42c-8dc2-455d-9579-f7d4218b4a7b/session.v4.jsonl.zstd",
+        "sha256": "cd94503cfa9a00a4154d3116d75f946f5fa591051a0e5952bac5323d69a75c31"
+      },
+      "stage": "20261203-final-transport-retries",
+      "task": "MP26",
+      "trial": "luna-multiwave-r3-final-transport-mp26-a3",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_tlthETEUwtLaez7CJSm8sNAz",
+          "dispatch_native_sequence": 79,
+          "dispatch_unix_seconds": 1796269391.891,
+          "join_status": "partial-joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 13.578108,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp26-a3/gateway/720fc3e5e5f14be4adbbf568ca3b1006.json",
+              "egress_wire_sha256": "ee9097fc18f9a3d036afe16228fea73ba666d52551cedf6021055d832aa3496a",
+              "execution_unit_id": "76da5d20-d9db-4458-b98f-e300afc83ded",
+              "input_tokens": 3005,
+              "item": "dates",
+              "output_tokens": 2769,
+              "provider_request_id": "720fc3e5e5f14be4adbbf568ca3b1006",
+              "sent_unix_seconds": 1796269392.3305378,
+              "sp_request_id": "57e9b5ba025e40a8a7633f9985f6e8c7",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269407.568905
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp26-a3/gateway/0a8f9ea251c34bcc9c521d98051abd15.json",
+              "egress_wire_sha256": "a741c3f1c8889560359089704a99cb306e7aca322789b7fe7d07c47f09082e6a",
+              "execution_unit_id": "ef40fc95-1c02-492d-ae25-5152e0f73a88",
+              "input_tokens": 2715,
+              "item": "calendar",
+              "output_tokens": 2489,
+              "provider_request_id": "0a8f9ea251c34bcc9c521d98051abd15",
+              "sent_unix_seconds": 1796269392.33791,
+              "sp_request_id": "c6b565611e3b4d7e83fe15b98d40ee25",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269405.9160182
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp26-a3/gateway/183c2fdc754142f6b212be6fcc2b7acb.json",
+              "egress_wire_sha256": "69e2d92174a243ace5994f58ab430458266c8160cda12e3867f51671de8f2540",
+              "execution_unit_id": "ef40fc95-1c02-492d-ae25-5152e0f73a88",
+              "input_tokens": 4971,
+              "item": "calendar",
+              "output_tokens": 2788,
+              "provider_request_id": "183c2fdc754142f6b212be6fcc2b7acb",
+              "sent_unix_seconds": 1796269413.3901184,
+              "sp_request_id": "6eb8eafe6bb34d61933161a4856a6ada",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269428.0956688
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-final-transport-mp26-a3/gateway/833696017b1846d99e27efade0f68645.json",
+              "egress_wire_sha256": "9370c04055a1fce5b7bc2b909aa635011bfb8a0c4317220ebe0cabba863c9d51",
+              "execution_unit_id": "76da5d20-d9db-4458-b98f-e300afc83ded",
+              "input_tokens": 5433,
+              "item": "dates",
+              "output_tokens": 2563,
+              "provider_request_id": "833696017b1846d99e27efade0f68645",
+              "sent_unix_seconds": 1796269415.0658252,
+              "sp_request_id": "12be7f1183ab48cc9b9743ca52146939",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796269427.9165218
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "0a8f9ea251c34bcc9c521d98051abd15",
+              "overlap_seconds": 13.578108,
+              "second_provider_request_id": "720fc3e5e5f14be4adbbf568ca3b1006"
+            },
+            {
+              "first_provider_request_id": "183c2fdc754142f6b212be6fcc2b7acb",
+              "overlap_seconds": 12.850697,
+              "second_provider_request_id": "833696017b1846d99e27efade0f68645"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "0a8f9ea251c34bcc9c521d98051abd15",
+                "183c2fdc754142f6b212be6fcc2b7acb"
+              ],
+              "id": "ef40fc95-1c02-492d-ae25-5152e0f73a88",
+              "input_tokens": 7686,
+              "item": "calendar",
+              "output_tokens": 5277,
+              "recorded_requests": 2,
+              "settled_receipts": 2,
+              "state": "failed"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "720fc3e5e5f14be4adbbf568ca3b1006",
+                "833696017b1846d99e27efade0f68645"
+              ],
+              "id": "76da5d20-d9db-4458-b98f-e300afc83ded",
+              "input_tokens": 8438,
+              "item": "dates",
+              "output_tokens": 5332,
+              "recorded_requests": 2,
+              "settled_receipts": 2,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "720fc3e5e5f14be4adbbf568ca3b1006",
+              "overlap_seconds": 13.578108,
+              "second_provider_request_id": "0a8f9ea251c34bcc9c521d98051abd15"
+            },
+            {
+              "first_provider_request_id": "183c2fdc754142f6b212be6fcc2b7acb",
+              "overlap_seconds": 12.850697,
+              "second_provider_request_id": "833696017b1846d99e27efade0f68645"
+            }
+          ],
+          "wave_id": "7b14b0094e0f3a6ae078fdbb321c1a606479e07bffa7b40da090e0cabe0c4444",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/cfa4254bf651f73b2f2392cff2aa7d813d7328a2396fe96e38da337c5b5c1558/semantic-eu-status.json",
+          "wave_status_sha256": "0e28b4c51df97325db2b0eaab06b76a47eb902b1a86e714e89a22fc5cdd252e0"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-read-timeout-ms02-a2/gateway/events.jsonl",
+        "sha256": "37f52e92a5afeeb9f0370347591b7189b1564cc297c699a9f278ce3d80fadbf5"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-44383a96-dbd0-44ec-930b-46d42b0f79b5/session.v4.jsonl.zstd",
+        "sha256": "364cbac5a9b65456b5bc643a26b3e38517d60cdfcf8886e1f24df47ebc7f32c2"
+      },
+      "stage": "20261203-read-timeout-retries",
+      "task": "MS02",
+      "trial": "luna-multiwave-r3-read-timeout-ms02-a2",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_KJhGto7jTwHPLtUY6IAmKWJq",
+          "dispatch_native_sequence": 43,
+          "dispatch_unix_seconds": 1796268270.011,
+          "join_status": "partial-joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 2.933223,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-read-timeout-ms02-a2/gateway/fadd097a7ac54a45bddf049020c7f0a3.json",
+              "egress_wire_sha256": "320f02c12f9abba7c9cb67de7d2a34d61b973e420ed5509f304e8c8e865031e8",
+              "execution_unit_id": "2653dc10-7151-4c2c-b81b-d9fd198f31b3",
+              "input_tokens": 3235,
+              "item": "evidence_scores",
+              "output_tokens": 667,
+              "provider_request_id": "fadd097a7ac54a45bddf049020c7f0a3",
+              "sent_unix_seconds": 1796268270.272164,
+              "sp_request_id": "193bfc13cadf403db753505f349bbf3d",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796268274.9110312
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-read-timeout-ms02-a2/gateway/95b2546f64a344c19a46fd69770942e9.json",
+              "egress_wire_sha256": "7036db7533ea33ebe9679a03833c9d89f2f6eeea619edb98fad9720b357ee16d",
+              "execution_unit_id": "7e271d21-266c-4323-bb78-0d502a7e9719",
+              "input_tokens": 1508,
+              "item": "graph_facts",
+              "output_tokens": 203,
+              "provider_request_id": "95b2546f64a344c19a46fd69770942e9",
+              "sent_unix_seconds": 1796268270.281999,
+              "sp_request_id": "9a9e508031184726ac04d5b85f760f07",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796268273.2152226
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "fadd097a7ac54a45bddf049020c7f0a3",
+              "overlap_seconds": 2.933223,
+              "second_provider_request_id": "95b2546f64a344c19a46fd69770942e9"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "fadd097a7ac54a45bddf049020c7f0a3"
+              ],
+              "id": "2653dc10-7151-4c2c-b81b-d9fd198f31b3",
+              "input_tokens": 3235,
+              "item": "evidence_scores",
+              "output_tokens": 667,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "95b2546f64a344c19a46fd69770942e9"
+              ],
+              "id": "7e271d21-266c-4323-bb78-0d502a7e9719",
+              "input_tokens": 1508,
+              "item": "graph_facts",
+              "output_tokens": 203,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "fadd097a7ac54a45bddf049020c7f0a3",
+              "overlap_seconds": 2.933223,
+              "second_provider_request_id": "95b2546f64a344c19a46fd69770942e9"
+            }
+          ],
+          "wave_id": "660394533696c23bcb99ef5f31adf24985b6584fe0582c71dc9299171b144583",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/0c7709d9bb35b514519a3b75680b3044cd81fda3c54626343403d094a92d785e/semantic-eu-status.json",
+          "wave_status_sha256": "0d7d351d70b37889e63f742d7eed1418238aa98d80cbb76219c3be695b4538d5"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-ms14-a1/gateway/events.jsonl",
+        "sha256": "5a64ce2f2841c2267dedfe2662f4fd25c5ccd22bc0498baca18fc814f6266c7c"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-7413236d-33f8-47b7-8967-987aaae8664a/session.v4.jsonl.zstd",
+        "sha256": "e04a3839606da7d1b6bb1a13a71f281d6667ae284d60d354cb27d176324f7f69"
+      },
+      "stage": "20261203-r3",
+      "task": "MS14",
+      "trial": "luna-multiwave-r3-ms14-a1",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_hwBERR8TEhMF5cCtzbdOzeHz",
+          "dispatch_native_sequence": 46,
+          "dispatch_unix_seconds": 1796234707.047,
+          "join_status": "partial-joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 4.523029,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-ms14-a1/gateway/b3b9b1801a4441c78ff9ad4761cc4a2d.json",
+              "egress_wire_sha256": "9f73e295595d15c6e75f24ae28bbab9a22d6a21080c9f11e56f277e15225f771",
+              "execution_unit_id": "8995c0e6-a1cd-4217-9f92-1ab031f0d9e1",
+              "input_tokens": 1546,
+              "item": "observed_outages",
+              "output_tokens": 2622,
+              "provider_request_id": "b3b9b1801a4441c78ff9ad4761cc4a2d",
+              "sent_unix_seconds": 1796234707.4564376,
+              "sp_request_id": "de0f49b11ecf42f79393ce14fe609d23",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796234725.175057
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-ms14-a1/gateway/07490683ff5448ea8971f332d748c57b.json",
+              "egress_wire_sha256": "59fc34a7d2c4aea92f1382ac2986c2d2f1eac67ec2e62ad8e90d44fc4ac6c76c",
+              "execution_unit_id": "8674eb78-be32-447b-8aea-7d11eabb2fab",
+              "input_tokens": 885,
+              "item": "service_quorums",
+              "output_tokens": 376,
+              "provider_request_id": "07490683ff5448ea8971f332d748c57b",
+              "sent_unix_seconds": 1796234707.4738233,
+              "sp_request_id": "fe395e206d544d3485f5761bf7c47e88",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796234711.9968524
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "b3b9b1801a4441c78ff9ad4761cc4a2d",
+              "overlap_seconds": 4.523029,
+              "second_provider_request_id": "07490683ff5448ea8971f332d748c57b"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "b3b9b1801a4441c78ff9ad4761cc4a2d"
+              ],
+              "id": "8995c0e6-a1cd-4217-9f92-1ab031f0d9e1",
+              "input_tokens": 1546,
+              "item": "observed_outages",
+              "output_tokens": 2622,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "07490683ff5448ea8971f332d748c57b"
+              ],
+              "id": "8674eb78-be32-447b-8aea-7d11eabb2fab",
+              "input_tokens": 885,
+              "item": "service_quorums",
+              "output_tokens": 376,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "b3b9b1801a4441c78ff9ad4761cc4a2d",
+              "overlap_seconds": 4.523029,
+              "second_provider_request_id": "07490683ff5448ea8971f332d748c57b"
+            }
+          ],
+          "wave_id": "a176c889c167de2249969115339cec5ab6ab01899fdb2e602897425dc0ef691d",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/144b8becd4c0789c7e615618c3b27563978e3e8d2ce8fb1f50f07f958d36b0ed/semantic-eu-status.json",
+          "wave_status_sha256": "cc1641645634718657493b06859e47cf639393f29e59320cb7fb62002dc81b29"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-ms30-a1/gateway/events.jsonl",
+        "sha256": "34c0f858e2a17e923588d959287a2fe5ad5f9f535ef230feaa352e64fb678371"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-90e1eef3-5708-4b52-8fa7-730d492ca772/session.v4.jsonl.zstd",
+        "sha256": "debfc78500ba4b6a8ec5c6fb5f97b257b2cb7014fa0ca8b5a1647b4b0e5aab7f"
+      },
+      "stage": "20261203-r3",
+      "task": "MS30",
+      "trial": "luna-multiwave-r3-ms30-a1",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_aqX8sB7mH78NHHYvz4fkpuij",
+          "dispatch_native_sequence": 94,
+          "dispatch_unix_seconds": 1796234572.739,
+          "join_status": "partial-joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 4.552091,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-ms30-a1/gateway/5ee88378103047ebbf3f719cb0bb28ef.json",
+              "egress_wire_sha256": "9daccbb7e7d3bc18fc2f2b35a863cf3aaf223d74bf4054bf8702f7d05d7c2de1",
+              "execution_unit_id": "db640d21-3cb2-421c-acfd-ec896cc21eaa",
+              "input_tokens": 844,
+              "item": "market_ranking",
+              "output_tokens": 1143,
+              "provider_request_id": "5ee88378103047ebbf3f719cb0bb28ef",
+              "sent_unix_seconds": 1796234573.0146873,
+              "sp_request_id": "12d69a5257cc45489ce89ce119596f08",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796234583.640712
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-ms30-a1/gateway/dbac7e536d244801853c4ed92e952662.json",
+              "egress_wire_sha256": "a01fe28983095fa5e1a79be84bf7283599bf1c6aef380050aa509ab08e6ccf28",
+              "execution_unit_id": "f385d968-d8b9-4ac7-9873-6526ea2185ba",
+              "input_tokens": 1016,
+              "item": "student_tiers",
+              "output_tokens": 503,
+              "provider_request_id": "dbac7e536d244801853c4ed92e952662",
+              "sent_unix_seconds": 1796234573.0282946,
+              "sp_request_id": "c02a064bde3843528417367622e013d7",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796234577.5803857
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "5ee88378103047ebbf3f719cb0bb28ef",
+              "overlap_seconds": 4.552091,
+              "second_provider_request_id": "dbac7e536d244801853c4ed92e952662"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "5ee88378103047ebbf3f719cb0bb28ef"
+              ],
+              "id": "db640d21-3cb2-421c-acfd-ec896cc21eaa",
+              "input_tokens": 844,
+              "item": "market_ranking",
+              "output_tokens": 1143,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "dbac7e536d244801853c4ed92e952662"
+              ],
+              "id": "f385d968-d8b9-4ac7-9873-6526ea2185ba",
+              "input_tokens": 1016,
+              "item": "student_tiers",
+              "output_tokens": 503,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "failed"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "5ee88378103047ebbf3f719cb0bb28ef",
+              "overlap_seconds": 4.552091,
+              "second_provider_request_id": "dbac7e536d244801853c4ed92e952662"
+            }
+          ],
+          "wave_id": "c482b0f3e90e985c7d0cc48ac80b516ecacca369a07b75a10a978b0f533430aa",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/73921b15192258db1385d89de4ad646b34727b8d8d4873a7066bad7c207afee1/semantic-eu-status.json",
+          "wave_status_sha256": "8c96f4e26a4b17573140d0dda250d205c40489ef6e4c2c29b939e96cc3ce8ea1"
+        }
+      ]
+    },
+    {
+      "branch_classified_requests_sent": 2,
+      "errors": [],
+      "source_gateway_events": {
+        "path": "luna-provider/luna-multiwave-r3-ms42-a1/gateway/events.jsonl",
+        "sha256": "3630b4d7716339e8b0d556ad62079e39788c3758ce5e20738d9afc86ca9be00e"
+      },
+      "source_native_history": {
+        "path": "actor/trace/pair/experimental/sessions/--work--/session-690a31b7-04eb-4422-beb9-e5a1218dbd19/session.v4.jsonl.zstd",
+        "sha256": "4888e1c58142b11321dfeabc88d80dfce80d2697b1f86b843449ebf327563ff3"
+      },
+      "stage": "20261203-r3",
+      "task": "MS42",
+      "trial": "luna-multiwave-r3-ms42-a1",
+      "waves": [
+        {
+          "applied": true,
+          "dispatch_call_id": "call_WimExC4eWRkJ3QGYg4a4xVO8",
+          "dispatch_native_sequence": 76,
+          "dispatch_unix_seconds": 1796235333.273,
+          "join_status": "joined",
+          "next_dispatch_unix_seconds": null,
+          "raw_request_overlap_max_seconds": 8.852606,
+          "requests": [
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-ms42-a1/gateway/1e604e8205654aa6873f808ce81c0828.json",
+              "egress_wire_sha256": "b9fd887c8d0f730c145db75f7626b2bc825dd6df70825a1fdcbd6b8097949e07",
+              "execution_unit_id": "cb16d3a4-67de-44d7-9493-54884d25ac5e",
+              "input_tokens": 1117,
+              "item": "course_evidence",
+              "output_tokens": 2389,
+              "provider_request_id": "1e604e8205654aa6873f808ce81c0828",
+              "sent_unix_seconds": 1796235333.5153692,
+              "sp_request_id": "64b4d45732914f97ab000b5adc027b7a",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796235350.0834122
+            },
+            {
+              "egress_wire_path": "luna-provider/luna-multiwave-r3-ms42-a1/gateway/b32711c376cf4c5f9ee36f4946065a20.json",
+              "egress_wire_sha256": "58d6e2fc57e77ade8e47d2f89917976a9cdaff170a6bfe8a4933fd3467db5d7b",
+              "execution_unit_id": "c0352405-ef72-4a79-a27f-b782136f3f1a",
+              "input_tokens": 774,
+              "item": "rubric_mappings",
+              "output_tokens": 991,
+              "provider_request_id": "b32711c376cf4c5f9ee36f4946065a20",
+              "sent_unix_seconds": 1796235333.5245004,
+              "sp_request_id": "6fb7f59a7d1e49bda129f3124e6e228d",
+              "terminal": "settled",
+              "terminal_unix_seconds": 1796235342.377106
+            }
+          ],
+          "terminal_receipt_verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "1e604e8205654aa6873f808ce81c0828",
+              "overlap_seconds": 8.852606,
+              "second_provider_request_id": "b32711c376cf4c5f9ee36f4946065a20"
+            }
+          ],
+          "unique_owner_assignments": 1,
+          "unit_receipts": [
+            {
+              "assigned_provider_request_ids": [
+                "1e604e8205654aa6873f808ce81c0828"
+              ],
+              "id": "cb16d3a4-67de-44d7-9493-54884d25ac5e",
+              "input_tokens": 1117,
+              "item": "course_evidence",
+              "output_tokens": 2389,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            },
+            {
+              "assigned_provider_request_ids": [
+                "b32711c376cf4c5f9ee36f4946065a20"
+              ],
+              "id": "c0352405-ef72-4a79-a27f-b782136f3f1a",
+              "input_tokens": 774,
+              "item": "rubric_mappings",
+              "output_tokens": 991,
+              "recorded_requests": 1,
+              "settled_receipts": 1,
+              "state": "retired"
+            }
+          ],
+          "verified_sibling_overlaps": [
+            {
+              "first_provider_request_id": "1e604e8205654aa6873f808ce81c0828",
+              "overlap_seconds": 8.852606,
+              "second_provider_request_id": "b32711c376cf4c5f9ee36f4946065a20"
+            }
+          ],
+          "wave_id": "ecab6dba4a1b275c61a072b81e0e4f2d18a8cbbbf64db7c1c3260672dbb89701",
+          "wave_status_path": "actor/trace/pair/journal-m5-port-v1/m3-merge/4379e93fba9c677b9704e92e07689e417999f3a7e36f21dfaa26a4ce3282335e/semantic-eu-status.json",
+          "wave_status_sha256": "7fd482c5879bbdeb042997e68990d95a1e9efefcd47a9cbc4715906b35eb9bd7"
+        }
+      ]
+    }
+  ],
+  "units": {
+    "interval_ends": [
+      "settled",
+      "unknown"
+    ],
+    "timestamps": "Unix seconds",
+    "tokens": "provider-reported token counts"
+  }
+}

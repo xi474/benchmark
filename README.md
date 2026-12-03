@@ -28,6 +28,8 @@ python3 validate_release.py
 
 ## 结果
 
+[GPT-5.6 Luna medium · 原生 DSH 与 DSH + SP 59 题补跑后对照](results/upstream59-gpt56-luna-medium-dsh-sp-20261203/README.md) · [逐题 CSV](results/upstream59-gpt56-luna-medium-dsh-sp-20261203/data/paired-59.csv) · [Trace 索引](results/upstream59-gpt56-luna-medium-dsh-sp-20261203/traces/README.md)。保留补跑前后的正式成绩、断连和未知用量，附完整 E2E、tokens、估算费用及真实重叠证据。
+
 [GPT-5.6 Luna medium · Codex、DSH、Nanobot 三套原生 59 题](results/upstream59-gpt56-luna-medium-native3-20261201/README.md) · [249 次 trace](results/upstream59-gpt56-luna-medium-native3-20261201/TRACE.md) · [自主委派分析](results/upstream59-gpt56-luna-medium-native3-20261201/DELEGATION.md)。177 格完整评分，Codex 移除额外委派提示，Nanobot 两个实际委派案例，附逐题结果、补跑与未知用量。
 
 [DeepSeek V4 Pro · 最新十套总账与 Nanobot＋SP v3](results/upstream59-v21-nanobot-sp-v3-deepseek-by-dataset-20261201/README.md) · [59 题逐题 CSV](results/upstream59-v21-nanobot-sp-v3-deepseek-by-dataset-20261201/results.csv)。按 8 个原始上游数据集分组，含补齐后的原生 Nanobot 同题对照。
